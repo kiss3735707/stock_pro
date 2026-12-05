@@ -1,0 +1,19 @@
+{
+  "mode": "preopen",
+  "target_date": "2026-12-02",
+  "started_at_utc": "2026-12-02T13:02:14.528326+00:00",
+  "source_run_directory": "盘前运行/20261202T130214528326Z",
+  "bundle": "冻结版本/20261202T130121082456Z",
+  "bundle_manifest_sha256": "16a1a03de2cbc26a869ae81015f6dd4366c0d9ef738fc73f91d7adbff4c21212",
+  "protocol_sha256": "1474f4f888ce0ad19608b765e8e4cdb84937e2fcc78dceb01c38c152123ccb8e",
+  "preopen_gate_reasons": [
+    "before_first_candidate_date",
+    "outside_preopen_window"
+  ],
+  "predictions": [],
+  "skipped_pairs": [],
+  "actual_orders": 0,
+  "execution_status": "signal_only_no_execution_or_realized_profit_claim",
+  "status": "blocked_before_collection",
+  "completed_at_utc": "2026-12-02T13:02:14.555676+00:00"
+}

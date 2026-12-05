@@ -1,0 +1,112 @@
+{
+  "status": "network_rehearsal_incomplete",
+  "started_at_utc": "2026-12-04T18:27:10.746015+00:00",
+  "completed_at_utc": "2026-12-04T18:27:13.650713+00:00",
+  "actual_beijing_date": "2026-12-05",
+  "acceptance_error": "ValueError: Incomplete predictions: require all pair/horizons and zero skipped pairs",
+  "error": null,
+  "record": "演练记录/20261204T182712336356Z/record.json",
+  "skipped_pairs": [
+    {
+      "pair": "gold_chifeng",
+      "reason": "ValueError: Target outside verified calendar/history",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "brent_petrochina",
+      "reason": "ValueError: Target outside verified calendar/history",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "wti_petrochina",
+      "reason": "ValueError: Target outside verified calendar/history",
+      "both_models_skipped": true
+    }
+  ],
+  "input_diagnostics": {
+    "gold_chifeng": {
+      "commodity_daily_parse": {
+        "policy": "strict_daily_bar_no_quote_fill_v1_2",
+        "excluded_appended_quotes": [],
+        "unresolved_duplicates": [],
+        "final_settlement_certified": false
+      }
+    },
+    "brent_petrochina": {
+      "commodity_daily_parse": {
+        "policy": "strict_daily_bar_no_quote_fill_v1_2",
+        "excluded_appended_quotes": [],
+        "unresolved_duplicates": [],
+        "final_settlement_certified": false
+      }
+    },
+    "wti_petrochina": {
+      "commodity_daily_parse": {
+        "policy": "strict_daily_bar_no_quote_fill_v1_2",
+        "excluded_appended_quotes": [],
+        "unresolved_duplicates": [],
+        "final_settlement_certified": false
+      }
+    }
+  },
+  "returncode": 2,
+  "prediction_rows": 0,
+  "sources": [
+    {
+      "id": "yahoo_GC_F",
+      "http_status": 200,
+      "ok": true,
+      "elapsed_seconds": 0.775292,
+      "error": null
+    },
+    {
+      "id": "yahoo_BZ_F",
+      "http_status": 200,
+      "ok": true,
+      "elapsed_seconds": 0.545024,
+      "error": null
+    },
+    {
+      "id": "yahoo_CL_F",
+      "http_status": 200,
+      "ok": true,
+      "elapsed_seconds": 0.807566,
+      "error": null
+    },
+    {
+      "id": "yahoo_600988.SS",
+      "http_status": 200,
+      "ok": true,
+      "elapsed_seconds": 0.505961,
+      "error": null
+    },
+    {
+      "id": "yahoo_601857.SS",
+      "http_status": 200,
+      "ok": true,
+      "elapsed_seconds": 0.454729,
+      "error": null
+    },
+    {
+      "id": "tencent_sh600988",
+      "http_status": 200,
+      "ok": true,
+      "elapsed_seconds": 0.118123,
+      "error": null
+    },
+    {
+      "id": "tencent_sh601857",
+      "http_status": 200,
+      "ok": true,
+      "elapsed_seconds": 0.111746,
+      "error": null
+    },
+    {
+      "id": "tencent_sh000300",
+      "http_status": 200,
+      "ok": true,
+      "elapsed_seconds": 0.102042,
+      "error": null
+    }
+  ]
+}

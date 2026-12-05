@@ -1,0 +1,9 @@
+{
+  "checked_at_utc": "2026-12-04T18:55:24.171242+00:00",
+  "codex_automation_files_checked": 0,
+  "matching_automations": [],
+  "matching_launch_agents_or_daemons": [],
+  "crontab_elevated_check": "no crontab for hd",
+  "local_schedule_disabled_verified": true,
+  "scope": "Current Mac user crontab, Codex automations and launch plist definitions; no independent access to former Grok runtime."
+}

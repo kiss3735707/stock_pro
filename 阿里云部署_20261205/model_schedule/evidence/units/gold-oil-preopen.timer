@@ -1,0 +1,12 @@
+[Unit]
+Description=Gold oil preopen at 08:50 Beijing weekdays; calendar checked before collection
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 08:50:00 Asia/Shanghai
+AccuracySec=1s
+RandomizedDelaySec=0
+Persistent=false
+Unit=gold-oil-preopen.service
+
+[Install]
+WantedBy=timers.target

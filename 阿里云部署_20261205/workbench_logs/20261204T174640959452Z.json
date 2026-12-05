@@ -1,0 +1,21 @@
+{
+  "started_at_utc": "2026-12-04T17:46:40.959872+00:00",
+  "completed_at_utc": "2026-12-04T17:49:10.973137+00:00",
+  "args": [
+    "/usr/local/bin/workbench",
+    "exec",
+    "-r",
+    "cn-shanghai",
+    "-i",
+    "i-uf67a83ko3dhm31c5tsm",
+    "--timeout",
+    "150",
+    "-c",
+    "python3 -m pip install --disable-pip-version-check --retries 0 --timeout 30 --index-url https://pypi.org/simple --only-binary=:all: --no-deps --target /opt/gold_oil_paper/tools/uv-0.13.13 uv==0.13.13",
+    "-o",
+    "json"
+  ],
+  "returncode": 124,
+  "stdout": "{\n  \"instance_id\": \"i-uf67a83ko3dhm31c5tsm\",\n  \"session_id\": \"s-89j6fx1a61vlp32fw\",\n  \"request_id\": \"r-1796406400968121000\",\n  \"command\": \"python3 -m pip install --disable-pip-version-check --retries 0 --timeout 30 --index-url https://pypi.org/simple --only-binary=:all: --no-deps --target /opt/gold_oil_paper/tools/uv-0.13.13 uv==0.13.13\",\n  \"exit_code\": 0,\n  \"stdout\": \"Collecting uv==0.13.13\\n  Downloading uv-0.13.13-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (11 kB)\\nDownloading uv-0.13.13-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (17.9 MB)\\n\",\n  \"output\": \"Collecting uv==0.13.13\\n  Downloading uv-0.13.13-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (11 kB)\\nDownloading uv-0.13.13-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (17.9 MB)\\n\",\n  \"stderr\": \"\",\n  \"started_at\": \"2026-12-05T01:46:40+08:00\",\n  \"duration\": \"2m30.003s\",\n  \"timed_out\": true\n}\n",
+  "stderr": "{\"code\":124,\"message\":\"command timed out after 150s\"}\n"
+}

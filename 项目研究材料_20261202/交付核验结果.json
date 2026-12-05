@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "checked_at_beijing": "2026-12-02T22:33:36.927918+08:00",
+  "artifacts": [
+    {
+      "path": "/Volumes/SSD - Data/素材/投资研究/黄金原油事件研究_20261130/项目研究材料_20261202/商品价格与相关A股短期收益研究报告.docx",
+      "bytes": 92787,
+      "sha256": "f0fac7dda17005fab062643bd1c1e49f8b7e6d0d620e0e01dc48b1bccc14f6a1"
+    },
+    {
+      "path": "/Volumes/SSD - Data/素材/投资研究/黄金原油事件研究_20261130/项目研究材料_20261202/商品价格与相关A股短期收益研究报告.md",
+      "bytes": 81413,
+      "sha256": "0c799a813f86c35b81f09d8303910afd3c66b9f5d2baf0fad4af7cca6ae2536f"
+    },
+    {
+      "path": "/Volumes/SSD - Data/素材/投资研究/黄金原油事件研究_20261130/项目研究材料_20261202/黄金原油A股研究完整资料包_20261202.zip",
+      "bytes": 7921440,
+      "sha256": "dff12127966a4167cc802e1dd09c8c68c5eaed577afdcd3e06defa8bd5f4a5fc"
+    }
+  ],
+  "archive_entries": 184,
+  "original_files_verified_inside_archive": 156,
+  "all_archive_entries_verified_against_source": true,
+  "source_bytes": 74348629,
+  "visible_dialogue_turns": 19,
+  "visible_dialogue_messages": 80,
+  "report_pages": 35,
+  "visual_review_status": "passed",
+  "numerical_validation_status": "passed"
+}

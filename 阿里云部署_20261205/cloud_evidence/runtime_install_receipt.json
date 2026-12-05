@@ -1,0 +1,9 @@
+{
+  "status": "runtime_installed_offline",
+  "bundle_sha256": "91629cb042bae3ba2aa63f05004aa7e3a0fd472b7bccd48bae38f27419806b7c",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "application_root": "/opt/gold_oil_paper/releases/v1_2_20261205/gold_oil_paper_v1_2",
+  "runtime_files_verified": 4512,
+  "network_requests": 0
+}

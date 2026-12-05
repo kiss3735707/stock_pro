@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-01",
+  "sha256": {
+    "交易模拟审计方案_20261201.md": "93fa6cc64b0db31b638f4280dcb2e02b8220a989bc0cd13062d15de21d5e7c03",
+    "预测研究数据/rolling_predictions.json": "2c6fca77e822f99a8c58621f10c5ea2add2f54f8ba5d4a7e4736f9629bcbaa4d",
+    "预测研究数据/forecast_dataset.json": "356a5a3481d761491d5f79662218f8e15cdf823f10c32254155345e71879ec58",
+    "预测研究数据/forecast_results.json": "4e16d6cdf1de0110ed0b87a64d01705aab4a32e940a5d219ee04c6227d2777d5",
+    "原始数据/audit_trade_inputs.py": "c22dd1b9e6c8289d905b91fe85fd5fae0e143e597b75c952d6df250944a0ea79",
+    "原始数据/cash_trade_engine.py": "38014cfa9617787606c67b95299652b478d8961eea9571c55c06b3ce3a42a9bf",
+    "原始数据/run_trade_audit.py": "488971894e5becc92c097fbdbe2c9b0d96550e7a7915f3b9118366e1f8bfcf53",
+    "原始数据/validate_trade_audit.py": "8d9687c10da1899030a9a3608adf73e040cedee8009f21c7ddc0adcbd47ea408",
+    "原始数据/write_trade_audit_report.py": "6f7d4789a140c337d33c6bbc233743360cfc7a4da92f7628dff5c8861b7329ce",
+    "原始数据/audit_corporate_actions.py": "7e6243f1c4c5c61acc74997a00515575db9b00d084727ca6b16979e488a2189c",
+    "原始数据/audit_action_factors.py": "23bba200f361f77621fa2a968c9ff5ed55f3449087d88981cde5f26b34787bb9",
+    "交易模拟审计数据/corporate_actions_and_rules.json": "4414c90eac407b12f3e44bee9b456645fa35642bfc624c5f9b88515014e93fdf",
+    "交易模拟审计数据/official_source_excerpts.json": "8e09b805ee1ecc1e65b216730806b930dd9c3ac5a291d481785043c5a6be8b53",
+    "交易模拟审计数据/adjustment_factor_audit.json": "8c7c767d6d1d0a7136406373dd376eeb5eb70a5171870f1869755d45dfb04ef9",
+    "原始数据/600988.SS.json": "54f8f849b7e7452699311d26ca77c55213a7de231776ac31145bd5e6171fce2a",
+    "原始数据/601857.SS.json": "94d6ed5cc188eb22a079bce96067161222feff77229add0b665bcd5855bfa15a",
+    "原始数据/GC_F.json": "07c5e031183a6229444f3e1d8316827c76e7308d5a275054eb4643e5f4e971f7",
+    "原始数据/BZ_F.json": "211075ffe18859dc17f055092f2d9f097d217585714e18b46f1b1c7e97995d6b",
+    "原始数据/CL_F.json": "45c02fc04d967bb73cf04ba09d7b77a5a5c1d7f470b9c1956dc9c4371e794550",
+    "稳健性验证数据/来源/sh600988_raw_2021_2022.json": "932c0fbe1fa26678ba3085d969c6f28a9e2301bd628bbe3ea8bb8a1746871884",
+    "稳健性验证数据/来源/sh600988_raw_2023_2024.json": "b339cd8bc5f829b39bdc9cb98670905f5898c7a676b501818bbe1b1e8be1a591",
+    "稳健性验证数据/来源/sh600988_raw_2025_2026.json": "42536b325287bc97f11a760fc2fbb9b55aec37aec679522826288e0e817f3ad1",
+    "稳健性验证数据/来源/sh601857_raw_2021_2022.json": "e8573d7be4d2c8bdfe878cb900ea3b1644dd99d700acf71e98b42503adcfec7c",
+    "稳健性验证数据/来源/sh601857_raw_2023_2024.json": "e70d49ad886d75fa59061002e92ff35d5c30fdf49f394e65b048fb86b3eb58cb",
+    "稳健性验证数据/来源/sh601857_raw_2025_2026.json": "85e600eda2328d6554ea089fbe16ad183b4dad6a572172e317c11a4687adc46e"
+  },
+  "seed": 20261201,
+  "bootstrap_block_slots": 5,
+  "simulations_are": "retrospective conditional scenarios, not actual execution"
+}

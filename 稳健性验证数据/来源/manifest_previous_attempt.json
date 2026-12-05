@@ -1,0 +1,60 @@
+[
+  {
+    "file": "eia_brent_daily.html",
+    "url": "https://www.eia.gov/dnav/pet/hist/RBRTEd.htm",
+    "retrieved_at_utc": "2026-11-30T16:20:41.655809+00:00",
+    "bytes": 453879,
+    "sha256": "a6da5694fadb9436ef8c5984732bfb27543ee2ad2ff837531a5cdf4625cafc40",
+    "ok": true
+  },
+  {
+    "file": "eia_wti_daily.html",
+    "url": "https://www.eia.gov/dnav/pet/hist/RWTCd.htm",
+    "retrieved_at_utc": "2026-11-30T16:20:41.656126+00:00",
+    "bytes": 470671,
+    "sha256": "7df84281328bb07419f28410f1890a17ca74e6b78cab86afe8924a0c761c076a",
+    "ok": true
+  },
+  {
+    "file": "sh600988_raw_2021_2022.json",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600988,day,2021-10-01,2022-12-31,640",
+    "retrieved_at_utc": "2026-11-30T16:20:41.656213+00:00",
+    "ok": false,
+    "error": "AssertionError: {'code': 1, 'msg': 'bad params', 'data': {'sh600988': {'version': '16'}}}"
+  },
+  {
+    "file": "sh600988_raw_2023_2024.json",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600988,day,2023-01-01,2024-12-31,640",
+    "retrieved_at_utc": "2026-11-30T16:20:41.656276+00:00",
+    "ok": false,
+    "error": "AssertionError: {'code': 1, 'msg': 'bad params', 'data': {'sh600988': {'version': '16'}}}"
+  },
+  {
+    "file": "sh600988_raw_2025_2026.json",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600988,day,2025-01-01,2026-11-30,640",
+    "retrieved_at_utc": "2026-11-30T16:20:41.656327+00:00",
+    "ok": false,
+    "error": "AssertionError: {'code': 1, 'msg': 'bad params', 'data': {'sh600988': {'version': '16'}}}"
+  },
+  {
+    "file": "sh601857_raw_2021_2022.json",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601857,day,2021-10-01,2022-12-31,640",
+    "retrieved_at_utc": "2026-11-30T16:20:41.656392+00:00",
+    "ok": false,
+    "error": "AssertionError: {'code': 1, 'msg': 'bad params', 'data': {'sh601857': {'version': '16'}}}"
+  },
+  {
+    "file": "sh601857_raw_2023_2024.json",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601857,day,2023-01-01,2024-12-31,640",
+    "retrieved_at_utc": "2026-11-30T16:20:41.656446+00:00",
+    "ok": false,
+    "error": "AssertionError: {'code': 1, 'msg': 'bad params', 'data': {'sh601857': {'version': '16'}}}"
+  },
+  {
+    "file": "sh601857_raw_2025_2026.json",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601857,day,2025-01-01,2026-11-30,640",
+    "retrieved_at_utc": "2026-11-30T16:20:41.656561+00:00",
+    "ok": false,
+    "error": "AssertionError: {'code': 1, 'msg': 'bad params', 'data': {'sh601857': {'version': '16'}}}"
+  }
+]

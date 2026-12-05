@@ -1,0 +1,21 @@
+{
+  "source": "newest_existing_local_clash_profile_exact_subscription_url_match",
+  "source_local_mtime_utc": "2026-12-04T18:16:49.607605+00:00",
+  "node_count": 171,
+  "region_counts": {
+    "HK": 15,
+    "SG": 12,
+    "other": 118,
+    "JP": 12,
+    "US": 14
+  },
+  "selected_node_index": 76,
+  "selected_region": "US",
+  "protocol": "anytls",
+  "fixed_node_alias": "YAHOO_FIXED",
+  "node_material_sha256": "701e073e8bdaff779e4c8ae0a2a985975283e98bd76f55e03a66c51de37ce222",
+  "config_sha256": "31ca37eb99086b85a56a7c1202466a97b25f3c78777fbd8729db234d34505858",
+  "tls_certificate_verification": true,
+  "subscription_refresh_enabled": false,
+  "note": "Live subscription fetch failed TLS handshake; installed node material comes from exact matching locally cached profile."
+}

@@ -1,0 +1,45 @@
+{
+  "test": "alternative_subscription_address",
+  "contains_subscription_credentials": false,
+  "configuration_changed": false,
+  "results": [
+    {
+      "route": "local_direct",
+      "started_at_utc": "2026-12-04T18:32:52.397827+00:00",
+      "completed_at_utc": "2026-12-04T18:32:53.294298+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "error_class": null,
+      "subscription_valid": true,
+      "bytes": 46277,
+      "body_sha256": "6464f8954b95ec52c2e7922107ccc29bc1b17f907700aaa7e84c0f5610c307fa",
+      "format": "clash_yaml",
+      "node_count": 50,
+      "node_types": {
+        "vless": 35,
+        "hysteria2": 15
+      },
+      "external_proxy_provider_count": 0,
+      "external_rule_provider_count": 0
+    },
+    {
+      "route": "local_clash",
+      "started_at_utc": "2026-12-04T18:32:52.398035+00:00",
+      "completed_at_utc": "2026-12-04T18:32:53.624684+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "error_class": null,
+      "subscription_valid": true,
+      "bytes": 46277,
+      "body_sha256": "6464f8954b95ec52c2e7922107ccc29bc1b17f907700aaa7e84c0f5610c307fa",
+      "format": "clash_yaml",
+      "node_count": 50,
+      "node_types": {
+        "vless": 35,
+        "hysteria2": 15
+      },
+      "external_proxy_provider_count": 0,
+      "external_rule_provider_count": 0
+    }
+  ]
+}

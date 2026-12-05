@@ -1,0 +1,23 @@
+{
+  "id": "yahoo_GC_F",
+  "provider": "yahoo",
+  "symbol": "GC=F",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=3mo&interval=1d&events=div%2Csplits",
+  "started_at_utc": "2026-12-04T18:36:07.917949+00:00",
+  "ok": true,
+  "http_status": 200,
+  "http_date": "Fri, 04 Dec 2026 18:36:08 GMT",
+  "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=3mo&interval=1d&events=div%2Csplits",
+  "response_headers": {
+    "content-type": "application/json;charset=utf-8",
+    "content-length": "7057",
+    "date": "Fri, 04 Dec 2026 18:36:08 GMT",
+    "server": "ATS",
+    "Age": "0"
+  },
+  "raw_file": "yahoo_GC_F.raw",
+  "bytes": 7057,
+  "sha256": "cb7d80f2646b348d49b2fb2cbbe4c446003405b1598c078881f32ce44797702f",
+  "received_at_utc": "2026-12-04T18:36:08.726439+00:00",
+  "elapsed_seconds": 0.80849
+}

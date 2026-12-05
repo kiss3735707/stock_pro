@@ -1,0 +1,74 @@
+[
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "60615349144472ae9ed416e73846bd3aafb956776731d358ff7eea22e0ee01fc"
+    },
+    "digests": {
+      "blake2b_256": "0331eaf2a50ef5d8a1f82ba4f3563735f38f080ff3fdf34760e27a1df5d8a409",
+      "md5": "888340f868ac01e0a3f541f0fa55b883",
+      "sha256": "c2fb77e3002ee32e993f964a0f5edb2df289bf4e20ca0cc4f0b82e0668910c02"
+    },
+    "downloads": -1,
+    "filename": "uv-0.13.13-py3-none-macosx_11_0_arm64.whl",
+    "has_sig": false,
+    "md5_digest": "888340f868ac01e0a3f541f0fa55b883",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.8",
+    "size": 14883579,
+    "upload_time": "2026-12-04T15:13:19",
+    "upload_time_iso_8601": "2026-12-04T15:13:19.956122Z",
+    "url": "https://files.pythonhosted.org/packages/03/31/eaf2a50ef5d8a1f82ba4f3563735f38f080ff3fdf34760e27a1df5d8a409/uv-0.13.13-py3-none-macosx_11_0_arm64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "60615349144472ae9ed416e73846bd3aafb956776731d358ff7eea22e0ee01fc"
+    },
+    "digests": {
+      "blake2b_256": "98428826fee580a06e9f8dff54ea832cd742f802f1d0e8e8472b3326b2b487ef",
+      "md5": "8f6907f3490b9e2540092ccfe021f008",
+      "sha256": "282acd989aab172885143c209d8ecf3b5cce1d38a8756f243567853039f26dde"
+    },
+    "downloads": -1,
+    "filename": "uv-0.13.13-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "8f6907f3490b9e2540092ccfe021f008",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.8",
+    "size": 17864788,
+    "upload_time": "2026-12-04T15:13:37",
+    "upload_time_iso_8601": "2026-12-04T15:13:37.440635Z",
+    "url": "https://files.pythonhosted.org/packages/98/42/8826fee580a06e9f8dff54ea832cd742f802f1d0e8e8472b3326b2b487ef/uv-0.13.13-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "6002f29765e5bc1a3be4a1b92ed56b64968a0fecba73e7f81cd536d0c40f4fa3"
+    },
+    "digests": {
+      "blake2b_256": "b6232a1b231b8ff672b4c450dac27164a8b2ca7d9b7144f9c02d2396518352eb",
+      "md5": "de782dd125ea5f41fca0290526dcac03",
+      "sha256": "0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28"
+    },
+    "downloads": -1,
+    "filename": "numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "de782dd125ea5f41fca0290526dcac03",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp312",
+    "requires_python": ">=3.11",
+    "size": 16606086,
+    "upload_time": "2025-11-16T22:50:02",
+    "upload_time_iso_8601": "2025-11-16T22:50:02.127337Z",
+    "url": "https://files.pythonhosted.org/packages/b6/23/2a1b231b8ff672b4c450dac27164a8b2ca7d9b7144f9c02d2396518352eb/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null
+  }
+]

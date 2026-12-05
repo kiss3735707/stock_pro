@@ -1,0 +1,440 @@
+{
+  "mode": "rehearsal",
+  "started_at_utc": "2026-12-03T12:51:28.370664+00:00",
+  "actual_beijing_date": "2026-12-03",
+  "deployment_id": "grok_cloud_urlencoded_v1_1_20261203",
+  "config_sha256": "964dae78adbd4ccfa8549f4d56f29344fd14c783a1ae290d9a543ff9319ec6c2",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "status": "network_rehearsal_incomplete",
+  "actual_orders": 0,
+  "offline_acceptance": {
+    "status": "passed",
+    "checked_at_utc": "2026-12-03T12:51:28.591044+00:00",
+    "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "bundle": "冻结版本/20261203T124238496710Z_urlencode",
+    "manifest_sha256": "c50ef65b240630b5bb0df84ec56afa139b5659d839743502339a19134b9a22ca",
+    "immutable_distribution_files_checked": 63,
+    "frozen_models_checked": 18,
+    "independent_ridge_max_error": 1.3010426069826053e-17,
+    "replay_pair_horizon_rows": 9,
+    "replay_max_feature_error": 0.0,
+    "replay_max_return_error": 1.734723475976807e-18,
+    "replay_max_probability_error": 5.551115123125783e-17,
+    "boundary_tests_passed": 26,
+    "network_requests": 0,
+    "new_formal_records": 0,
+    "scope": "offline only; target-cloud network, scheduling and receipt times are not certified"
+  },
+  "record": "演练记录/20261203T125128593498Z/record.json",
+  "skipped_pairs": [
+    {
+      "pair": "brent_petrochina",
+      "reason": "ValueError: HTTP 501",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "wti_petrochina",
+      "reason": "ValueError: HTTP 501",
+      "both_models_skipped": true
+    }
+  ],
+  "predictions": [
+    {
+      "pair": "gold_chifeng",
+      "role": "primary",
+      "horizon": 1,
+      "target_date": "2026-12-03",
+      "planned_exit_date": "2026-12-04",
+      "features": {
+        "stock_lag1": -0.021658734326592044,
+        "stock_lag5": 0.10041595613302112,
+        "stock_vol20": 0.04044104817314714,
+        "market_lag1": -0.0015138636101972303,
+        "market_lag5": 0.04562315301264164,
+        "commodity_new": 0.014279033416584541,
+        "commodity_lag5": 0.0330161152420001
+      },
+      "input_evidence": {
+        "previous_stock_session": "2026-12-02",
+        "stock_history_dates": [
+          "2026-10-28",
+          "2026-10-29",
+          "2026-10-30",
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02"
+        ],
+        "commodity": {
+          "new_bar_count": 1,
+          "last_bar_label": "2026-12-02",
+          "new_return_denominator_date": "2026-12-01",
+          "lag5_denominator_date": "2026-11-24",
+          "all_required_price_dates": [
+            "2026-11-24",
+            "2026-12-01",
+            "2026-12-02"
+          ],
+          "excluded_dates": [
+            "2026-12-03"
+          ],
+          "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+          "final_settlement_certified": false
+        },
+        "source_ids": [
+          "yahoo_600988.SS",
+          "tencent_sh600988",
+          "tencent_sh000300",
+          "yahoo_GC_F"
+        ],
+        "stock_reference_close_raw": 37.040000915527344
+      },
+      "models": {
+        "controls": {
+          "gross_return_prediction": -0.006945411763911706,
+          "positive_return_probability": 0.4446689187148645,
+          "above_fixed_hurdle": false,
+          "paper_entry_candidate": false
+        },
+        "augmented": {
+          "gross_return_prediction": -0.010958477832298533,
+          "positive_return_probability": 0.38804709621838435,
+          "above_fixed_hurdle": false,
+          "paper_entry_candidate": false
+        }
+      },
+      "constant": {
+        "gross_return_prediction": 0.0033592351767830876,
+        "positive_return_probability": 0.5075555555555555
+      }
+    },
+    {
+      "pair": "gold_chifeng",
+      "role": "primary",
+      "horizon": 2,
+      "target_date": "2026-12-03",
+      "planned_exit_date": "2026-12-07",
+      "features": {
+        "stock_lag1": -0.021658734326592044,
+        "stock_lag5": 0.10041595613302112,
+        "stock_vol20": 0.04044104817314714,
+        "market_lag1": -0.0015138636101972303,
+        "market_lag5": 0.04562315301264164,
+        "commodity_new": 0.014279033416584541,
+        "commodity_lag5": 0.0330161152420001
+      },
+      "input_evidence": {
+        "previous_stock_session": "2026-12-02",
+        "stock_history_dates": [
+          "2026-10-28",
+          "2026-10-29",
+          "2026-10-30",
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02"
+        ],
+        "commodity": {
+          "new_bar_count": 1,
+          "last_bar_label": "2026-12-02",
+          "new_return_denominator_date": "2026-12-01",
+          "lag5_denominator_date": "2026-11-24",
+          "all_required_price_dates": [
+            "2026-11-24",
+            "2026-12-01",
+            "2026-12-02"
+          ],
+          "excluded_dates": [
+            "2026-12-03"
+          ],
+          "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+          "final_settlement_certified": false
+        },
+        "source_ids": [
+          "yahoo_600988.SS",
+          "tencent_sh600988",
+          "tencent_sh000300",
+          "yahoo_GC_F"
+        ],
+        "stock_reference_close_raw": 37.040000915527344
+      },
+      "models": {
+        "controls": {
+          "gross_return_prediction": -0.010701481113665,
+          "positive_return_probability": 0.3870573454883446,
+          "above_fixed_hurdle": false,
+          "paper_entry_candidate": false
+        },
+        "augmented": {
+          "gross_return_prediction": -0.01379566812545478,
+          "positive_return_probability": 0.3471182065631343,
+          "above_fixed_hurdle": false,
+          "paper_entry_candidate": false
+        }
+      },
+      "constant": {
+        "gross_return_prediction": 0.004785616205496329,
+        "positive_return_probability": 0.5080071174377224
+      }
+    },
+    {
+      "pair": "gold_chifeng",
+      "role": "primary",
+      "horizon": 3,
+      "target_date": "2026-12-03",
+      "planned_exit_date": "2026-12-08",
+      "features": {
+        "stock_lag1": -0.021658734326592044,
+        "stock_lag5": 0.10041595613302112,
+        "stock_vol20": 0.04044104817314714,
+        "market_lag1": -0.0015138636101972303,
+        "market_lag5": 0.04562315301264164,
+        "commodity_new": 0.014279033416584541,
+        "commodity_lag5": 0.0330161152420001
+      },
+      "input_evidence": {
+        "previous_stock_session": "2026-12-02",
+        "stock_history_dates": [
+          "2026-10-28",
+          "2026-10-29",
+          "2026-10-30",
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02"
+        ],
+        "commodity": {
+          "new_bar_count": 1,
+          "last_bar_label": "2026-12-02",
+          "new_return_denominator_date": "2026-12-01",
+          "lag5_denominator_date": "2026-11-24",
+          "all_required_price_dates": [
+            "2026-11-24",
+            "2026-12-01",
+            "2026-12-02"
+          ],
+          "excluded_dates": [
+            "2026-12-03"
+          ],
+          "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+          "final_settlement_certified": false
+        },
+        "source_ids": [
+          "yahoo_600988.SS",
+          "tencent_sh600988",
+          "tencent_sh000300",
+          "yahoo_GC_F"
+        ],
+        "stock_reference_close_raw": 37.040000915527344
+      },
+      "models": {
+        "controls": {
+          "gross_return_prediction": -0.013769073262555232,
+          "positive_return_probability": 0.38304608349039737,
+          "above_fixed_hurdle": false,
+          "paper_entry_candidate": false
+        },
+        "augmented": {
+          "gross_return_prediction": -0.0165198477903714,
+          "positive_return_probability": 0.35279872794035,
+          "above_fixed_hurdle": false,
+          "paper_entry_candidate": false
+        }
+      },
+      "constant": {
+        "gross_return_prediction": 0.005893702159544315,
+        "positive_return_probability": 0.4986642920747996
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "yahoo_GC_F",
+      "provider": "yahoo",
+      "symbol": "GC=F",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=3mo&interval=1d&events=div%2Csplits",
+      "started_at_utc": "2026-12-03T12:51:28.602368+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Thu, 03 Dec 2026 12:51:28 GMT",
+      "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=3mo&interval=1d&events=div%2Csplits",
+      "raw_file": "yahoo_GC_F.raw",
+      "bytes": 7050,
+      "sha256": "7ce5fd41f49272f08b4a2a5978afda46cee62bb6ac415b5febfb7c38197619c1",
+      "received_at_utc": "2026-12-03T12:51:28.686820+00:00",
+      "elapsed_seconds": 0.084452
+    },
+    {
+      "id": "yahoo_BZ_F",
+      "provider": "yahoo",
+      "symbol": "BZ=F",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=3mo&interval=1d&events=div%2Csplits",
+      "started_at_utc": "2026-12-03T12:51:28.603228+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Thu, 03 Dec 2026 12:51:28 GMT",
+      "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=3mo&interval=1d&events=div%2Csplits",
+      "raw_file": "yahoo_BZ_F.raw",
+      "bytes": 7920,
+      "sha256": "1e37d4d07a7514db135363abbe282e1361c5c4d2f48d9e5029e38463a2fe2344",
+      "received_at_utc": "2026-12-03T12:51:28.688589+00:00",
+      "elapsed_seconds": 0.085361
+    },
+    {
+      "id": "yahoo_CL_F",
+      "provider": "yahoo",
+      "symbol": "CL=F",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=3mo&interval=1d&events=div%2Csplits",
+      "started_at_utc": "2026-12-03T12:51:28.603761+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Thu, 03 Dec 2026 12:51:28 GMT",
+      "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=3mo&interval=1d&events=div%2Csplits",
+      "raw_file": "yahoo_CL_F.raw",
+      "bytes": 7884,
+      "sha256": "fdc595b6f6527a79334a79f6be8ad03915f86e46e0b960610d58755aaa6d47f5",
+      "received_at_utc": "2026-12-03T12:51:28.714948+00:00",
+      "elapsed_seconds": 0.111187
+    },
+    {
+      "id": "yahoo_600988.SS",
+      "provider": "yahoo",
+      "symbol": "600988.SS",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/600988.SS?range=3mo&interval=1d&events=div%2Csplits",
+      "started_at_utc": "2026-12-03T12:51:28.687258+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Thu, 03 Dec 2026 12:51:28 GMT",
+      "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/600988.SS?range=3mo&interval=1d&events=div%2Csplits",
+      "raw_file": "yahoo_600988.SS.raw",
+      "bytes": 7535,
+      "sha256": "a806a9deff02acd50aab701b2f640c85b8d58e42e71f2a8c85203b3876fa9c81",
+      "received_at_utc": "2026-12-03T12:51:28.790216+00:00",
+      "elapsed_seconds": 0.102958
+    },
+    {
+      "id": "yahoo_601857.SS",
+      "provider": "yahoo",
+      "symbol": "601857.SS",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/601857.SS?range=3mo&interval=1d&events=div%2Csplits",
+      "started_at_utc": "2026-12-03T12:51:28.688987+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Thu, 03 Dec 2026 12:51:28 GMT",
+      "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/601857.SS?range=3mo&interval=1d&events=div%2Csplits",
+      "raw_file": "yahoo_601857.SS.raw",
+      "bytes": 7961,
+      "sha256": "e46446890887405b248093686401efd56819dbd0aba69870d4918950f05fac8c",
+      "received_at_utc": "2026-12-03T12:51:28.793951+00:00",
+      "elapsed_seconds": 0.104964
+    },
+    {
+      "id": "tencent_sh600988",
+      "provider": "tencent",
+      "symbol": "sh600988",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600988%2Cday%2C%2C%2C70%2C",
+      "started_at_utc": "2026-12-03T12:51:28.715349+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Thu, 03 Dec 2026 12:51:29 GMT",
+      "final_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600988%2Cday%2C%2C%2C70%2C",
+      "raw_file": "tencent_sh600988.raw",
+      "bytes": 6096,
+      "sha256": "a9ea4ca0c5a8e96b1b0505ed06a7984c4884427b7db07b37a20306cf10de9883",
+      "received_at_utc": "2026-12-03T12:51:29.715204+00:00",
+      "elapsed_seconds": 0.999855
+    },
+    {
+      "id": "tencent_sh601857",
+      "provider": "tencent",
+      "symbol": "sh601857",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601857%2Cday%2C%2C%2C70%2C",
+      "started_at_utc": "2026-12-03T12:51:28.790788+00:00",
+      "ok": false,
+      "http_status": 501,
+      "raw_file": "tencent_sh601857.error.raw",
+      "sha256": "8a5a9faf28b409b56ea0abc801c219759a9604156f408b70b756740516277291",
+      "error": "HTTP 501",
+      "received_at_utc": "2026-12-03T12:51:29.912762+00:00",
+      "elapsed_seconds": 1.121974
+    },
+    {
+      "id": "tencent_sh000300",
+      "provider": "tencent",
+      "symbol": "sh000300",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300%2Cday%2C%2C%2C70%2C",
+      "started_at_utc": "2026-12-03T12:51:28.794303+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Thu, 03 Dec 2026 12:51:29 GMT",
+      "final_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300%2Cday%2C%2C%2C70%2C",
+      "raw_file": "tencent_sh000300.raw",
+      "bytes": 6867,
+      "sha256": "e35c7605a862a43d43abb39b68acf4474410a8f7ce8ea6344d41278793bd58fb",
+      "received_at_utc": "2026-12-03T12:51:29.767122+00:00",
+      "elapsed_seconds": 0.972819
+    }
+  ],
+  "stdout": "{\"mode\": \"rehearsal\", \"sources_passed\": 7, \"prediction_pair_horizon_rows\": 3, \"skipped_pairs\": [{\"pair\": \"brent_petrochina\", \"reason\": \"ValueError: HTTP 501\", \"both_models_skipped\": true}, {\"pair\": \"wti_petrochina\", \"reason\": \"ValueError: HTTP 501\", \"both_models_skipped\": true}], \"formal_publication\": false, \"record\": \"/workspace/gold_oil_paper_urlencoded_v1_1/演练记录/20261203T125128593498Z/record.json\", \"report\": \"/workspace/gold_oil_paper_urlencoded_v1_1/演练记录/20261203T125128593498Z/运行说明.md\"}\n",
+  "completed_at_utc": "2026-12-03T12:51:29.920122+00:00",
+  "cloud_log": "/workspace/gold_oil_paper_urlencoded_v1_1/cloud_logs/20261203T125128370664Z.json"
+}

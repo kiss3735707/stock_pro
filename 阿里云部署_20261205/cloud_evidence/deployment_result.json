@@ -1,0 +1,128 @@
+{
+  "exported_at_utc": "2026-12-04T17:59:00.664586+00:00",
+  "application_root": "/opt/gold_oil_paper/releases/v1_2_20261205/gold_oil_paper_v1_2",
+  "protected_files_checked_after_rehearsal": 107,
+  "offline": {
+    "mode": "check",
+    "returncode": 0,
+    "status": "offline_acceptance_passed",
+    "started_at_utc": "2026-12-04T17:55:56.042781+00:00",
+    "completed_at_utc": "2026-12-04T17:55:57.824383+00:00",
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "protected_files_checked": 107,
+    "models_checked": 18,
+    "tests_passed": 63,
+    "independent_ridge_max_error": 1.3010426069826053e-17,
+    "prediction_rows": 0,
+    "skipped_pairs": null,
+    "acceptance_error": null,
+    "error": null
+  },
+  "rehearsal": {
+    "mode": "rehearsal",
+    "returncode": 2,
+    "status": "network_rehearsal_incomplete",
+    "started_at_utc": "2026-12-04T17:56:27.869353+00:00",
+    "completed_at_utc": "2026-12-04T17:57:49.832800+00:00",
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "protected_files_checked": 107,
+    "models_checked": 18,
+    "tests_passed": 63,
+    "independent_ridge_max_error": 1.3010426069826053e-17,
+    "prediction_rows": 0,
+    "skipped_pairs": [
+      {
+        "pair": "gold_chifeng",
+        "reason": "ValueError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "both_models_skipped": true
+      },
+      {
+        "pair": "brent_petrochina",
+        "reason": "ValueError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "both_models_skipped": true
+      },
+      {
+        "pair": "wti_petrochina",
+        "reason": "ValueError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "both_models_skipped": true
+      }
+    ],
+    "acceptance_error": "ValueError: Incomplete predictions: require all pair/horizons and zero skipped pairs",
+    "error": null,
+    "sources": [
+      {
+        "id": "yahoo_GC_F",
+        "http_status": null,
+        "ok": false,
+        "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "elapsed_seconds": 40.165418
+      },
+      {
+        "id": "yahoo_BZ_F",
+        "http_status": null,
+        "ok": false,
+        "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "elapsed_seconds": 40.172205
+      },
+      {
+        "id": "yahoo_CL_F",
+        "http_status": null,
+        "ok": false,
+        "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "elapsed_seconds": 40.169561
+      },
+      {
+        "id": "yahoo_600988.SS",
+        "http_status": null,
+        "ok": false,
+        "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "elapsed_seconds": 40.165137
+      },
+      {
+        "id": "yahoo_601857.SS",
+        "http_status": null,
+        "ok": false,
+        "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "elapsed_seconds": 40.145383
+      },
+      {
+        "id": "tencent_sh600988",
+        "http_status": 200,
+        "ok": true,
+        "error": null,
+        "elapsed_seconds": 0.108455
+      },
+      {
+        "id": "tencent_sh601857",
+        "http_status": 200,
+        "ok": true,
+        "error": null,
+        "elapsed_seconds": 0.112989
+      },
+      {
+        "id": "tencent_sh000300",
+        "http_status": 200,
+        "ok": true,
+        "error": null,
+        "elapsed_seconds": 0.111498
+      }
+    ]
+  },
+  "deployment_config": {
+    "deployment_id": "gold_oil_paper_safety_v1_2_20261205",
+    "timezone": "Asia/Shanghai",
+    "cloud_preopen_enabled": false,
+    "first_formal_date": null,
+    "local_schedule_disabled_verified": false,
+    "phase": "safety_revision_offline_acceptance_only",
+    "actual_orders_enabled": false
+  },
+  "new_formal_records": 0,
+  "new_publication_receipts": 0,
+  "active_version": {
+    "bundle": "冻结版本/20261204T172306245345Z_safety_v1_2",
+    "manifest_sha256": "c67dc3cbe5b5e3d35f7ad0ab52eafdedd42ac89c4cef0f20da43f0cdd783c423"
+  }
+}

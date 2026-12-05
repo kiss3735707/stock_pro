@@ -1,0 +1,64 @@
+{
+  "mode": "rehearsal",
+  "target_date": "2026-12-05",
+  "started_at_utc": "2026-12-04T18:27:12.336356+00:00",
+  "source_run_directory": "演练记录/20261204T182712336356Z",
+  "bundle": "冻结版本/20261204T172306245345Z_safety_v1_2",
+  "bundle_manifest_sha256": "c67dc3cbe5b5e3d35f7ad0ab52eafdedd42ac89c4cef0f20da43f0cdd783c423",
+  "protocol_sha256": "ab849b5693cf8b6943e87c9e112f51414bc6e587e813884db173f653f42b23e6",
+  "preopen_gate_reasons": [
+    "outside_verified_trading_calendar_or_closed",
+    "outside_preopen_window"
+  ],
+  "predictions": [],
+  "skipped_pairs": [
+    {
+      "pair": "gold_chifeng",
+      "reason": "ValueError: Target outside verified calendar/history",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "brent_petrochina",
+      "reason": "ValueError: Target outside verified calendar/history",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "wti_petrochina",
+      "reason": "ValueError: Target outside verified calendar/history",
+      "both_models_skipped": true
+    }
+  ],
+  "input_diagnostics": {
+    "gold_chifeng": {
+      "commodity_daily_parse": {
+        "policy": "strict_daily_bar_no_quote_fill_v1_2",
+        "excluded_appended_quotes": [],
+        "unresolved_duplicates": [],
+        "final_settlement_certified": false
+      }
+    },
+    "brent_petrochina": {
+      "commodity_daily_parse": {
+        "policy": "strict_daily_bar_no_quote_fill_v1_2",
+        "excluded_appended_quotes": [],
+        "unresolved_duplicates": [],
+        "final_settlement_certified": false
+      }
+    },
+    "wti_petrochina": {
+      "commodity_daily_parse": {
+        "policy": "strict_daily_bar_no_quote_fill_v1_2",
+        "excluded_appended_quotes": [],
+        "unresolved_duplicates": [],
+        "final_settlement_certified": false
+      }
+    }
+  },
+  "actual_orders": 0,
+  "execution_status": "signal_only_no_execution_or_realized_profit_claim",
+  "sources_sha256": "3ca9a1a05605ba2f820f095c1bbbdadf6b0b2e193cc8c673a481fd53918d845c",
+  "completed_at_utc": "2026-12-04T18:27:13.615662+00:00",
+  "acceptance_error": "ValueError: Incomplete predictions: require all pair/horizons and zero skipped pairs",
+  "complete_inputs_and_predictions": false,
+  "status": "rehearsal_excluded_from_formal_sample"
+}

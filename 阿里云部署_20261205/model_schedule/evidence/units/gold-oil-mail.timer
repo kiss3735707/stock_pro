@@ -1,0 +1,12 @@
+[Unit]
+Description=Gold oil email report at 09:12 Beijing time every day
+
+[Timer]
+OnCalendar=*-*-* 09:12:00 Asia/Shanghai
+AccuracySec=15s
+RandomizedDelaySec=0
+Persistent=true
+Unit=gold-oil-mail.service
+
+[Install]
+WantedBy=timers.target

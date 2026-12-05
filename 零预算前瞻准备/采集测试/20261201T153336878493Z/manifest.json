@@ -1,0 +1,119 @@
+{
+  "purpose": "one_shot_public_source_connectivity_and_format_preflight",
+  "generated_at_utc": "2026-12-01T15:33:36.896531+00:00",
+  "timezone": "Asia/Shanghai",
+  "config_sha256": "2e5c18fb535404f33def64b645a7a71484244649e649d9abd3c4ecd0579cede8",
+  "attempts": 9,
+  "connectivity_and_format_passes": 0,
+  "formal_preopen_signals": 0,
+  "actual_orders": 0,
+  "automatic_monitoring_started": false,
+  "historical_quote_availability_certified": false,
+  "results": [
+    {
+      "id": "yahoo_GC_F",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=3mo&interval=1d&events=div%2Csplits",
+      "request_started_at_utc": "2026-12-01T15:33:36.879357+00:00",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "response_completed_at_utc": "2026-12-01T15:33:36.896016+00:00",
+      "response_completed_at_beijing": "2026-12-01T23:33:36.896016+08:00",
+      "elapsed_seconds": 0.016659,
+      "past_preopen_availability_certified": false
+    },
+    {
+      "id": "yahoo_BZ_F",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=3mo&interval=1d&events=div%2Csplits",
+      "request_started_at_utc": "2026-12-01T15:33:36.879524+00:00",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "response_completed_at_utc": "2026-12-01T15:33:36.895945+00:00",
+      "response_completed_at_beijing": "2026-12-01T23:33:36.895945+08:00",
+      "elapsed_seconds": 0.016421,
+      "past_preopen_availability_certified": false
+    },
+    {
+      "id": "yahoo_CL_F",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=3mo&interval=1d&events=div%2Csplits",
+      "request_started_at_utc": "2026-12-01T15:33:36.879617+00:00",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "response_completed_at_utc": "2026-12-01T15:33:36.895849+00:00",
+      "response_completed_at_beijing": "2026-12-01T23:33:36.895849+08:00",
+      "elapsed_seconds": 0.016232,
+      "past_preopen_availability_certified": false
+    },
+    {
+      "id": "yahoo_600988.SS",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/600988.SS?range=3mo&interval=1d&events=div%2Csplits",
+      "request_started_at_utc": "2026-12-01T15:33:36.895879+00:00",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "response_completed_at_utc": "2026-12-01T15:33:36.896150+00:00",
+      "response_completed_at_beijing": "2026-12-01T23:33:36.896150+08:00",
+      "elapsed_seconds": 0.000271,
+      "past_preopen_availability_certified": false
+    },
+    {
+      "id": "yahoo_601857.SS",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/601857.SS?range=3mo&interval=1d&events=div%2Csplits",
+      "request_started_at_utc": "2026-12-01T15:33:36.895963+00:00",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "response_completed_at_utc": "2026-12-01T15:33:36.896204+00:00",
+      "response_completed_at_beijing": "2026-12-01T23:33:36.896204+08:00",
+      "elapsed_seconds": 0.000241,
+      "past_preopen_availability_certified": false
+    },
+    {
+      "id": "yahoo_000300.SS",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000300.SS?range=3mo&interval=1d&events=div%2Csplits",
+      "request_started_at_utc": "2026-12-01T15:33:36.896037+00:00",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "response_completed_at_utc": "2026-12-01T15:33:36.896281+00:00",
+      "response_completed_at_beijing": "2026-12-01T23:33:36.896281+08:00",
+      "elapsed_seconds": 0.000244,
+      "past_preopen_availability_certified": false
+    },
+    {
+      "id": "tencent_sh600988",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600988,day,,,70,",
+      "request_started_at_utc": "2026-12-01T15:33:36.896165+00:00",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "response_completed_at_utc": "2026-12-01T15:33:36.896354+00:00",
+      "response_completed_at_beijing": "2026-12-01T23:33:36.896354+08:00",
+      "elapsed_seconds": 0.000189,
+      "past_preopen_availability_certified": false
+    },
+    {
+      "id": "tencent_sh601857",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601857,day,,,70,",
+      "request_started_at_utc": "2026-12-01T15:33:36.896217+00:00",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "response_completed_at_utc": "2026-12-01T15:33:36.896378+00:00",
+      "response_completed_at_beijing": "2026-12-01T23:33:36.896378+08:00",
+      "elapsed_seconds": 0.000161,
+      "past_preopen_availability_certified": false
+    },
+    {
+      "id": "tencent_sh000300",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300,day,,,70,",
+      "request_started_at_utc": "2026-12-01T15:33:36.896294+00:00",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "response_completed_at_utc": "2026-12-01T15:33:36.896455+00:00",
+      "response_completed_at_beijing": "2026-12-01T23:33:36.896455+08:00",
+      "elapsed_seconds": 0.000161,
+      "past_preopen_availability_certified": false
+    }
+  ],
+  "limits": [
+    "A received response certifies only this observation time and these bytes.",
+    "Successful requests do not certify exchange field definitions, licensing, ongoing availability or execution.",
+    "Daily labels and current quote metadata do not identify publication times of all historical closes.",
+    "This run creates no forecasts, trading decisions, simulated fills or backdated preopen records."
+  ]
+}

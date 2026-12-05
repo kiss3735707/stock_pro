@@ -1,0 +1,97 @@
+{
+  "audit_status": "passed_evidence_integrity_checks_network_rehearsal_failed",
+  "archive_sha256": "56b87cdd05bf37a6a90afcf3a9546881db9cc29b278608b3f6aebc6ddc4a3c29",
+  "checksum_entries_verified": 14,
+  "standalone_files_byte_identical_to_zip": true,
+  "raw_responses_verified": 8,
+  "started_at_beijing": "2026-12-03T22:00:43.399222+08:00",
+  "completed_at_beijing": "2026-12-03T22:00:44.875012+08:00",
+  "local_frozen_manifest_files_verified": 19,
+  "reported_bundle_protocol_config_hashes_match_distributed_v1_1": true,
+  "cloud_offline_check_result": {
+    "status": "passed",
+    "checked_at_utc": "2026-12-03T14:00:43.637530+00:00",
+    "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "bundle": "冻结版本/20261203T124238496710Z_urlencode",
+    "manifest_sha256": "c50ef65b240630b5bb0df84ec56afa139b5659d839743502339a19134b9a22ca",
+    "immutable_distribution_files_checked": 63,
+    "frozen_models_checked": 18,
+    "independent_ridge_max_error": 1.3010426069826053e-17,
+    "replay_pair_horizon_rows": 9,
+    "replay_max_feature_error": 0.0,
+    "replay_max_return_error": 1.734723475976807e-18,
+    "replay_max_probability_error": 5.551115123125783e-17,
+    "boundary_tests_passed": 26,
+    "network_requests": 0,
+    "new_formal_records": 0,
+    "scope": "offline only; target-cloud network, scheduling and receipt times are not certified"
+  },
+  "sources_successful": 3,
+  "sources_required": 8,
+  "prediction_rows": 0,
+  "prediction_rows_required": 9,
+  "skipped_pairs": 3,
+  "tencent": [
+    {
+      "symbol": "sh600988",
+      "http_status": 200,
+      "bars": 70,
+      "latest_label": "2026-12-03"
+    },
+    {
+      "symbol": "sh601857",
+      "http_status": 200,
+      "bars": 70,
+      "latest_label": "2026-12-03"
+    },
+    {
+      "symbol": "sh000300",
+      "http_status": 200,
+      "bars": 70,
+      "latest_label": "2026-12-03"
+    }
+  ],
+  "max_tencent_http_clock_skew_seconds": 0.869578,
+  "stocks_compared_to_earlier_2051_yahoo_snapshot": [
+    {
+      "symbol": "sh600988",
+      "days": 26,
+      "ohlc_fields": 104,
+      "missing": [],
+      "mismatches": [],
+      "reference_received_at_utc": "2026-12-03T12:51:28.790216+00:00"
+    },
+    {
+      "symbol": "sh601857",
+      "days": 26,
+      "ohlc_fields": 104,
+      "missing": [],
+      "mismatches": [],
+      "reference_received_at_utc": "2026-12-03T12:51:28.793951+00:00"
+    }
+  ],
+  "csi300_all_70_daily_bars_equal_earlier_snapshot": true,
+  "yahoo": {
+    "http_status": 403,
+    "failed_endpoints": [
+      "yahoo_GC_F",
+      "yahoo_BZ_F",
+      "yahoo_CL_F",
+      "yahoo_600988.SS",
+      "yahoo_601857.SS"
+    ],
+    "all_bodies_identical": true,
+    "bytes_each": 3369,
+    "response_type": "HTML notice saying Yahoo services inaccessible from mainland China",
+    "failure_headers_captured": false,
+    "failure_final_urls_captured": false
+  },
+  "network_egress_location_or_proxy_change_proven": false,
+  "interpretation": "Provider/network accessibility failed. No evidence of a model calculation failure; no current predictions can be validated because none were generated.",
+  "remote_integrity_limit": "Cloud files/config are not supplied; hashes and offline results are self-reported cloud logs consistent with local distribution, not independent remote attestation.",
+  "formal_sample_added": false,
+  "new_network_requests_by_audit": 0,
+  "attachment_code_executed": false
+}

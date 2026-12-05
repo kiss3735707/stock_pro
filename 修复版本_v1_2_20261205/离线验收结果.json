@@ -1,0 +1,91 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-12-04T17:23:22.676416+00:00",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "bundle": "冻结版本/20261204T172306245345Z_safety_v1_2",
+  "manifest_sha256": "c67dc3cbe5b5e3d35f7ad0ab52eafdedd42ac89c4cef0f20da43f0cdd783c423",
+  "immutable_distribution_files_checked": 107,
+  "frozen_models_checked": 18,
+  "independent_ridge_max_error": 2.2985086056692694e-17,
+  "replay_pair_horizon_rows": 9,
+  "replay_max_feature_error": 0.0,
+  "replay_max_return_error": 0.0,
+  "replay_max_probability_error": 0.0,
+  "boundary_tests_passed": 63,
+  "dec4_failure_replay": {
+    "gold_chifeng": {
+      "outcome": "blocked_missing_canonical_daily_close",
+      "error": "Missing or invalid commodity close inside eligible history",
+      "diagnostics": {
+        "commodity_daily_parse": {
+          "policy": "strict_daily_bar_no_quote_fill_v1_2",
+          "excluded_appended_quotes": [
+            {
+              "date": "2026-12-03",
+              "kept_daily_index": 63,
+              "excluded_quote_index": 64,
+              "daily_timestamp": 1796274000,
+              "quote_timestamp": 1796344872,
+              "daily_close": null,
+              "excluded_quote_close": 3760.10009765625,
+              "reason": "Appended non-midnight quote cannot fill a missing daily close"
+            }
+          ],
+          "unresolved_duplicates": [],
+          "final_settlement_certified": false
+        }
+      }
+    },
+    "brent_petrochina": {
+      "outcome": "blocked_missing_canonical_daily_close",
+      "error": "Missing or invalid commodity close inside eligible history",
+      "diagnostics": {
+        "commodity_daily_parse": {
+          "policy": "strict_daily_bar_no_quote_fill_v1_2",
+          "excluded_appended_quotes": [
+            {
+              "date": "2026-12-03",
+              "kept_daily_index": 63,
+              "excluded_quote_index": 64,
+              "daily_timestamp": 1796274000,
+              "quote_timestamp": 1796344505,
+              "daily_close": null,
+              "excluded_quote_close": 90.18000030517578,
+              "reason": "Appended non-midnight quote cannot fill a missing daily close"
+            }
+          ],
+          "unresolved_duplicates": [],
+          "final_settlement_certified": false
+        }
+      }
+    },
+    "wti_petrochina": {
+      "outcome": "blocked_missing_canonical_daily_close",
+      "error": "Missing or invalid commodity close inside eligible history",
+      "diagnostics": {
+        "commodity_daily_parse": {
+          "policy": "strict_daily_bar_no_quote_fill_v1_2",
+          "excluded_appended_quotes": [
+            {
+              "date": "2026-12-03",
+              "kept_daily_index": 63,
+              "excluded_quote_index": 64,
+              "daily_timestamp": 1796274000,
+              "quote_timestamp": 1796344875,
+              "daily_close": null,
+              "excluded_quote_close": 84.36000061035156,
+              "reason": "Appended non-midnight quote cannot fill a missing daily close"
+            }
+          ],
+          "unresolved_duplicates": [],
+          "final_settlement_certified": false
+        }
+      }
+    }
+  },
+  "network_requests": 0,
+  "new_formal_records": 0,
+  "scope": "offline only; target-cloud network, scheduling and receipt times are not certified"
+}

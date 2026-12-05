@@ -1,0 +1,21 @@
+{
+  "started_at_utc": "2026-12-04T17:54:37.583773+00:00",
+  "completed_at_utc": "2026-12-04T17:54:51.349588+00:00",
+  "args": [
+    "/usr/local/bin/workbench",
+    "exec",
+    "-r",
+    "cn-shanghai",
+    "-i",
+    "i-uf67a83ko3dhm31c5tsm",
+    "--timeout",
+    "90",
+    "-c",
+    "python3 /tmp/gold_oil_install_runtime_20261205.py /tmp/gold_oil_runtime_py31214_numpy235_linux_x86_64.tar.gz 91629cb042bae3ba2aa63f05004aa7e3a0fd472b7bccd48bae38f27419806b7c",
+    "-o",
+    "json"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"instance_id\": \"i-uf67a83ko3dhm31c5tsm\",\n  \"session_id\": \"s-89j6fx1a61vlp32fw\",\n  \"request_id\": \"r-1796406877592100000\",\n  \"command\": \"python3 /tmp/gold_oil_install_runtime_20261205.py /tmp/gold_oil_runtime_py31214_numpy235_linux_x86_64.tar.gz 91629cb042bae3ba2aa63f05004aa7e3a0fd472b7bccd48bae38f27419806b7c\",\n  \"exit_code\": 0,\n  \"stdout\": \"Python 3.12.14\\nProcessing /opt/gold_oil_paper/runtime/py31214_numpy235/wheels/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl\\nInstalling collected packages: numpy\\nSuccessfully installed numpy-2.3.5\\n3.12.14 2.3.5\\n{\\n  \\\"status\\\": \\\"runtime_installed_offline\\\",\\n  \\\"bundle_sha256\\\": \\\"91629cb042bae3ba2aa63f05004aa7e3a0fd472b7bccd48bae38f27419806b7c\\\",\\n  \\\"python\\\": \\\"3.12.14\\\",\\n  \\\"numpy\\\": \\\"2.3.5\\\",\\n  \\\"application_root\\\": \\\"/opt/gold_oil_paper/releases/v1_2_20261205/gold_oil_paper_v1_2\\\",\\n  \\\"runtime_files_verified\\\": 4512,\\n  \\\"network_requests\\\": 0\\n}\\n\",\n  \"output\": \"Python 3.12.14\\nProcessing /opt/gold_oil_paper/runtime/py31214_numpy235/wheels/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl\\nInstalling collected packages: numpy\\nSuccessfully installed numpy-2.3.5\\n3.12.14 2.3.5\\n{\\n  \\\"status\\\": \\\"runtime_installed_offline\\\",\\n  \\\"bundle_sha256\\\": \\\"91629cb042bae3ba2aa63f05004aa7e3a0fd472b7bccd48bae38f27419806b7c\\\",\\n  \\\"python\\\": \\\"3.12.14\\\",\\n  \\\"numpy\\\": \\\"2.3.5\\\",\\n  \\\"application_root\\\": \\\"/opt/gold_oil_paper/releases/v1_2_20261205/gold_oil_paper_v1_2\\\",\\n  \\\"runtime_files_verified\\\": 4512,\\n  \\\"network_requests\\\": 0\\n}\\n\",\n  \"stderr\": \"\",\n  \"started_at\": \"2026-12-05T01:54:37+08:00\",\n  \"duration\": \"13.756s\"\n}\n",
+  "stderr": ""
+}

@@ -1,0 +1,21 @@
+{
+  "started_at_utc": "2026-12-04T17:58:28.931084+00:00",
+  "completed_at_utc": "2026-12-04T17:58:34.133252+00:00",
+  "args": [
+    "/usr/local/bin/workbench",
+    "exec",
+    "-r",
+    "cn-shanghai",
+    "-i",
+    "i-uf67a83ko3dhm31c5tsm",
+    "--timeout",
+    "30",
+    "-c",
+    "getent ahosts query1.finance.yahoo.com; ip -4 route show default; ip -6 route show default; curl -4 -I --connect-timeout 5 --max-time 10 https://query1.finance.yahoo.com/; python3 -c \"import urllib.request; print({k: bool(v) for k,v in urllib.request.getproxies().items()})\"",
+    "-o",
+    "json"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"instance_id\": \"i-uf67a83ko3dhm31c5tsm\",\n  \"session_id\": \"s-89j6fx1a61vlp32fw\",\n  \"request_id\": \"r-1796407108939499000\",\n  \"command\": \"getent ahosts query1.finance.yahoo.com; ip -4 route show default; ip -6 route show default; curl -4 -I --connect-timeout 5 --max-time 10 https://query1.finance.yahoo.com/; python3 -c \\\"import urllib.request; print({k: bool(v) for k,v in urllib.request.getproxies().items()})\\\"\",\n  \"exit_code\": 0,\n  \"stdout\": \"69.147.80.12    STREAM edge.gycpi.b.yahoodns.net\\n69.147.80.12    DGRAM  \\n69.147.80.12    RAW    \\n69.147.80.15    STREAM \\n69.147.80.15    DGRAM  \\n69.147.80.15    RAW    \\n2001:4998:64:800::6000 STREAM \\n2001:4998:64:800::6000 DGRAM  \\n2001:4998:64:800::6000 RAW    \\n2001:4998:64:800::6001 STREAM \\n2001:4998:64:800::6001 DGRAM  \\n2001:4998:64:800::6001 RAW    \\ndefault via 172.28.79.253 dev eth0 proto dhcp src 172.28.72.0 metric 100 \\n{}\\n\",\n  \"output\": \"69.147.80.12    STREAM edge.gycpi.b.yahoodns.net\\n69.147.80.12    DGRAM  \\n69.147.80.12    RAW    \\n69.147.80.15    STREAM \\n69.147.80.15    DGRAM  \\n69.147.80.15    RAW    \\n2001:4998:64:800::6000 STREAM \\n2001:4998:64:800::6000 DGRAM  \\n2001:4998:64:800::6000 RAW    \\n2001:4998:64:800::6001 STREAM \\n2001:4998:64:800::6001 DGRAM  \\n2001:4998:64:800::6001 RAW    \\ndefault via 172.28.79.253 dev eth0 proto dhcp src 172.28.72.0 metric 100 \\n{}\\n\",\n  \"stderr\": \"  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\\n                                 Dload  Upload  Total   Spent   Left   Speed\\n\\r  0      0   0      0   0      0      0      0                              0\\r  0      0   0      0   0      0      0      0           00:01              0\\r  0      0   0      0   0      0      0      0           00:02              0\\r  0      0   0      0   0      0      0      0           00:03              0\\r  0      0   0      0   0      0      0      0           00:04              0\\ncurl: (28) Connection timed out after 5002 milliseconds\\n\",\n  \"started_at\": \"2026-12-05T01:58:28+08:00\",\n  \"duration\": \"5.193s\"\n}\n",
+  "stderr": ""
+}

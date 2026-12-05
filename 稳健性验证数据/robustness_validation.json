@@ -1,0 +1,9 @@
+{
+  "all_passed": true,
+  "folds_checked": 297,
+  "row_predictions_checked": 5907,
+  "independent_training_residual_values_checked": 478282,
+  "independent_score_groups_checked": 45,
+  "second_source_hashes_checked": 8,
+  "alternative_source_score_groups_checked": 12
+}

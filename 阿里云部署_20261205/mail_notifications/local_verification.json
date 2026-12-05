@@ -1,0 +1,14 @@
+{
+  "archive_sha256_verified": "56283ccb6484bfb860b3e56c89b60a082ac4a0cad3e03585154fba893bd8d265",
+  "archive_bytes": 3462,
+  "archive_credential_files_excluded": true,
+  "local_script_matches_deployed": true,
+  "timer_active": true,
+  "timer_enabled": true,
+  "first_scheduled_beijing": "2026-12-05 09:12:00",
+  "tests_passed": 11,
+  "test_mail_smtp_accepted": true,
+  "inbox_delivery_verified": false,
+  "model_formal_enabled": false,
+  "protected_files_checked": 107
+}

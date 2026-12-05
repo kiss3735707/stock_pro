@@ -1,0 +1,14 @@
+{
+  "immutable_files_checked": 107,
+  "deployment_config": {
+    "deployment_id": "gold_oil_paper_safety_v1_2_20261205",
+    "timezone": "Asia/Shanghai",
+    "cloud_preopen_enabled": false,
+    "first_formal_date": null,
+    "local_schedule_disabled_verified": false,
+    "phase": "safety_revision_offline_acceptance_only",
+    "actual_orders_enabled": false
+  },
+  "formal_records": 0,
+  "publication_receipts": 0
+}

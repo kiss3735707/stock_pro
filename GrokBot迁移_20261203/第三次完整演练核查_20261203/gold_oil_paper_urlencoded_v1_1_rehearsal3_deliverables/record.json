@@ -1,0 +1,35 @@
+{
+  "mode": "rehearsal",
+  "target_date": "2026-12-03",
+  "started_at_utc": "2026-12-03T14:00:43.639693+00:00",
+  "source_run_directory": "演练记录/20261203T140043639693Z",
+  "bundle": "冻结版本/20261203T124238496710Z_urlencode",
+  "bundle_manifest_sha256": "c50ef65b240630b5bb0df84ec56afa139b5659d839743502339a19134b9a22ca",
+  "protocol_sha256": "b63dcb9cbfe490ef7aaa20212c8ad39891091cd2560f024e392f09b415fdf18b",
+  "preopen_gate_reasons": [
+    "outside_preopen_window"
+  ],
+  "predictions": [],
+  "skipped_pairs": [
+    {
+      "pair": "gold_chifeng",
+      "reason": "ValueError: HTTP 403",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "brent_petrochina",
+      "reason": "ValueError: HTTP 403",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "wti_petrochina",
+      "reason": "ValueError: HTTP 403",
+      "both_models_skipped": true
+    }
+  ],
+  "actual_orders": 0,
+  "execution_status": "signal_only_no_execution_or_realized_profit_claim",
+  "sources_sha256": "4e0fd9a5757fcbde2f86ab7b1cd5b1708243361b33f04d14b87dd730d0e1e214",
+  "completed_at_utc": "2026-12-03T14:00:44.873626+00:00",
+  "status": "rehearsal_excluded_from_formal_sample"
+}

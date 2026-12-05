@@ -1,0 +1,14 @@
+{
+  "source": "live_authorized_alternative_subscription",
+  "selected_node_index": 32,
+  "selected_region_label": "US",
+  "protocol": "vless",
+  "transport": "tcp",
+  "reality": true,
+  "tls_verification_enabled": true,
+  "config_sha256": "0cabbbd1070e87d85e90f4025226c923358f7e1d9457bfa215ba7519755cd74e",
+  "subscription_sha256": "6464f8954b95ec52c2e7922107ccc29bc1b17f907700aaa7e84c0f5610c307fa",
+  "subscription_node_count": 50,
+  "automatic_switching": false,
+  "subscription_refresh_enabled": false
+}

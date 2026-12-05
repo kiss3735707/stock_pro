@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-01",
+  "input_sha256": {
+    "预测研究数据/forecast_dataset.json": "356a5a3481d761491d5f79662218f8e15cdf823f10c32254155345e71879ec58",
+    "预测研究数据/forecast_results.json": "4e16d6cdf1de0110ed0b87a64d01705aab4a32e940a5d219ee04c6227d2777d5",
+    "预测研究数据/rolling_predictions.json": "2c6fca77e822f99a8c58621f10c5ea2add2f54f8ba5d4a7e4736f9629bcbaa4d",
+    "交易模拟审计方案_20261201.md": "93fa6cc64b0db31b638f4280dcb2e02b8220a989bc0cd13062d15de21d5e7c03"
+  },
+  "total_ledger_rows": 1142,
+  "summary": {
+    "gold_chifeng": {
+      "controls": {
+        "trades": 155,
+        "reproduced_original_path_return": 1.3343110254344315,
+        "all_date_order_checks_passed": true,
+        "flags": {
+          "crosses_ex_dividend": 2,
+          "exit_limit_reference_missing": 2
+        },
+        "max_adjusted_vs_cash_dividend_return_difference": 0.0004927858606279534,
+        "contemporaneous_quote_and_auction_execution": "not_verified"
+      },
+      "augmented": {
+        "trades": 153,
+        "reproduced_original_path_return": 2.060101550601199,
+        "all_date_order_checks_passed": true,
+        "flags": {
+          "exit_limit_reference_missing": 1,
+          "crosses_ex_dividend": 1
+        },
+        "max_adjusted_vs_cash_dividend_return_difference": 0.0004927858606279534,
+        "contemporaneous_quote_and_auction_execution": "not_verified"
+      }
+    },
+    "brent_petrochina": {
+      "controls": {
+        "trades": 210,
+        "reproduced_original_path_return": 1.5170272563352634,
+        "all_date_order_checks_passed": true,
+        "flags": {
+          "crosses_ex_dividend": 3
+        },
+        "max_adjusted_vs_cash_dividend_return_difference": 0.0006262980694723419,
+        "contemporaneous_quote_and_auction_execution": "not_verified"
+      },
+      "augmented": {
+        "trades": 206,
+        "reproduced_original_path_return": 2.5231093141628307,
+        "all_date_order_checks_passed": true,
+        "flags": {
+          "crosses_ex_dividend": 3
+        },
+        "max_adjusted_vs_cash_dividend_return_difference": 0.0006262980694723419,
+        "contemporaneous_quote_and_auction_execution": "not_verified"
+      }
+    },
+    "wti_petrochina": {
+      "controls": {
+        "trades": 210,
+        "reproduced_original_path_return": 1.5106821201467193,
+        "all_date_order_checks_passed": true,
+        "flags": {
+          "crosses_ex_dividend": 3
+        },
+        "max_adjusted_vs_cash_dividend_return_difference": 0.0006262980694723419,
+        "contemporaneous_quote_and_auction_execution": "not_verified"
+      },
+      "augmented": {
+        "trades": 208,
+        "reproduced_original_path_return": 2.373845749992048,
+        "all_date_order_checks_passed": true,
+        "flags": {
+          "crosses_ex_dividend": 3
+        },
+        "max_adjusted_vs_cash_dividend_return_difference": 0.00036187829939149374,
+        "contemporaneous_quote_and_auction_execution": "not_verified"
+      }
+    }
+  }
+}

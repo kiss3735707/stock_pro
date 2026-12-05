@@ -1,0 +1,15 @@
+{
+  "status": "installed_preview_ready_timer_not_enabled",
+  "preview": {
+    "date": "2026-12-05",
+    "headline": "休市日，无正式预测",
+    "prediction_rows": 0,
+    "formal_verified": false,
+    "run_count": 4
+  },
+  "script_sha256": "5bd54093d64e6ecb13b122a8e1d29df98a772f802af7d1d5392c90210086354e",
+  "email_schedule": "daily 09:12 Asia/Shanghai",
+  "model_schedule_created": false,
+  "formal_preopen_enabled": false,
+  "test_message_sent": false
+}

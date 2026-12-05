@@ -1,0 +1,82 @@
+{
+  "status": "passed_offline_evidence_validation",
+  "archive_sha256": "8f8acbf60ceaf401ef20258d9577ea1e9390c2e07de67acd710bb009807aa89d",
+  "listed_file_hashes_verified": 17,
+  "raw_responses_independently_parsed": 12,
+  "started_at_beijing": "2026-12-03T21:41:50.311868+08:00",
+  "completed_at_beijing": "2026-12-03T21:42:29.443372+08:00",
+  "counts": {
+    "serial": 6,
+    "concurrent": 6
+  },
+  "statuses": {
+    "200": 12
+  },
+  "petrochina_statuses": {
+    "serial": [
+      200,
+      200
+    ],
+    "concurrent": [
+      200,
+      200
+    ]
+  },
+  "group_timing": [
+    {
+      "group": 1,
+      "mode": "serial",
+      "three_request_overlap_seconds": 0.0,
+      "gap_to_next_group_seconds": 10.000676
+    },
+    {
+      "group": 2,
+      "mode": "concurrent",
+      "three_request_overlap_seconds": 0.917618,
+      "gap_to_next_group_seconds": 10.001317
+    },
+    {
+      "group": 3,
+      "mode": "concurrent",
+      "three_request_overlap_seconds": 1.025121,
+      "gap_to_next_group_seconds": 10.000297
+    },
+    {
+      "group": 4,
+      "mode": "serial",
+      "three_request_overlap_seconds": 0.0,
+      "gap_to_next_group_seconds": null
+    }
+  ],
+  "max_http_clock_skew_seconds": 1.120603,
+  "same_symbol_all_four_daily_sequences_identical": true,
+  "stocks_cross_checked_to_earlier_yahoo_snapshot": [
+    {
+      "symbol": "sh600988",
+      "required_days": 26,
+      "ohlc_fields": 104,
+      "mismatches": [],
+      "reference_received_at_utc": "2026-12-03T12:51:28.790216+00:00"
+    },
+    {
+      "symbol": "sh601857",
+      "required_days": 26,
+      "ohlc_fields": 104,
+      "mismatches": [],
+      "reference_received_at_utc": "2026-12-03T12:51:28.793951+00:00"
+    }
+  ],
+  "market_daily_sequence_matches_earlier_2051_tencent": true,
+  "script_is_byte_identical_to_provided_script": false,
+  "provided_script_sha256": "c24df750d8965b978db0ddf8537bb4aa54c7844531e690a3640f99390cb25159",
+  "actual_script_sha256": "cf5031c76b0ae7f96e2b29756b690d23ca9660b6f9846464466c1ecf9ef570b5",
+  "actual_script_review": "Separate Grok-generated implementation; same 4 group order, URL/UA/timeout and 12 top-level calls. Its JSON classifier is weaker; auditor independently validated all OHLCV.",
+  "redirect_history_recorded": false,
+  "proxy_and_network_egress_unchanged_independently_verified": false,
+  "request_count_limit": "12 recorded top-level urlopen requests consistent with source plan; no packet or platform-wide audit proves total outbound network count.",
+  "conclusion": "No failure reproduced. No evidence here that serial is more reliable. Three-Tencent-only test is not the original full eight-endpoint collector.",
+  "next_step": "Keep V1.1 unchanged. One separately retained full eight-endpoint rehearsal; no retry or fallback, then review complete 9 pair-horizon outputs.",
+  "attachment_code_executed": false,
+  "new_network_requests": 0,
+  "new_formal_signals": 0
+}

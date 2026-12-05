@@ -1,0 +1,25 @@
+# Operating-system files and generated Python caches.
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Private runtime configuration. Keep credentials out of repository history.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+smtp_password
+.secrets/
+secrets/
+
+# Downloaded runtimes and installers; their manifests and receipts stay tracked.
+/阿里云部署_20261205/installers/python-managed/
+/阿里云部署_20261205/installers/uv-mac
+/阿里云部署_20261205/installers/*.whl
+/阿里云部署_20261205/installers/gold_oil_runtime_*.tar.gz
+/阿里云部署_20261205/proxy_setup/mihomo
+/阿里云部署_20261205/proxy_setup/mihomo-*.gz

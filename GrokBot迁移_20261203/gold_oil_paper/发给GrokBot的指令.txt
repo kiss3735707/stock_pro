@@ -1,0 +1,9 @@
+请帮我部署附件中的黄金／原油A股盘前纸面模拟项目，当前只做迁移验收和联网演练。
+
+1. 先确认你能实际访问附件、解压文件、执行Python命令，并能把文件保存在跨会话持久化的云端目录。缺任一能力就如实说明，不要仅回复“已部署”。不要购买服务、使用付费行情或索要券商账号。先读gold_oil_paper/先读我_部署说明.md。
+2. 在持久化的可写POSIX目录解压，建议/workspace/gold_oil_paper，不覆盖已有目录。创建Python3.12虚拟环境，安装requirements.txt中的NumPy2.3.5。若环境不支持要求的版本，报告实际情况，不擅自改代码或依赖限制。
+3. 执行.venv/bin/python cloud_run.py check，再执行.venv/bin/python -m unittest test_cloud -v。保留实际输出、时间、工作目录、Python及NumPy版本。不要修改paper.py、protocol.json、active_version.json或冻结目录，也不要重新freeze或训练。
+4. 离线验收全部通过后执行一次.venv/bin/python cloud_run.py rehearsal。核对8个公开接口和9条不同配对/窗口记录。失败保留实际原始响应与错误，不换源、不填数、不循环尝试，不把演练当正式样本。
+5. 将本次cloud_logs JSON和演练record.json、sources.json、运行说明.md作为附件返回，说明云端路径、采集起止北京时间、8接口结果、9条预测是否齐全、SHA256及失败原因。必须提供可下载文件，而不只描述文件名。
+6. 暂时保持deployment_config.json中的cloud_preopen_enabled=false，不建立定时任务，不运行preopen，不关闭本机任务。Codex中原有2026年12月4日08:50的本机一次任务尚未切换。先把云端验收结果交给我核对；切换时需停用相应本机任务并明确新任务的完整年月日、08:50及Asia/Shanghai时区。同一配对同一天只能算一个样本。
+7. 演练通过也不代表定时能力已验证。请同时说明你实际具备何种持久化、时区和定时功能，以及是否有独立于我本机运行的执行环境。不要以账号已开通代替这些能力验证。

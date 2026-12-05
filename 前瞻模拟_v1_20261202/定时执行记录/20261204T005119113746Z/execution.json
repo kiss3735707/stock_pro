@@ -1,0 +1,17 @@
+{
+  "automation_id": "12-4-08-50",
+  "started_at_utc": "2026-12-04T00:51:19.113746+00:00",
+  "started_at_beijing": "2026-12-04T08:51:19.113746+08:00",
+  "frozen_files_before": {
+    "paper.py": "005eadaaf3e6f84e818bcd574a41140063e9543a68990a4cd2836e351bf50a5c",
+    "protocol.json": "1474f4f888ce0ad19608b765e8e4cdb84937e2fcc78dceb01c38c152123ccb8e",
+    "active_version.json": "59a1f855b572337db0cd0204d3ec509025eff315c75fbad1a5e3e5d507885479"
+  },
+  "returncode": 0,
+  "completed_at_utc": "2026-12-04T00:51:20.808839+00:00",
+  "frozen_files_after": {
+    "paper.py": "005eadaaf3e6f84e818bcd574a41140063e9543a68990a4cd2836e351bf50a5c",
+    "protocol.json": "1474f4f888ce0ad19608b765e8e4cdb84937e2fcc78dceb01c38c152123ccb8e",
+    "active_version.json": "59a1f855b572337db0cd0204d3ec509025eff315c75fbad1a5e3e5d507885479"
+  }
+}

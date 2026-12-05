@@ -1,0 +1,45 @@
+{
+  "audit_report": "/Volumes/SSD - Data/素材/投资研究/黄金原油事件研究_20261130/交易模拟审计报告_20261201.md",
+  "readable_ledger": "/Volumes/SSD - Data/素材/投资研究/黄金原油事件研究_20261130/逐笔现金账本_20261201.md",
+  "primary_yahoo_cumulative_returns": {
+    "gold_chifeng": {
+      "controls": 1.1608095999999986,
+      "augmented": 1.6115183000000006
+    },
+    "brent_petrochina": {
+      "controls": 1.2613453,
+      "augmented": 2.037568399999998
+    },
+    "wti_petrochina": {
+      "controls": 1.2569241000000009,
+      "augmented": 1.9178663000000005
+    }
+  },
+  "validation": {
+    "status": "passed",
+    "date": "2026-12-01",
+    "independently_reconstructed_accounts": 72,
+    "cash_ledger_trade_rows": 12354,
+    "cash_ledger_day_rows": 50976,
+    "paired_statistics_blocks_checked": 18,
+    "maximum_cash_reconstruction_difference_rmb": 4.07e-10,
+    "checks": [
+      "Decimal fees, daily cash and marked NAV",
+      "100-share lots and affordable next-lot rejection",
+      "preopen reference-price budget",
+      "no same-day or overlapping resale",
+      "dividend rights, pay dates and tax reserve",
+      "frozen-signal entry and calendar phases",
+      "cash-zero paired attribution",
+      "all source/plan hashes"
+    ],
+    "not_verified": [
+      "historical commodity quote versions and release times",
+      "single-contract roll construction",
+      "historical special-status daily official price limits",
+      "auction queue, liquidity, actual order acceptance or fills",
+      "true prospective performance"
+    ]
+  },
+  "conclusion": "conditional profitability survives on original paths; stable incremental realizable benefit not established"
+}

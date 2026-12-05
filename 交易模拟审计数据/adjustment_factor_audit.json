@@ -1,0 +1,83 @@
+{
+  "600988.SS": {
+    "material_change_threshold": 1e-05,
+    "changes": [
+      {
+        "date": "2024-05-29",
+        "relative_factor_change": 0.0028934824749342614,
+        "matches_recorded_exdate": true
+      },
+      {
+        "date": "2025-06-27",
+        "relative_factor_change": 0.006339143939902758,
+        "matches_recorded_exdate": true
+      },
+      {
+        "date": "2026-05-27",
+        "relative_factor_change": 0.008454417641337697,
+        "matches_recorded_exdate": true
+      }
+    ],
+    "unexplained_material_changes": [],
+    "vendor_split_events": {},
+    "limitation": "vendor-archive internal consistency only; not a complete exchange corporate-action certification"
+  },
+  "601857.SS": {
+    "material_change_threshold": 1e-05,
+    "changes": [
+      {
+        "date": "2022-06-28",
+        "relative_factor_change": 0.018175996881424794,
+        "matches_recorded_exdate": true
+      },
+      {
+        "date": "2022-09-20",
+        "relative_factor_change": 0.03935550498924312,
+        "matches_recorded_exdate": true
+      },
+      {
+        "date": "2023-06-28",
+        "relative_factor_change": 0.02929403849749912,
+        "matches_recorded_exdate": true
+      },
+      {
+        "date": "2023-09-20",
+        "relative_factor_change": 0.025893936295541486,
+        "matches_recorded_exdate": true
+      },
+      {
+        "date": "2024-06-26",
+        "relative_factor_change": 0.023421382721844797,
+        "matches_recorded_exdate": true
+      },
+      {
+        "date": "2024-09-19",
+        "relative_factor_change": 0.02806122418672974,
+        "matches_recorded_exdate": true
+      },
+      {
+        "date": "2025-06-25",
+        "relative_factor_change": 0.0287026318124044,
+        "matches_recorded_exdate": true
+      },
+      {
+        "date": "2025-09-17",
+        "relative_factor_change": 0.026128278745693345,
+        "matches_recorded_exdate": true
+      },
+      {
+        "date": "2026-06-26",
+        "relative_factor_change": 0.02837692144205084,
+        "matches_recorded_exdate": true
+      },
+      {
+        "date": "2026-09-16",
+        "relative_factor_change": 0.023963155999416008,
+        "matches_recorded_exdate": true
+      }
+    ],
+    "unexplained_material_changes": [],
+    "vendor_split_events": {},
+    "limitation": "vendor-archive internal consistency only; not a complete exchange corporate-action certification"
+  }
+}

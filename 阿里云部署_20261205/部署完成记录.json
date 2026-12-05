@@ -1,0 +1,141 @@
+{
+  "status": "program_deployed_offline_passed_network_acceptance_blocked",
+  "date_beijing": "2026-12-05",
+  "region": "cn-shanghai",
+  "instance_id": "i-uf67a83ko3dhm31c5tsm",
+  "os": "Ubuntu 26.04.1 LTS x86_64",
+  "cpu": 2,
+  "memory_mb": 1735,
+  "application_root": "/opt/gold_oil_paper/releases/v1_2_20261205/gold_oil_paper_v1_2",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "offline": {
+    "mode": "check",
+    "returncode": 0,
+    "status": "offline_acceptance_passed",
+    "started_at_utc": "2026-12-04T17:55:56.042781+00:00",
+    "completed_at_utc": "2026-12-04T17:55:57.824383+00:00",
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "protected_files_checked": 107,
+    "models_checked": 18,
+    "tests_passed": 63,
+    "independent_ridge_max_error": 1.3010426069826053e-17,
+    "prediction_rows": 0,
+    "skipped_pairs": null,
+    "acceptance_error": null,
+    "error": null
+  },
+  "historical_replay_errors": {
+    "replay_max_feature_error": 0.0,
+    "replay_max_return_error": 1.734723475976807e-18,
+    "replay_max_probability_error": 5.551115123125783e-17
+  },
+  "rehearsal": {
+    "mode": "rehearsal",
+    "returncode": 2,
+    "status": "network_rehearsal_incomplete",
+    "started_at_utc": "2026-12-04T17:56:27.869353+00:00",
+    "completed_at_utc": "2026-12-04T17:57:49.832800+00:00",
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "protected_files_checked": 107,
+    "models_checked": 18,
+    "tests_passed": 63,
+    "independent_ridge_max_error": 1.3010426069826053e-17,
+    "prediction_rows": 0,
+    "skipped_pairs": [
+      {
+        "pair": "gold_chifeng",
+        "reason": "ValueError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "both_models_skipped": true
+      },
+      {
+        "pair": "brent_petrochina",
+        "reason": "ValueError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "both_models_skipped": true
+      },
+      {
+        "pair": "wti_petrochina",
+        "reason": "ValueError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "both_models_skipped": true
+      }
+    ],
+    "acceptance_error": "ValueError: Incomplete predictions: require all pair/horizons and zero skipped pairs",
+    "error": null,
+    "sources": [
+      {
+        "id": "yahoo_GC_F",
+        "http_status": null,
+        "ok": false,
+        "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "elapsed_seconds": 40.165418
+      },
+      {
+        "id": "yahoo_BZ_F",
+        "http_status": null,
+        "ok": false,
+        "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "elapsed_seconds": 40.172205
+      },
+      {
+        "id": "yahoo_CL_F",
+        "http_status": null,
+        "ok": false,
+        "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "elapsed_seconds": 40.169561
+      },
+      {
+        "id": "yahoo_600988.SS",
+        "http_status": null,
+        "ok": false,
+        "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "elapsed_seconds": 40.165137
+      },
+      {
+        "id": "yahoo_601857.SS",
+        "http_status": null,
+        "ok": false,
+        "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "elapsed_seconds": 40.145383
+      },
+      {
+        "id": "tencent_sh600988",
+        "http_status": 200,
+        "ok": true,
+        "error": null,
+        "elapsed_seconds": 0.108455
+      },
+      {
+        "id": "tencent_sh601857",
+        "http_status": 200,
+        "ok": true,
+        "error": null,
+        "elapsed_seconds": 0.112989
+      },
+      {
+        "id": "tencent_sh000300",
+        "http_status": 200,
+        "ok": true,
+        "error": null,
+        "elapsed_seconds": 0.111498
+      }
+    ]
+  },
+  "evidence_archive_sha256": "22c0588f85033f9b638237ba8ca6ed28543fdd0c0f463b7f0bd9eda7649fe425",
+  "downloaded_raw_response_files_verified": 3,
+  "protected_files_checked_after_rehearsal": 107,
+  "formal_records": 0,
+  "publication_receipts": 0,
+  "cloud_preopen_enabled": false,
+  "scheduler_created": false,
+  "network_quote_collection_attempts": 1,
+  "diagnostic": {
+    "dns_resolves": true,
+    "ipv4_root_head": "connection_timeout_after_5_seconds",
+    "ipv6_default_route_present": false,
+    "explicit_environment_proxy_present": false,
+    "root_cause_not_proven": true
+  },
+  "next_step": "Resolve Yahoo connectivity, then trading-day preopen validation and explicit cutover."
+}

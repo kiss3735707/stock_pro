@@ -1,0 +1,63 @@
+{
+  "scope": "read-only local inspection; no metadata service probe; no egress IP query; no formal records",
+  "inspected_at_beijing": "2026-12-03 22:11:12 +0800",
+  "platform_provided": {
+    "hostname": "grok-bot-vm-152970107",
+    "os": "Debian GNU/Linux 13 (trixie)",
+    "kernel": "Linux 6.12.113+ x86_64",
+    "clock_observed": "2026-12-03 22:11:12 CST",
+    "tz_env": "unset",
+    "lang": "C.UTF-8",
+    "local_ipv4_interface": "enp0s3",
+    "local_ipv4": "172.30.0.2/24",
+    "default_route": "via 172.30.0.1 dev enp0s3",
+    "dns_nameserver": "10.0.0.2",
+    "region_or_zone_env_keys_found": [],
+    "dmi_sys_vendor_product": "unreadable",
+    "cloud_init_dir": "not present",
+    "cloud_metadata_probed": false,
+    "machine_id_file_present": true,
+    "machine_id_value": "(withheld)"
+  },
+  "proxy_check": {
+    "http_proxy_https_proxy_all_proxy_no_proxy_set": false,
+    "urllib_request_getproxies": {},
+    "urllib_request_getproxies_environment": {},
+    "note": "checked HTTP(S)_PROXY, ALL_PROXY, NO_PROXY and lowercase variants; no values were set"
+  },
+  "historical_comparison_from_existing_logs": {
+    "20_51_rehearsal_log": "/workspace/gold_oil_paper_urlencoded_v1_1/cloud_logs/20261203T125128370664Z.json",
+    "22_00_rehearsal_log": "/workspace/gold_oil_paper_urlencoded_v1_1/cloud_logs/20261203T140043399222Z.json",
+    "comparable_fields_identical": {
+      "deployment_id": "grok_cloud_urlencoded_v1_1_20261203",
+      "config_sha256": "964dae78adbd4ccfa8549f4d56f29344fd14c783a1ae290d9a543ff9319ec6c2",
+      "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+      "python": "3.12.16",
+      "numpy": "2.3.5",
+      "gc_f_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=3mo&interval=1d&events=div%2Csplits"
+    },
+    "yahoo_GC_F_20_51": {
+      "ok": true,
+      "http_status": 200,
+      "bytes": 7050,
+      "sha256": "7ce5fd41f49272f08b4a2a5978afda46cee62bb6ac415b5febfb7c38197619c1",
+      "elapsed_seconds": 0.084452,
+      "final_url_same_as_request": true,
+      "started_at_utc": "2026-12-03T12:51:28.602368+00:00"
+    },
+    "yahoo_GC_F_22_00": {
+      "ok": false,
+      "http_status": 403,
+      "bytes": 3369,
+      "sha256": "b65a7e7bf75ac9e294b4876d46525966682c9ef5ab0f745ea654b4de340b857a",
+      "elapsed_seconds": 0.064238,
+      "started_at_utc": "2026-12-03T14:00:43.648568+00:00"
+    },
+    "missing_evidence": [
+      "Neither rehearsal log records public egress IP, geo, or platform region/AZ.",
+      "No hostname or instance identity is stored in those logs, so this VM hostname cannot be cryptographically tied to the 20:51 process from the log files alone.",
+      "20:51 sources do not keep full response headers (Server/Via etc.), only http_date and final_url.",
+      "Cloud instance metadata was not queried."
+    ]
+  }
+}

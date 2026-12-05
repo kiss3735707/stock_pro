@@ -1,0 +1,9 @@
+{
+  "deployment_id": "grok_cloud_urlencoded_v1_1_20261203",
+  "timezone": "Asia/Shanghai",
+  "cloud_preopen_enabled": false,
+  "first_formal_date": null,
+  "local_schedule_disabled_verified": false,
+  "phase": "new_transport_revision_rehearsal_acceptance_only",
+  "actual_orders_enabled": false
+}

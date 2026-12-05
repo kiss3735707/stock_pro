@@ -1,0 +1,13 @@
+{
+  "cloud_preopen_enabled": true,
+  "first_formal_date": "2026-12-07",
+  "first_trigger_beijing": "2026-12-07 08:50:00",
+  "model_timer_enabled": true,
+  "model_timer_active": true,
+  "mail_schedule_beijing": "Every day 09:12",
+  "actual_orders_enabled": false,
+  "first_live_trading_day_acceptance_pending": true,
+  "immutable_files_checked": 107,
+  "evidence_sha256": "4663a48ccf3d128b04371e815adb04a943dc524e6dd8b4eb0c276c9efe5752b3",
+  "commissioned_at_utc": "2026-12-04T19:00:35.672814+00:00"
+}

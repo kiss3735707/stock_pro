@@ -1,0 +1,789 @@
+{
+  "snapshot_date_beijing": "2026-12-02",
+  "root": "/Volumes/SSD - Data/素材/投资研究/黄金原油事件研究_20261130",
+  "files": [
+    {
+      "path": "交易模拟审计报告_20261201.md",
+      "bytes": 20844,
+      "sha256": "6a18f6f9d716171be0aff6dac34331eda0565d84a0cc8880e93e1c67993b71aa"
+    },
+    {
+      "path": "交易模拟审计数据/adjustment_factor_audit.json",
+      "bytes": 2402,
+      "sha256": "8c7c767d6d1d0a7136406373dd376eeb5eb70a5171870f1869755d45dfb04ef9"
+    },
+    {
+      "path": "交易模拟审计数据/audit_input_manifest.json",
+      "bytes": 3105,
+      "sha256": "14711385d736acf023929d81d8ed7c71ef23b2af2457fb9e733be864cfd918cd"
+    },
+    {
+      "path": "交易模拟审计数据/cash_ledgers.json",
+      "bytes": 32150675,
+      "sha256": "6d68118f599c3c9051701f8010e02ddea2fda649177cf260f3c6fd484854eb3e"
+    },
+    {
+      "path": "交易模拟审计数据/cash_sensitivity_summary.json",
+      "bytes": 221585,
+      "sha256": "960877360c2a745ef8088e10b1319abe88b42317c06268e4a720262a48cad1a8"
+    },
+    {
+      "path": "交易模拟审计数据/corporate_actions_and_rules.json",
+      "bytes": 4625,
+      "sha256": "4414c90eac407b12f3e44bee9b456645fa35642bfc624c5f9b88515014e93fdf"
+    },
+    {
+      "path": "交易模拟审计数据/fixed_schedule_accounts.json",
+      "bytes": 140577,
+      "sha256": "34bb99dfa75a220af58c09aadecfd262c0da9da8aaeecccce21810553195fd0c"
+    },
+    {
+      "path": "交易模拟审计数据/fixed_schedule_selection.json",
+      "bytes": 2222331,
+      "sha256": "d16d703b384a4b6e9a0af2337a10611741c3b5613424102aa6af423d41ee6d10"
+    },
+    {
+      "path": "交易模拟审计数据/horizon_sensitivity.json",
+      "bytes": 276620,
+      "sha256": "2defe76011d324e446c33c94f46652f05e92eb59b9d6e6a3f52d6fa72f0864f1"
+    },
+    {
+      "path": "交易模拟审计数据/independent_validation.json",
+      "bytes": 914,
+      "sha256": "cd2bb678e41865bc6bd2fd239a5a4e466133d499b6f8cd593c263b3aaea94e14"
+    },
+    {
+      "path": "交易模拟审计数据/official_source_excerpts.json",
+      "bytes": 26349,
+      "sha256": "8e09b805ee1ecc1e65b216730806b930dd9c3ac5a291d481785043c5a6be8b53"
+    },
+    {
+      "path": "交易模拟审计数据/original_trade_ledger.json",
+      "bytes": 1376829,
+      "sha256": "f1c94c0d4a4a4aac5af0b4387cc3296f237caa4ef9e21eb552379974b10bb588"
+    },
+    {
+      "path": "交易模拟审计数据/readable_report_summary.json",
+      "bytes": 1727,
+      "sha256": "c16919cc7720f81adc2e7e26d64a1ac3e0abd57562c91a7738660e856234bad7"
+    },
+    {
+      "path": "交易模拟审计数据/stage1_summary.json",
+      "bytes": 3011,
+      "sha256": "8429ac099e48e7a65cb8f6357b4da471bba218c81f372a00cd05753fd4217a82"
+    },
+    {
+      "path": "交易模拟审计数据/stage1_summary_initial_snapshot.json",
+      "bytes": 3011,
+      "sha256": "5260a7d4c03cbe638993cb3c0349e238dd91ebcf2582456b0668d2bdad6eb27b"
+    },
+    {
+      "path": "交易模拟审计数据/timing_source_excerpt_initial.json",
+      "bytes": 31333,
+      "sha256": "53871d6f74a0693036c5542ecf812098dfaef70e7b589b17ee0d272c31f51180"
+    },
+    {
+      "path": "交易模拟审计数据/timing_source_excerpt_policy.json",
+      "bytes": 29309,
+      "sha256": "124e4be86258d1a88c0c75a3511e3e318031ed9121de90514804a963a7962f7b"
+    },
+    {
+      "path": "交易模拟审计数据/top5_exclusion_counterfactual.json",
+      "bytes": 87620,
+      "sha256": "4125a548aff0edc437449f4f269150969b25783768d69f48259eed01479f29aa"
+    },
+    {
+      "path": "交易模拟审计方案_20261201.md",
+      "bytes": 6906,
+      "sha256": "93fa6cc64b0db31b638f4280dcb2e02b8220a989bc0cd13062d15de21d5e7c03"
+    },
+    {
+      "path": "初筛报告.md",
+      "bytes": 15123,
+      "sha256": "7fe9c7cb70eb87c9fa1ad1c7810c34b22ffe39b495dc0be7ec5d34f2c3777b8f"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/active_version.json",
+      "bytes": 143,
+      "sha256": "59a1f855b572337db0cd0204d3ec509025eff315c75fbad1a5e3e5d507885479"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/paper.py",
+      "bytes": 33226,
+      "sha256": "005eadaaf3e6f84e818bcd574a41140063e9543a68990a4cd2836e351bf50a5c"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/protocol.json",
+      "bytes": 1726,
+      "sha256": "1474f4f888ce0ad19608b765e8e4cdb84937e2fcc78dceb01c38c152123ccb8e"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/test_paper.py",
+      "bytes": 8580,
+      "sha256": "a60b2a1f0551be0cbd1c15efe670afb0296b0689e4118b15fc2310a493ad8bd4"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/verify_frozen.py",
+      "bytes": 6825,
+      "sha256": "697e80d119b17a772f33c8eeccd2534723ac8ee075df677bbcdc215e49e78ea0"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/manifest.json",
+      "bytes": 2132,
+      "sha256": "16a1a03de2cbc26a869ae81015f6dd4366c0d9ef738fc73f91d7adbff4c21212"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/models.json",
+      "bytes": 23367,
+      "sha256": "468e94ee093d7262cc443633613bd080b63bb9c7afac4fb220b23da5e7b4690e"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/original_build_dataset.py",
+      "bytes": 5932,
+      "sha256": "4dac0fd008ddf11eb9b7e9528ea9d2ada9f1d3b3f13e96282539e399f2ae69e5"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/original_forecast_results.json",
+      "bytes": 1885066,
+      "sha256": "4e16d6cdf1de0110ed0b87a64d01705aab4a32e940a5d219ee04c6227d2777d5"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/original_model_definition.py",
+      "bytes": 12890,
+      "sha256": "30c3c4138ff5d421aa9fe2a7c0604d5d32a098c7f32098c53851faf6800b6d8e"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/original_reproduction.json",
+      "bytes": 3808,
+      "sha256": "e9fbc452e15333c184e75ba5379b8143c8a2767c8c9c36da000df67f082354d5"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/paper.py",
+      "bytes": 33226,
+      "sha256": "005eadaaf3e6f84e818bcd574a41140063e9543a68990a4cd2836e351bf50a5c"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/protocol.json",
+      "bytes": 1726,
+      "sha256": "1474f4f888ce0ad19608b765e8e4cdb84937e2fcc78dceb01c38c152123ccb8e"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/training_dataset.json",
+      "bytes": 4484134,
+      "sha256": "356a5a3481d761491d5f79662218f8e15cdf823f10c32254155345e71879ec58"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/training_rows.json",
+      "bytes": 749317,
+      "sha256": "8cb938a9e81ecec21b982ddad1bfb09281e014af07478d95648cfbe8a4cf9881"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/upstream_sources/600988.SS.json",
+      "bytes": 137699,
+      "sha256": "54f8f849b7e7452699311d26ca77c55213a7de231776ac31145bd5e6171fce2a"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/upstream_sources/601857.SS.json",
+      "bytes": 137233,
+      "sha256": "94d6ed5cc188eb22a079bce96067161222feff77229add0b665bcd5855bfa15a"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/upstream_sources/BZ_F.json",
+      "bytes": 136149,
+      "sha256": "211075ffe18859dc17f055092f2d9f097d217585714e18b46f1b1c7e97995d6b"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/upstream_sources/CL_F.json",
+      "bytes": 137322,
+      "sha256": "45c02fc04d967bb73cf04ba09d7b77a5a5c1d7f470b9c1956dc9c4371e794550"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/upstream_sources/GC_F.json",
+      "bytes": 123772,
+      "sha256": "07c5e031183a6229444f3e1d8316827c76e7308d5a275054eb4643e5f4e971f7"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/upstream_sources/sh000300_2021_22.json",
+      "bytes": 24282,
+      "sha256": "921f7b4dd01eb4dee4f79f021625f16234d785d62398916ff0d40c7f1112928b"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/upstream_sources/sh000300_2023_24.json",
+      "bytes": 37810,
+      "sha256": "6c017a1e6c035df58e8e6a124b96ec7c6397d2afabcc29eb41c40ac5c3217844"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/upstream_sources/sh000300_2025_26.json",
+      "bytes": 36251,
+      "sha256": "f44fe380d950b4cdeb21e1862fe336192988133d5e2be9d07954be93232242f2"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/冻结版本/20261202T130121082456Z/研究规则.md",
+      "bytes": 6083,
+      "sha256": "752d9e0378333c238c49961dd228c7fb7765aed719b88cf0db6d7819a1172c66"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/操作说明.md",
+      "bytes": 2712,
+      "sha256": "bfca17909ae829c6395ad87d9495029fb71dc57376b06e1907ce0170ba001d5a"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/模型独立复核_20261202.json",
+      "bytes": 5992,
+      "sha256": "514764d6d39ddefe2ecbb86a5dabe1a3f816fc4ae70b2a7253ed5bf5edfec468"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/演练记录/20261202T130142123785Z/record.json",
+      "bytes": 24797,
+      "sha256": "773cc9c74c1bb44f466119a46363ffb39fba036afacb7173a439e2f461bae0b0"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/演练记录/20261202T130142123785Z/sources.json",
+      "bytes": 5448,
+      "sha256": "f791e30ca7ac4827180994ff848d10d55896ffea2a00ead2ffe7a41010a6a858"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/演练记录/20261202T130142123785Z/tencent_sh000300.raw",
+      "bytes": 6866,
+      "sha256": "f717a769bc557fb0ea8451bf85c7768720f9060050fa5d21595c9718bd410a29"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/演练记录/20261202T130142123785Z/tencent_sh600988.raw",
+      "bytes": 6100,
+      "sha256": "8f7c9eb22d5d78c9b6286f465091930bd584a7218b745917102edd6246cb5a9d"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/演练记录/20261202T130142123785Z/tencent_sh601857.raw",
+      "bytes": 6278,
+      "sha256": "38fe6007bf142400cae25c654c23dc4ba190c0ea986f127ad31d7a7a17ed0730"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/演练记录/20261202T130142123785Z/yahoo_600988.SS.raw",
+      "bytes": 7523,
+      "sha256": "30f8295728be0b8672cb5bf6930bc54f93af044d369ecb6f9b9322b11b1c82c3"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/演练记录/20261202T130142123785Z/yahoo_601857.SS.raw",
+      "bytes": 7959,
+      "sha256": "7f90d0cfac4547da6f73ed843dbb9e06a8a70d4768f58a39fbccfc01855bcda9"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/演练记录/20261202T130142123785Z/yahoo_BZ_F.raw",
+      "bytes": 7918,
+      "sha256": "08a90945e9ec60661f28069429413e82ea43be6f8fd1b9bafde1747dc3e2f166"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/演练记录/20261202T130142123785Z/yahoo_CL_F.raw",
+      "bytes": 7879,
+      "sha256": "59fc8c56184209c28f14a6a7655e714267ab78241839346f81fbea96f4e7606b"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/演练记录/20261202T130142123785Z/yahoo_GC_F.raw",
+      "bytes": 7073,
+      "sha256": "1c9c60691d722deb3a9e9f921745673b34f6746fea6599285a061306854e3c33"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/演练记录/20261202T130142123785Z/运行说明.md",
+      "bytes": 444,
+      "sha256": "ca91a99e7f2c91d0b6adeece0aa5557eb9ac7f625f41db11f59cbb637c8fb24d"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/盘前运行/20261202T130214528326Z/record.json",
+      "bytes": 749,
+      "sha256": "91711e0f747b047291e6d1a286dcd0a518aab20cacd97522f3c42ecdb4cbeb7c"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/研究规则.md",
+      "bytes": 6083,
+      "sha256": "752d9e0378333c238c49961dd228c7fb7765aed719b88cf0db6d7819a1172c66"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/评价记录/20261202T130339184149Z/evaluation.json",
+      "bytes": 197,
+      "sha256": "e7c4bd1fa4ff7bdc05051b69546ac30e929dec2ec608a8fbb26f3c92892da57a"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/评价记录/20261202T130339184149Z/评价状态.md",
+      "bytes": 147,
+      "sha256": "c93b83fdf8d000a91be95c691b6170f16702eed89acfb4ff95773515051d92f6"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/边界测试_20261202.json",
+      "bytes": 2602,
+      "sha256": "421edaae7ed08ec7300e05d59500239b7e0582f8715e6279a792c5958fc70736"
+    },
+    {
+      "path": "前瞻模拟_v1_20261202/边界测试_20261202_含发布流程.json",
+      "bytes": 3149,
+      "sha256": "a51e61a22e614cb8c9cd1388312e60a606cb8292b1cdb7cb2ecc91652a1f051e"
+    },
+    {
+      "path": "前瞻模拟启动报告_20261202.md",
+      "bytes": 5772,
+      "sha256": "eed312d3fe6fc9554732e052d402de22753f0b2690b1c22ee32aa4f32e8ab23d"
+    },
+    {
+      "path": "原始数据/000300.SS.json",
+      "bytes": 1303,
+      "sha256": "e9eeb451394b85228b2b760401adb915e4a66c55a762ffbec384ecf36862a56b"
+    },
+    {
+      "path": "原始数据/600988.SS.json",
+      "bytes": 137699,
+      "sha256": "54f8f849b7e7452699311d26ca77c55213a7de231776ac31145bd5e6171fce2a"
+    },
+    {
+      "path": "原始数据/601857.SS.json",
+      "bytes": 137233,
+      "sha256": "94d6ed5cc188eb22a079bce96067161222feff77229add0b665bcd5855bfa15a"
+    },
+    {
+      "path": "原始数据/BZ_F.json",
+      "bytes": 136149,
+      "sha256": "211075ffe18859dc17f055092f2d9f097d217585714e18b46f1b1c7e97995d6b"
+    },
+    {
+      "path": "原始数据/CL_F.json",
+      "bytes": 137322,
+      "sha256": "45c02fc04d967bb73cf04ba09d7b77a5a5c1d7f470b9c1956dc9c4371e794550"
+    },
+    {
+      "path": "原始数据/CNY_X.json",
+      "bytes": 139608,
+      "sha256": "e3ebc4b351662921321f8cfe9fe82f88538a03520ad3ffea9c755c858885b83c"
+    },
+    {
+      "path": "原始数据/GC_F.json",
+      "bytes": 123772,
+      "sha256": "07c5e031183a6229444f3e1d8316827c76e7308d5a275054eb4643e5f4e971f7"
+    },
+    {
+      "path": "原始数据/analyze.py",
+      "bytes": 11371,
+      "sha256": "af9f4cbe70c11b146cc68a0c32a61edc46f3c057bdc1b5db797642507c7ce18e"
+    },
+    {
+      "path": "原始数据/audit_action_factors.py",
+      "bytes": 1574,
+      "sha256": "23bba200f361f77621fa2a968c9ff5ed55f3449087d88981cde5f26b34787bb9"
+    },
+    {
+      "path": "原始数据/audit_corporate_actions.py",
+      "bytes": 3127,
+      "sha256": "7e6243f1c4c5c61acc74997a00515575db9b00d084727ca6b16979e488a2189c"
+    },
+    {
+      "path": "原始数据/audit_preopen_availability.py",
+      "bytes": 19554,
+      "sha256": "e4607b4c9d457a16e0aed41ccfb8423095701290f1593e8e5a3bb686c3c41857"
+    },
+    {
+      "path": "原始数据/audit_second_sources.py",
+      "bytes": 6770,
+      "sha256": "741e58e243326e32224e8a9da97b10ae250e06602848ffa0609b9e9c9b241118"
+    },
+    {
+      "path": "原始数据/audit_trade_inputs.py",
+      "bytes": 8912,
+      "sha256": "c22dd1b9e6c8289d905b91fe85fd5fae0e143e597b75c952d6df250944a0ea79"
+    },
+    {
+      "path": "原始数据/build_forecast_dataset.py",
+      "bytes": 5932,
+      "sha256": "4dac0fd008ddf11eb9b7e9528ea9d2ada9f1d3b3f13e96282539e399f2ae69e5"
+    },
+    {
+      "path": "原始数据/cash_trade_engine.py",
+      "bytes": 12850,
+      "sha256": "38014cfa9617787606c67b95299652b478d8961eea9571c55c06b3ce3a42a9bf"
+    },
+    {
+      "path": "原始数据/download_second_sources.py",
+      "bytes": 1854,
+      "sha256": "506724756840aecb6e5ac16148aca95e16dcb0fd136bd87694928656886239d9"
+    },
+    {
+      "path": "原始数据/results.json",
+      "bytes": 188675,
+      "sha256": "e0474a4fbf36675f586981bfd79d6f95386c02907ecd47b6aa6acd3c81aea95a"
+    },
+    {
+      "path": "原始数据/run_equity_source_sensitivity.py",
+      "bytes": 6575,
+      "sha256": "4da6fff69206cd4fd2ceb344ac370543f20fa38bcb2162b7cdea455dace75b28"
+    },
+    {
+      "path": "原始数据/run_forecast_study.py",
+      "bytes": 12890,
+      "sha256": "30c3c4138ff5d421aa9fe2a7c0604d5d32a098c7f32098c53851faf6800b6d8e"
+    },
+    {
+      "path": "原始数据/run_robustness_study.py",
+      "bytes": 7155,
+      "sha256": "691b128e93b0d0ec553cfbe910349050316ef0ede3fff245703a12e9f0b984fc"
+    },
+    {
+      "path": "原始数据/run_trade_audit.py",
+      "bytes": 9351,
+      "sha256": "488971894e5becc92c097fbdbe2c9b0d96550e7a7915f3b9118366e1f8bfcf53"
+    },
+    {
+      "path": "原始数据/sh000300_2021_22.json",
+      "bytes": 24282,
+      "sha256": "921f7b4dd01eb4dee4f79f021625f16234d785d62398916ff0d40c7f1112928b"
+    },
+    {
+      "path": "原始数据/sh000300_2023_24.json",
+      "bytes": 37810,
+      "sha256": "6c017a1e6c035df58e8e6a124b96ec7c6397d2afabcc29eb41c40ac5c3217844"
+    },
+    {
+      "path": "原始数据/sh000300_2025_26.json",
+      "bytes": 36251,
+      "sha256": "f44fe380d950b4cdeb21e1862fe336192988133d5e2be9d07954be93232242f2"
+    },
+    {
+      "path": "原始数据/sh600988_check.json",
+      "bytes": 15651,
+      "sha256": "0904ee592ba6d25da6f25b36a9fedd4055baf96782a15a7a89f9bfe850e58c1d"
+    },
+    {
+      "path": "原始数据/sh601857_check.json",
+      "bytes": 15916,
+      "sha256": "a898690dc2888e227b9aa0dbff8494f37954e7f49613126b43758f1befdaf738"
+    },
+    {
+      "path": "原始数据/update_short_report.py",
+      "bytes": 6633,
+      "sha256": "ccc364e47596898139dcdaa4357022c0cdc56755b9c506475ab356be271447e4"
+    },
+    {
+      "path": "原始数据/validate_forecast_study.py",
+      "bytes": 8648,
+      "sha256": "7bef5603359860d1bd709cba5f162b80479b53a99dd633f76029958c06ade6e1"
+    },
+    {
+      "path": "原始数据/validate_robustness_study.py",
+      "bytes": 6330,
+      "sha256": "28faae2d68013f88b7745b3d45263f2e94efb1ae1ac20c2aa5afc8469f01b92c"
+    },
+    {
+      "path": "原始数据/validate_trade_audit.py",
+      "bytes": 8502,
+      "sha256": "8d9687c10da1899030a9a3608adf73e040cedee8009f21c7ddc0adcbd47ea408"
+    },
+    {
+      "path": "原始数据/write_forecast_report.py",
+      "bytes": 14712,
+      "sha256": "09bfb02415e561908b4806c22e741ac45729d07444b06ee34e01ce895a891e74"
+    },
+    {
+      "path": "原始数据/write_robustness_report.py",
+      "bytes": 14599,
+      "sha256": "7c862011ac27cdfdbb221bb47fe5d90291ff0d7f3df8519c50746283c86eda21"
+    },
+    {
+      "path": "原始数据/write_trade_audit_report.py",
+      "bytes": 21739,
+      "sha256": "6f7d4789a140c337d33c6bbc233743360cfc7a4da92f7628dff5c8861b7329ce"
+    },
+    {
+      "path": "数据证据验收清单_20261201.md",
+      "bytes": 3478,
+      "sha256": "5e4925b0da2a2f7d08c11ddd524ccaa2d234a1d25bd62c85c38629175dc19b8f"
+    },
+    {
+      "path": "盘前信息可得性补充审计_20261201.md",
+      "bytes": 8355,
+      "sha256": "ff84c0ac7f335f383342d520eedbe42f5a288621e8a619d7139258bb078e6da4"
+    },
+    {
+      "path": "盘前时点审计数据/cash_primary_trade_timing.json",
+      "bytes": 2855979,
+      "sha256": "abe8a66537b6abace204041623e04c15036b84e92f357b0652bbef205f0e5bcd"
+    },
+    {
+      "path": "盘前时点审计数据/original_trade_timing.json",
+      "bytes": 2860207,
+      "sha256": "683fa4f3d91152ad5ff28d908857fb86d6fa943b4361ae077cae914b093e3feb"
+    },
+    {
+      "path": "盘前时点审计数据/primary_h2_prediction_timing.json",
+      "bytes": 4831673,
+      "sha256": "f6c75d20caf10248840974746aee9fb06ee3426c56a5d3370852cac63783a62a"
+    },
+    {
+      "path": "盘前时点审计数据/timing_input_manifest.json",
+      "bytes": 1490,
+      "sha256": "550d3ae37da6cc07f25d637fe90b19762d7af872c46f268263e1829fbb1523c1"
+    },
+    {
+      "path": "盘前时点审计数据/timing_summary.json",
+      "bytes": 17817,
+      "sha256": "1b0c5ec4f9afe4b5f9ab6314050f7329d24fa5fb77fb192b5c403465bd256ec4"
+    },
+    {
+      "path": "盘前时点审计数据/timing_validation.json",
+      "bytes": 736,
+      "sha256": "c0a88f3d8bc0e97f909c31f157818c0c14afbc0605a447f2434a56a29d13ad86"
+    },
+    {
+      "path": "盘前时点补审方案_20261201.md",
+      "bytes": 3724,
+      "sha256": "3082d33ace314c743f1a58675e7b9da90bbfe1cbbddac3ab9453b3a7f57cff18"
+    },
+    {
+      "path": "稳健性检验报告_20261201.md",
+      "bytes": 12325,
+      "sha256": "e19fbd3216092e9a6fedcd39c78ca0beff2e70b7d8fdca85fb94d96ad38fc524"
+    },
+    {
+      "path": "稳健性检验方案_20261201.md",
+      "bytes": 3715,
+      "sha256": "053b2e85ff32eb30af8bc95c546b7f9dd30df4254abb7c5d4f23d3ce4aac9473"
+    },
+    {
+      "path": "稳健性检验方案_20261201_初始快照.md",
+      "bytes": 2962,
+      "sha256": "0c447a358d3b5758ff4d4f24429f9f63f9e2cfc24bfd061c76663ec6a140c935"
+    },
+    {
+      "path": "稳健性验证数据/binned_predictions.json",
+      "bytes": 3819556,
+      "sha256": "d939e154cf2e7b18071a5203bccd3c4c5f99bf94490bd70c9d5d7664255f6a0c"
+    },
+    {
+      "path": "稳健性验证数据/binned_results.json",
+      "bytes": 834358,
+      "sha256": "cd73767cd00a3b08b5674fa394bdf63b8bc40612fb8b13c0eaf9c9754dd125d7"
+    },
+    {
+      "path": "稳健性验证数据/equity_source_sensitivity.json",
+      "bytes": 88362,
+      "sha256": "041fe7c5bda79819eb2ae5b694832bed471d09e10c2b3062e14416331e6395aa"
+    },
+    {
+      "path": "稳健性验证数据/equity_source_sensitivity_predictions.json",
+      "bytes": 1764039,
+      "sha256": "f533934f8deb25d0e83d118acdae0ac56b22a40e4a9231b9135ef48fa596260d"
+    },
+    {
+      "path": "稳健性验证数据/robustness_validation.json",
+      "bytes": 269,
+      "sha256": "045035193b760346e4fb76c0892d67daef1c49620a87b070b7151d1ad989bd80"
+    },
+    {
+      "path": "稳健性验证数据/second_source_audit.json",
+      "bytes": 8447,
+      "sha256": "04e15e55a836f6c219e32ed0ef5840e9ce58f1d11d9dd3f58a4251f62083963f"
+    },
+    {
+      "path": "稳健性验证数据/来源/eia_brent_daily.html",
+      "bytes": 453879,
+      "sha256": "a6da5694fadb9436ef8c5984732bfb27543ee2ad2ff837531a5cdf4625cafc40"
+    },
+    {
+      "path": "稳健性验证数据/来源/eia_wti_daily.html",
+      "bytes": 470671,
+      "sha256": "7df84281328bb07419f28410f1890a17ca74e6b78cab86afe8924a0c761c076a"
+    },
+    {
+      "path": "稳健性验证数据/来源/manifest.json",
+      "bytes": 2603,
+      "sha256": "05ea3a24544a97d1141e6a07ab9eb1a18aeb22e4678377084bbe093837ece758"
+    },
+    {
+      "path": "稳健性验证数据/来源/manifest_previous_attempt.json",
+      "bytes": 2627,
+      "sha256": "ae47132eb1def279d88613765e0ff660fdf385a3104903724a4f22903a602229"
+    },
+    {
+      "path": "稳健性验证数据/来源/sh600988_raw_2021_2022.json",
+      "bytes": 21007,
+      "sha256": "932c0fbe1fa26678ba3085d969c6f28a9e2301bd628bbe3ea8bb8a1746871884"
+    },
+    {
+      "path": "稳健性验证数据/来源/sh600988_raw_2023_2024.json",
+      "bytes": 32688,
+      "sha256": "b339cd8bc5f829b39bdc9cb98670905f5898c7a676b501818bbe1b1e8be1a591"
+    },
+    {
+      "path": "稳健性验证数据/来源/sh600988_raw_2025_2026.json",
+      "bytes": 31286,
+      "sha256": "42536b325287bc97f11a760fc2fbb9b55aec37aec679522826288e0e817f3ad1"
+    },
+    {
+      "path": "稳健性验证数据/来源/sh601857_raw_2021_2022.json",
+      "bytes": 20258,
+      "sha256": "e8573d7be4d2c8bdfe878cb900ea3b1644dd99d700acf71e98b42503adcfec7c"
+    },
+    {
+      "path": "稳健性验证数据/来源/sh601857_raw_2023_2024.json",
+      "bytes": 31654,
+      "sha256": "e70d49ad886d75fa59061002e92ff35d5c30fdf49f394e65b048fb86b3eb58cb"
+    },
+    {
+      "path": "稳健性验证数据/来源/sh601857_raw_2025_2026.json",
+      "bytes": 30933,
+      "sha256": "85e600eda2328d6554ea089fbe16ad183b4dad6a572172e317c11a4687adc46e"
+    },
+    {
+      "path": "逐笔现金账本_20261201.md",
+      "bytes": 142326,
+      "sha256": "73aa5ebd17c010e3ae866aeadecddbf23047f7a043c36cc567d16cede12afd44"
+    },
+    {
+      "path": "零预算前瞻准备/check_free_sources.py",
+      "bytes": 8650,
+      "sha256": "e3abaab4199d78fff0cd6fe76a85e6a43d3e8e1a3208c37bce07e2bbdb30cf0a"
+    },
+    {
+      "path": "零预算前瞻准备/research_config.json",
+      "bytes": 1880,
+      "sha256": "2e5c18fb535404f33def64b645a7a71484244649e649d9abd3c4ecd0579cede8"
+    },
+    {
+      "path": "零预算前瞻准备/validate_source_snapshot.py",
+      "bytes": 7681,
+      "sha256": "28aac5a14dc1fb610a9a04166c6712e529869732c4b0e0ecd5a19d6f2b3c5b43"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153046150308Z/manifest.json",
+      "bytes": 6080,
+      "sha256": "b5200e71bd6b822bf86519c3ab3df4cb73de00eff17a401471c81bb666d5fede"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153046150308Z/research_config_snapshot.json",
+      "bytes": 1880,
+      "sha256": "2e5c18fb535404f33def64b645a7a71484244649e649d9abd3c4ecd0579cede8"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153046150308Z/来源测试结果.md",
+      "bytes": 2201,
+      "sha256": "d0bd7b6127608d976182c3b3bc07e1ad6052f419776abad293eaba5c02866c21"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153336878493Z/manifest.json",
+      "bytes": 6081,
+      "sha256": "495babf244ac673ec5bfb18b7cd6fd75e2a4256b297f10bb604e2ecd26281a27"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153336878493Z/research_config_snapshot.json",
+      "bytes": 1880,
+      "sha256": "2e5c18fb535404f33def64b645a7a71484244649e649d9abd3c4ecd0579cede8"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153336878493Z/来源测试结果.md",
+      "bytes": 2201,
+      "sha256": "604d134f60c23a8c722f8a30fdac8556afbc4b20586e42229f50615635981e62"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153347613411Z/manifest.json",
+      "bytes": 14861,
+      "sha256": "2ff5c2c019fc0cdbe9edf582a8c4c3c340f90542e64e5a24d50cb2b40e364a2b"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153347613411Z/research_config_snapshot.json",
+      "bytes": 1880,
+      "sha256": "2e5c18fb535404f33def64b645a7a71484244649e649d9abd3c4ecd0579cede8"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153347613411Z/sample_validation.json",
+      "bytes": 6682,
+      "sha256": "c016db517cf67f859b40f38d4386a43721d3914879465e36247afcfa84a1d654"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153347613411Z/tencent_sh000300.raw",
+      "bytes": 6861,
+      "sha256": "c1eb39be79954ed465060d86570b9e5a855f915fdb2be6293439bbcf7e122e6e"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153347613411Z/tencent_sh600988.raw",
+      "bytes": 6088,
+      "sha256": "d3d309fdfb6a33ab1be5d3f3f6a87287d8edc4d70b47cbba4f6cf824dd9fa460"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153347613411Z/tencent_sh601857.raw",
+      "bytes": 6272,
+      "sha256": "6a38625ee97eb0a67697cc5e39dd7183a5bd2e8419df7e13a1d18ea805c0d769"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153347613411Z/yahoo_000300.SS.raw",
+      "bytes": 1329,
+      "sha256": "5e0204aabe831291046e57d0f570e7208d9758ace5369e0d65ab5e3f4d74985e"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153347613411Z/yahoo_600988.SS.raw",
+      "bytes": 7483,
+      "sha256": "a5f94f421304ac5f97d92155fcfa164fdc3848ddaf06961768d977355671a7fd"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153347613411Z/yahoo_601857.SS.raw",
+      "bytes": 7960,
+      "sha256": "4019fb7e03f0412edcf0c458f2145857ff2b48c90e2c9912d5e0a56e117d0fe3"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153347613411Z/yahoo_BZ_F.raw",
+      "bytes": 7901,
+      "sha256": "6faf2da978e315ebd71dbd737800d9eb3525f07520f7af277a6441098ae3630a"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153347613411Z/yahoo_CL_F.raw",
+      "bytes": 7884,
+      "sha256": "5c2d72ab0dfa59628a88cbafb61b4f27ecf6e710e5e544857db8ac076c7b6f24"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153347613411Z/yahoo_GC_F.raw",
+      "bytes": 7071,
+      "sha256": "61164f9490fcbe8662dd44bd08b2f362884e85319e021caca507631bfa06c767"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153347613411Z/来源测试结果.md",
+      "bytes": 1958,
+      "sha256": "28ff4727efda7938a39a79697346076170efd375c11536b4b8bd25f85a392f32"
+    },
+    {
+      "path": "零预算前瞻准备/采集测试/20261201T153347613411Z/样本验收结果.md",
+      "bytes": 2179,
+      "sha256": "3a6cd89c32742ed46fa4b765e8c1168515df492a7ba77c62c879843a85ead44c"
+    },
+    {
+      "path": "零预算推进记录_20261201.md",
+      "bytes": 5406,
+      "sha256": "cd147ede6bfd46455ed408407f9f3ce002f398d0b89d68c72cd666a974bd8876"
+    },
+    {
+      "path": "预测研究报告.md",
+      "bytes": 13590,
+      "sha256": "761ff2a83e18bb3e4bd977ef5b311aec49e596239244cb57b87e8f1cf06b57c1"
+    },
+    {
+      "path": "预测研究数据/forecast_dataset.json",
+      "bytes": 4484134,
+      "sha256": "356a5a3481d761491d5f79662218f8e15cdf823f10c32254155345e71879ec58"
+    },
+    {
+      "path": "预测研究数据/forecast_results.json",
+      "bytes": 1885066,
+      "sha256": "4e16d6cdf1de0110ed0b87a64d01705aab4a32e940a5d219ee04c6227d2777d5"
+    },
+    {
+      "path": "预测研究数据/rolling_predictions.json",
+      "bytes": 3382363,
+      "sha256": "2c6fca77e822f99a8c58621f10c5ea2add2f54f8ba5d4a7e4736f9629bcbaa4d"
+    },
+    {
+      "path": "预测研究数据/validation.json",
+      "bytes": 712,
+      "sha256": "2a082adf44762bd72aefc838a83aed038d01f4cd16b2c9d34b4f6cfb8329026e"
+    },
+    {
+      "path": "预测研究方案.md",
+      "bytes": 4959,
+      "sha256": "fa4d239ce276df60440033c983f26df2c43acff4f0143f3281c652e228d8f407"
+    }
+  ],
+  "file_count": 156,
+  "total_bytes": 74348629,
+  "scope": "本项目既有非隐藏普通文件；排除整理产物目录及Python缓存；不刷新市场数据"
+}

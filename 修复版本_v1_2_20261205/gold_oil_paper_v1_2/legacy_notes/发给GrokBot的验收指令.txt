@@ -1,0 +1,13 @@
+请把附件作为独立的编码采集修订版验收，只做离线检查和一次联网演练。
+
+先读先读我_编码采集修订.md。解压到新的持久化目录/workspace/gold_oil_paper_urlencoded_v1_1（如果已有同名目录，停止并核对，不覆盖）。保留旧项目、旧冻结目录和此前501及成功诊断的全部原始证据。
+
+在新目录使用Python3.12、NumPy2.3.5，执行cloud_run.py check和python -m unittest test_cloud -v；可复用旧项目的虚拟环境Python，但工作目录与运行脚本必须指向新项目。
+
+检查通过后只执行一次cloud_run.py rehearsal。核对8个接口、9条不同配对/窗口预测和0个跳过配对。失败不重试、不改源、不删除校验。此版本仅对原主机腾讯param进行标准URL编码，不使用备用域名。
+
+返回本次cloud_logs JSON、对应演练record.json、sources.json、运行说明.md作为可下载文件；报告活动版本manifest哈希、起止北京时间、33项测试是否通过、8个接口结果、9条预测完整性以及文件SHA256。
+
+请同时导出此前/tencent_diagnostics/20261203T123938182422Z/diagnostic.json和两份.raw，保留原字节及SHA256，以便另一端独立核对用户转述的诊断结果。
+
+保持cloud_preopen_enabled=false；不要运行preopen，不创建云端定时任务，不改本机任务，不发布正式信号。先完成此独立版本的实际验收，不把一次晚间诊断称为盘前访问成功或证明了501根因。

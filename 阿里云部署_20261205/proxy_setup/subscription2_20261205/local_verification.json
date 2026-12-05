@@ -1,0 +1,20 @@
+{
+  "archive_sha256": "5189ceecb80ff7d8eed0520b19f5e0b3410f4b141b8215e3057cfa8a9b3e8cda",
+  "archive_bytes": 25431,
+  "evidence_secret_scan_passed": true,
+  "raw_response_hashes_verified": 9,
+  "sources_ok": 8,
+  "prediction_rows": 0,
+  "model_rehearsal_status": "network_rehearsal_incomplete",
+  "transport_passed": true,
+  "active_subscription": "alternative_subscription_fixed_node",
+  "active_config_sha256": "0cabbbd1070e87d85e90f4025226c923358f7e1d9457bfa215ba7519755cd74e",
+  "immutable_files_checked": 107,
+  "formal_records": 0,
+  "publication_receipts": 0,
+  "subscription_auto_refresh": false,
+  "project_schedule_enabled": false,
+  "service_active": "active",
+  "service_enabled": "enabled",
+  "backup_path": "/etc/gold-oil-proxy/backups/subscription2_20261205/previous_config.yaml"
+}

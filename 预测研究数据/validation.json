@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "source_hashes_verified": 12,
+  "independently_verified_feature_values": 24003,
+  "independently_verified_target_returns": 13690,
+  "training_folds_temporally_verified": 297,
+  "independent_centered_ridge_predictions": 972,
+  "simulated_trade_price_and_cost_checks": 3426,
+  "rolling_score_recalculation": "passed for all 9 pair/window combinations",
+  "logistic_gradient_check": {
+    "model_fits": 594,
+    "maximum_logistic_gradient": 1.435508712177569e-06,
+    "label_cutoffs_verified": true
+  },
+  "notes": "These checks validate calculations and temporal isolation; they do not validate data-vendor correctness, exchange limit fills, causality or future predictive performance."
+}

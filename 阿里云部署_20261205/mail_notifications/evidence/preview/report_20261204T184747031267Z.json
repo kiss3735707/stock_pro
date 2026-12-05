@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-05",
+  "subject": "[黄金原油日报] 2026-12-05｜休市日，无正式预测",
+  "headline": "休市日，无正式预测",
+  "formal_verified": false,
+  "prediction_rows": 0,
+  "run_count": 4,
+  "text": "黄金原油研究日报｜2026-12-05\n状态：休市日，无正式预测\n生成时间：2026-12-05T02:47:47+08:00\n正式运行开关：关闭或未知\n当天已完成的程序日志：4 次。\n\n01:55:56｜离线检查｜离线检查通过｜成功响应 0/0｜预测 0 条\n01:56:27｜演练｜演练不完整｜成功响应 3/8｜预测 0 条\n02:27:10｜演练｜演练不完整｜成功响应 8/8｜预测 0 条\n02:36:28｜演练｜演练不完整｜成功响应 8/8｜预测 0 条\n\n预测来源：演练预测，不纳入正式样本\n当天无可展示的1—3日预测。\n接口 yahoo_GC_F：HTTP 200；成功=True；\n接口 yahoo_BZ_F：HTTP 200；成功=True；\n接口 yahoo_CL_F：HTTP 200；成功=True；\n接口 yahoo_600988.SS：HTTP 200；成功=True；\n接口 yahoo_601857.SS：HTTP 200；成功=True；\n接口 tencent_sh600988：HTTP 200；成功=True；\n接口 tencent_sh601857：HTTP 200；成功=True；\n接口 tencent_sh000300：HTTP 200；成功=True；\n跳过 黄金→赤峰黄金：ValueError: Target outside verified calendar/history\n跳过 布伦特→中国石油：ValueError: Target outside verified calendar/history\n跳过 WTI→中国石油（敏感性对照）：ValueError: Target outside verified calendar/history\n程序原因：ValueError: Incomplete predictions: require all pair/horizons and zero skipped pairs\n资格检查：outside_verified_trading_calendar_or_closed\n资格检查：outside_preopen_window\n\n预测为开盘至未来相应交易日收盘的模型毛收益估计，尚未扣除交易成本；上涨概率是模型输出。\n黄金对应赤峰黄金；布伦特与WTI对应同一只中国石油，不是两笔独立机会。\n演练和未校验输出不计入正式样本；邮件不代表已成交或已实现收益。\n",
+  "html": "<!doctype html><html lang=\"zh-CN\"><meta charset=\"utf-8\"><body style=\"font-family:Arial,sans-serif;line-height:1.6\"><p>黄金原油研究日报｜2026-12-05</p><p>状态：休市日，无正式预测</p><p>生成时间：2026-12-05T02:47:47+08:00</p><p>正式运行开关：关闭或未知</p><p>当天已完成的程序日志：4 次。</p><p>01:55:56｜离线检查｜离线检查通过｜成功响应 0/0｜预测 0 条</p><p>01:56:27｜演练｜演练不完整｜成功响应 3/8｜预测 0 条</p><p>02:27:10｜演练｜演练不完整｜成功响应 8/8｜预测 0 条</p><p>02:36:28｜演练｜演练不完整｜成功响应 8/8｜预测 0 条</p><p>预测来源：演练预测，不纳入正式样本</p><p>当天无可展示的1—3日预测。</p><p>接口 yahoo_GC_F：HTTP 200；成功=True；</p><p>接口 yahoo_BZ_F：HTTP 200；成功=True；</p><p>接口 yahoo_CL_F：HTTP 200；成功=True；</p><p>接口 yahoo_600988.SS：HTTP 200；成功=True；</p><p>接口 yahoo_601857.SS：HTTP 200；成功=True；</p><p>接口 tencent_sh600988：HTTP 200；成功=True；</p><p>接口 tencent_sh601857：HTTP 200；成功=True；</p><p>接口 tencent_sh000300：HTTP 200；成功=True；</p><p>跳过 黄金→赤峰黄金：ValueError: Target outside verified calendar/history</p><p>跳过 布伦特→中国石油：ValueError: Target outside verified calendar/history</p><p>跳过 WTI→中国石油（敏感性对照）：ValueError: Target outside verified calendar/history</p><p>程序原因：ValueError: Incomplete predictions: require all pair/horizons and zero skipped pairs</p><p>资格检查：outside_verified_trading_calendar_or_closed</p><p>资格检查：outside_preopen_window</p><p>预测为开盘至未来相应交易日收盘的模型毛收益估计，尚未扣除交易成本；上涨概率是模型输出。</p><p>黄金对应赤峰黄金；布伦特与WTI对应同一只中国石油，不是两笔独立机会。</p><p>演练和未校验输出不计入正式样本；邮件不代表已成交或已实现收益。</p></body></html>",
+  "configuration": {
+    "cloud_preopen_enabled": false,
+    "first_formal_date": null,
+    "actual_orders_enabled": false
+  }
+}

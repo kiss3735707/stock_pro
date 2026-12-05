@@ -1,0 +1,76 @@
+==== env setup ====
+2026-12-03 20:51:11 CST
+cwd: /workspace/gold_oil_paper_urlencoded_v1_1
+interpreter: /home/box/.local/share/uv/python/cpython-3.12-linux-x86_64-gnu/bin/python3.12
+Python 3.12.16
+Python 3.12.16
+Collecting numpy==2.3.5 (from -r requirements.txt (line 1))
+  Using cached numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Using cached numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+Installing collected packages: numpy
+Successfully installed numpy-2.3.5
+pip_exit=0
+3.12.16 (main, Nov 24 2026, 16:58:06) [Clang 23.1.3 ]
+numpy 2.3.5
+
+==== check ====
+start 2026-12-03 20:51:20 CST
+/workspace/gold_oil_paper_urlencoded_v1_1
+{
+  "mode": "check",
+  "started_at_utc": "2026-12-03T12:51:20.822454+00:00",
+  "actual_beijing_date": "2026-12-03",
+  "deployment_id": "grok_cloud_urlencoded_v1_1_20261203",
+  "config_sha256": "964dae78adbd4ccfa8549f4d56f29344fd14c783a1ae290d9a543ff9319ec6c2",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "status": "offline_acceptance_passed",
+  "actual_orders": 0,
+  "offline_acceptance": {
+    "status": "passed",
+    "checked_at_utc": "2026-12-03T12:51:21.040395+00:00",
+    "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "bundle": "冻结版本/20261203T124238496710Z_urlencode",
+    "manifest_sha256": "c50ef65b240630b5bb0df84ec56afa139b5659d839743502339a19134b9a22ca",
+    "immutable_distribution_files_checked": 63,
+    "frozen_models_checked": 18,
+    "independent_ridge_max_error": 1.3010426069826053e-17,
+    "replay_pair_horizon_rows": 9,
+    "replay_max_feature_error": 0.0,
+    "replay_max_return_error": 1.734723475976807e-18,
+    "replay_max_probability_error": 5.551115123125783e-17,
+    "boundary_tests_passed": 26,
+    "network_requests": 0,
+    "new_formal_records": 0,
+    "scope": "offline only; target-cloud network, scheduling and receipt times are not certified"
+  },
+  "stdout": "",
+  "completed_at_utc": "2026-12-03T12:51:21.042495+00:00",
+  "cloud_log": "/workspace/gold_oil_paper_urlencoded_v1_1/cloud_logs/20261203T125120822454Z.json"
+}
+check_exit=0
+end 2026-12-03 20:51:21 CST
+
+==== unittest test_cloud ====
+start 2026-12-03 20:51:21 CST
+test_before_cutover_date_rejected (test_cloud.CloudControls.test_before_cutover_date_rejected) ... ok
+test_complete_publication_requires_unique_rows (test_cloud.CloudControls.test_complete_publication_requires_unique_rows) ... ok
+test_cutover_date_required (test_cloud.CloudControls.test_cutover_date_required) ... ok
+test_default_cloud_formal_disabled (test_cloud.CloudControls.test_default_cloud_formal_disabled) ... ok
+test_empty_publication_is_not_success (test_cloud.CloudControls.test_empty_publication_is_not_success) ... ok
+test_local_scheduler_handover_required (test_cloud.CloudControls.test_local_scheduler_handover_required) ... ok
+test_partial_publication_not_retried (test_cloud.CloudControls.test_partial_publication_not_retried) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.035s
+
+OK
+unittest_exit=0
+end 2026-12-03 20:51:21 CST
+
+==== rehearsal (single run) ====
+start 2026-12-03 20:51:28 CST
+rehearsal_exit=2
+end 2026-12-03 20:51:29 CST
+status=network_rehearsal_incomplete

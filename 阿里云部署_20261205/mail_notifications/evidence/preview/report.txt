@@ -1,0 +1,31 @@
+黄金原油研究日报｜2026-12-05
+状态：休市日，无正式预测
+生成时间：2026-12-05T02:49:04+08:00
+正式运行开关：关闭或未知
+当天已完成的程序日志：4 次。
+
+01:55:56｜离线检查｜离线检查通过｜成功响应 0/0｜预测 0 条
+01:56:27｜演练｜演练不完整｜成功响应 3/8｜预测 0 条
+02:27:10｜演练｜演练不完整｜成功响应 8/8｜预测 0 条
+02:36:28｜演练｜演练不完整｜成功响应 8/8｜预测 0 条
+
+预测来源：演练预测，不纳入正式样本
+当天无可展示的1—3日预测。
+接口 yahoo_GC_F：HTTP 200；成功=True；
+接口 yahoo_BZ_F：HTTP 200；成功=True；
+接口 yahoo_CL_F：HTTP 200；成功=True；
+接口 yahoo_600988.SS：HTTP 200；成功=True；
+接口 yahoo_601857.SS：HTTP 200；成功=True；
+接口 tencent_sh600988：HTTP 200；成功=True；
+接口 tencent_sh601857：HTTP 200；成功=True；
+接口 tencent_sh000300：HTTP 200；成功=True；
+跳过 黄金→赤峰黄金：ValueError: Target outside verified calendar/history
+跳过 布伦特→中国石油：ValueError: Target outside verified calendar/history
+跳过 WTI→中国石油（敏感性对照）：ValueError: Target outside verified calendar/history
+程序原因：ValueError: Incomplete predictions: require all pair/horizons and zero skipped pairs
+资格检查：outside_verified_trading_calendar_or_closed
+资格检查：outside_preopen_window
+
+预测为开盘至未来相应交易日收盘的模型毛收益估计，尚未扣除交易成本；上涨概率是模型输出。
+黄金对应赤峰黄金；布伦特与WTI对应同一只中国石油，不是两笔独立机会。
+演练和未校验输出不计入正式样本；邮件不代表已成交或已实现收益。

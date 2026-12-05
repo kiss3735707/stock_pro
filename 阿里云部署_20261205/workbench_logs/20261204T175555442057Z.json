@@ -1,0 +1,21 @@
+{
+  "started_at_utc": "2026-12-04T17:55:55.442731+00:00",
+  "completed_at_utc": "2026-12-04T17:55:57.867726+00:00",
+  "args": [
+    "/usr/local/bin/workbench",
+    "exec",
+    "-r",
+    "cn-shanghai",
+    "-i",
+    "i-uf67a83ko3dhm31c5tsm",
+    "--timeout",
+    "150",
+    "-c",
+    "python3 /opt/gold_oil_paper/releases/v1_2_20261205/remote_acceptance.py check",
+    "-o",
+    "json"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"instance_id\": \"i-uf67a83ko3dhm31c5tsm\",\n  \"session_id\": \"s-89j6fx1a61vlp32fw\",\n  \"request_id\": \"r-1796406955452625000\",\n  \"command\": \"python3 /opt/gold_oil_paper/releases/v1_2_20261205/remote_acceptance.py check\",\n  \"exit_code\": 0,\n  \"stdout\": \"{\\n  \\\"mode\\\": \\\"check\\\",\\n  \\\"returncode\\\": 0,\\n  \\\"status\\\": \\\"offline_acceptance_passed\\\",\\n  \\\"started_at_utc\\\": \\\"2026-12-04T17:55:56.042781+00:00\\\",\\n  \\\"completed_at_utc\\\": \\\"2026-12-04T17:55:57.824383+00:00\\\",\\n  \\\"python\\\": \\\"3.12.14\\\",\\n  \\\"numpy\\\": \\\"2.3.5\\\",\\n  \\\"protected_files_checked\\\": 107,\\n  \\\"models_checked\\\": 18,\\n  \\\"tests_passed\\\": 63,\\n  \\\"independent_ridge_max_error\\\": 1.3010426069826053e-17,\\n  \\\"prediction_rows\\\": 0,\\n  \\\"skipped_pairs\\\": null,\\n  \\\"acceptance_error\\\": null,\\n  \\\"error\\\": null\\n}\\n\",\n  \"output\": \"{\\n  \\\"mode\\\": \\\"check\\\",\\n  \\\"returncode\\\": 0,\\n  \\\"status\\\": \\\"offline_acceptance_passed\\\",\\n  \\\"started_at_utc\\\": \\\"2026-12-04T17:55:56.042781+00:00\\\",\\n  \\\"completed_at_utc\\\": \\\"2026-12-04T17:55:57.824383+00:00\\\",\\n  \\\"python\\\": \\\"3.12.14\\\",\\n  \\\"numpy\\\": \\\"2.3.5\\\",\\n  \\\"protected_files_checked\\\": 107,\\n  \\\"models_checked\\\": 18,\\n  \\\"tests_passed\\\": 63,\\n  \\\"independent_ridge_max_error\\\": 1.3010426069826053e-17,\\n  \\\"prediction_rows\\\": 0,\\n  \\\"skipped_pairs\\\": null,\\n  \\\"acceptance_error\\\": null,\\n  \\\"error\\\": null\\n}\\n\",\n  \"stderr\": \"\",\n  \"started_at\": \"2026-12-05T01:55:55+08:00\",\n  \"duration\": \"2.413s\"\n}\n",
+  "stderr": ""
+}

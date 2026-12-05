@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "created_on_beijing": "2026-12-01",
+  "stage": "source_preflight_not_enrolled",
+  "user_confirmed": {
+    "broker": "国信证券",
+    "other_service": "支付宝内的行情服务（具体产品未确认）",
+    "paid_data_access": false,
+    "data_budget_cny": 0,
+    "actual_commission_known": false
+  },
+  "primary_pairs": [
+    {"commodity": "GC=F", "stock": "600988.SS", "label": "黄金→赤峰黄金"},
+    {"commodity": "BZ=F", "stock": "601857.SS", "label": "布伦特→中国石油"}
+  ],
+  "sensitivity_pair": {"commodity": "CL=F", "stock": "601857.SS", "label": "WTI对照"},
+  "reference_index": "000300.SS",
+  "input_freeze_time": "09:10:00",
+  "timezone": "Asia/Shanghai",
+  "primary_exit_offset_trading_days": 2,
+  "auxiliary_exit_offsets_trading_days": [1, 3],
+  "intraday_diagnostic_offset": 0,
+  "entry_threshold_strictly_greater_than": 0.002,
+  "commission_assumption": {"rate_each_side": 0.0003, "minimum_cny_each_order": 5, "status": "unverified_simulation_assumption_not_user_rate"},
+  "slippage_assumption_bps_each_side": 5,
+  "simulated_capital_cny": 100000,
+  "capital_status": "research_assumption_not_user_assets",
+  "controls": {
+    "real_trading_enabled": false,
+    "background_monitoring_enabled": false,
+    "scheduled_collection_enabled": false,
+    "backfill_preopen_receipt_times": false,
+    "missing_values_to_zero": false,
+    "formal_signal_generation_enabled": false,
+    "formal_start_date": null
+  },
+  "formal_start_requirements": [
+    "Public sources and exact field definitions pass sample acceptance",
+    "Freeze model implementation, training input files, parameters and hashes before first forecast",
+    "Receive every required input and archive a matching prediction before the scheduled freeze",
+    "Prespecify common-date evaluation, missing-data treatment and conditional-fill rules"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "scope": "本机独立副本离线验证，尚非云端部署验收",
+  "offline_checks": {
+    "status": "passed",
+    "checked_at_utc": "2026-12-03T12:18:59.074484+00:00",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "bundle": "冻结版本/20261202T130121082456Z",
+    "manifest_sha256": "16a1a03de2cbc26a869ae81015f6dd4366c0d9ef738fc73f91d7adbff4c21212",
+    "immutable_distribution_files_checked": 41,
+    "frozen_models_checked": 18,
+    "independent_ridge_max_error": 2.2985086056692694e-17,
+    "replay_pair_horizon_rows": 9,
+    "replay_max_feature_error": 0.0,
+    "replay_max_return_error": 0.0,
+    "replay_max_probability_error": 0.0,
+    "boundary_tests_passed": 22,
+    "network_requests": 0,
+    "new_formal_records": 0,
+    "scope": "offline only; target-cloud network, scheduling and receipt times are not certified"
+  },
+  "migration_control_tests": 7,
+  "cloud_account_accessed": false,
+  "cloud_network_rehearsal_performed": false,
+  "new_scheduler_created": false,
+  "existing_local_scheduler_changed": false,
+  "extracted_different_path_check_passed": true,
+  "relocated_replay_max_return_error": 0.0,
+  "original_file_hashes_rechecked": 35,
+  "archive": {
+    "path": "/Volumes/SSD - Data/素材/投资研究/黄金原油事件研究_20261130/GrokBot迁移_20261203/GrokBot黄金原油盘前模拟迁移包_20261203.zip",
+    "bytes": 1346479,
+    "sha256": "a953e9ea59fc262fc4ac2d6d4a27fcb5ddf9b1344332f0f3311777a4212c6c41"
+  }
+}

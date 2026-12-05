@@ -1,0 +1,180 @@
+{
+  "generated_at_utc": "2026-12-02T13:03:40.041058+00:00",
+  "bundle": "冻结版本/20261202T130121082456Z",
+  "bundle_manifest_sha256": "16a1a03de2cbc26a869ae81015f6dd4366c0d9ef738fc73f91d7adbff4c21212",
+  "model_checks": [
+    {
+      "key": "gold_chifeng/h1/controls",
+      "n": 1125,
+      "last_label_exit": "2026-11-27",
+      "independent_ridge_coefficient_error": 1.0842021724855044e-17,
+      "independent_logistic_gradient_max": 1.0345733647554312e-07
+    },
+    {
+      "key": "gold_chifeng/h1/augmented",
+      "n": 1125,
+      "last_label_exit": "2026-11-27",
+      "independent_ridge_coefficient_error": 1.3877787807814457e-17,
+      "independent_logistic_gradient_max": 1.4982558829701453e-07
+    },
+    {
+      "key": "gold_chifeng/h2/controls",
+      "n": 1124,
+      "last_label_exit": "2026-11-30",
+      "independent_ridge_coefficient_error": 8.673617379884035e-18,
+      "independent_logistic_gradient_max": 2.7516877665334505e-13
+    },
+    {
+      "key": "gold_chifeng/h2/augmented",
+      "n": 1124,
+      "last_label_exit": "2026-11-30",
+      "independent_ridge_coefficient_error": 1.0408340855860843e-17,
+      "independent_logistic_gradient_max": 6.058764601135636e-13
+    },
+    {
+      "key": "gold_chifeng/h3/controls",
+      "n": 1123,
+      "last_label_exit": "2026-11-30",
+      "independent_ridge_coefficient_error": 1.0408340855860843e-17,
+      "independent_logistic_gradient_max": 4.471423231677818e-13
+    },
+    {
+      "key": "gold_chifeng/h3/augmented",
+      "n": 1123,
+      "last_label_exit": "2026-11-30",
+      "independent_ridge_coefficient_error": 2.2985086056692694e-17,
+      "independent_logistic_gradient_max": 1.6358858712095525e-12
+    },
+    {
+      "key": "brent_petrochina/h1/controls",
+      "n": 1149,
+      "last_label_exit": "2026-11-27",
+      "independent_ridge_coefficient_error": 6.071532165918825e-18,
+      "independent_logistic_gradient_max": 2.425004641537498e-13
+    },
+    {
+      "key": "brent_petrochina/h1/augmented",
+      "n": 1149,
+      "last_label_exit": "2026-11-27",
+      "independent_ridge_coefficient_error": 6.071532165918825e-18,
+      "independent_logistic_gradient_max": 1.9944046414366312e-12
+    },
+    {
+      "key": "brent_petrochina/h2/controls",
+      "n": 1149,
+      "last_label_exit": "2026-11-30",
+      "independent_ridge_coefficient_error": 7.37257477290143e-18,
+      "independent_logistic_gradient_max": 7.797098494632948e-09
+    },
+    {
+      "key": "brent_petrochina/h2/augmented",
+      "n": 1149,
+      "last_label_exit": "2026-11-30",
+      "independent_ridge_coefficient_error": 1.0408340855860843e-17,
+      "independent_logistic_gradient_max": 6.6422682354350115e-09
+    },
+    {
+      "key": "brent_petrochina/h3/controls",
+      "n": 1148,
+      "last_label_exit": "2026-11-30",
+      "independent_ridge_coefficient_error": 2.6020852139652106e-18,
+      "independent_logistic_gradient_max": 1.7559109360965053e-07
+    },
+    {
+      "key": "brent_petrochina/h3/augmented",
+      "n": 1148,
+      "last_label_exit": "2026-11-30",
+      "independent_ridge_coefficient_error": 3.686287386450715e-18,
+      "independent_logistic_gradient_max": 3.3207541463853296e-07
+    },
+    {
+      "key": "wti_petrochina/h1/controls",
+      "n": 1148,
+      "last_label_exit": "2026-11-27",
+      "independent_ridge_coefficient_error": 6.938893903907228e-18,
+      "independent_logistic_gradient_max": 2.2018151191183222e-13
+    },
+    {
+      "key": "wti_petrochina/h1/augmented",
+      "n": 1148,
+      "last_label_exit": "2026-11-27",
+      "independent_ridge_coefficient_error": 7.806255641895632e-18,
+      "independent_logistic_gradient_max": 2.0572876735514e-11
+    },
+    {
+      "key": "wti_petrochina/h2/controls",
+      "n": 1148,
+      "last_label_exit": "2026-11-30",
+      "independent_ridge_coefficient_error": 3.469446951953614e-18,
+      "independent_logistic_gradient_max": 7.723966966022289e-09
+    },
+    {
+      "key": "wti_petrochina/h2/augmented",
+      "n": 1148,
+      "last_label_exit": "2026-11-30",
+      "independent_ridge_coefficient_error": 5.204170427930421e-18,
+      "independent_logistic_gradient_max": 1.0393552685172835e-08
+    },
+    {
+      "key": "wti_petrochina/h3/controls",
+      "n": 1147,
+      "last_label_exit": "2026-11-30",
+      "independent_ridge_coefficient_error": 4.119968255444917e-18,
+      "independent_logistic_gradient_max": 1.7856461867471474e-07
+    },
+    {
+      "key": "wti_petrochina/h3/augmented",
+      "n": 1147,
+      "last_label_exit": "2026-11-30",
+      "independent_ridge_coefficient_error": 4.553649124439119e-18,
+      "independent_logistic_gradient_max": 5.073181435222285e-07
+    }
+  ],
+  "max_independent_ridge_error": 2.2985086056692694e-17,
+  "max_logistic_gradient": 5.073181435222285e-07,
+  "raw_response_hashes_verified": 8,
+  "rehearsal": "演练记录/20261202T130142123785Z",
+  "live_feature_checks": [
+    {
+      "pair": "gold_chifeng",
+      "independent_feature_errors": {
+        "stock_lag1": 0.0,
+        "stock_lag5": 0.0,
+        "stock_vol20": 6.938893903907228e-18,
+        "market_lag1": 0.0,
+        "market_lag5": 0.0,
+        "commodity_new": 0.0,
+        "commodity_lag5": 0.0
+      },
+      "latest_commodity_label": "2026-12-01"
+    },
+    {
+      "pair": "brent_petrochina",
+      "independent_feature_errors": {
+        "stock_lag1": 0.0,
+        "stock_lag5": 0.0,
+        "stock_vol20": 3.469446951953614e-18,
+        "market_lag1": 0.0,
+        "market_lag5": 0.0,
+        "commodity_new": 0.0,
+        "commodity_lag5": 0.0
+      },
+      "latest_commodity_label": "2026-12-01"
+    },
+    {
+      "pair": "wti_petrochina",
+      "independent_feature_errors": {
+        "stock_lag1": 0.0,
+        "stock_lag5": 0.0,
+        "stock_vol20": 3.469446951953614e-18,
+        "market_lag1": 0.0,
+        "market_lag5": 0.0,
+        "commodity_new": 0.0,
+        "commodity_lag5": 0.0
+      },
+      "latest_commodity_label": "2026-12-01"
+    }
+  ],
+  "formal_days": 0,
+  "passed": true
+}

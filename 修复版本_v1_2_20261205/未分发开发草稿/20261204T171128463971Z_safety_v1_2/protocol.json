@@ -1,0 +1,108 @@
+{
+  "version": "v1_20261202_transport_urlencode_20261203_safety_v1_2_20261205",
+  "timezone": "Asia/Shanghai",
+  "earliest_candidate_date": "2026-12-03",
+  "training_label_cutoff": "2026-11-30",
+  "input_window_start": "08:50:00",
+  "input_deadline_exclusive": "09:10:00",
+  "max_model_age_sessions": 21,
+  "commodity_close_guard_new_york_hour": 18,
+  "max_server_clock_skew_seconds": 120,
+  "max_request_elapsed_seconds": 30,
+  "minimum_training_rows": 252,
+  "ridge_alpha": 10.0,
+  "direction_l2_C": 1.0,
+  "entry_hurdle_strict": 0.002,
+  "horizons": [
+    1,
+    2,
+    3
+  ],
+  "diagnostic_horizon": 0,
+  "base_features": [
+    "stock_lag1",
+    "stock_lag5",
+    "stock_vol20",
+    "market_lag1",
+    "market_lag5"
+  ],
+  "added_features": [
+    "commodity_new",
+    "commodity_lag5"
+  ],
+  "pairs": {
+    "gold_chifeng": {
+      "stock": "600988.SS",
+      "commodity": "GC=F",
+      "role": "primary"
+    },
+    "brent_petrochina": {
+      "stock": "601857.SS",
+      "commodity": "BZ=F",
+      "role": "primary"
+    },
+    "wti_petrochina": {
+      "stock": "601857.SS",
+      "commodity": "CL=F",
+      "role": "sensitivity_not_independent"
+    }
+  },
+  "calendar": {
+    "start": "2026-01-01",
+    "end": "2026-12-31",
+    "source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+    "holiday_ranges_inclusive": [
+      [
+        "2026-01-01",
+        "2026-01-03"
+      ],
+      [
+        "2026-02-15",
+        "2026-02-23"
+      ],
+      [
+        "2026-04-04",
+        "2026-04-06"
+      ],
+      [
+        "2026-05-01",
+        "2026-05-05"
+      ],
+      [
+        "2026-06-19",
+        "2026-06-21"
+      ],
+      [
+        "2026-09-25",
+        "2026-09-27"
+      ],
+      [
+        "2026-10-01",
+        "2026-10-07"
+      ]
+    ]
+  },
+  "actual_orders_enabled": false,
+  "scheduled_collection_enabled": false,
+  "background_monitoring_enabled": false,
+  "input_field_contract": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+  "cross_vendor_ohlc": "required_same_dates_and_cent_rounded_prices_for_each_stock",
+  "data_budget_cny": 0,
+  "transport_revision": {
+    "change": "URL percent-encoding of all three Tencent param values",
+    "host": "web.ifzq.gtimg.cn",
+    "automatic_fallback": false,
+    "automatic_retry": false,
+    "data_fields_changed": false,
+    "model_parameters_changed": false,
+    "parent_model_frozen_at_utc": "2026-12-02T13:01:21.230333+00:00",
+    "age_anchor_remains": "2026-12-03"
+  },
+  "safety_revision": {
+    "change": "strict Yahoo daily-bar parsing, diagnostic evidence, fail-closed completeness and formal publication validation",
+    "parent_transport_revision": "URL percent-encoding of all three Tencent param values",
+    "automatic_retry_or_fallback": false,
+    "model_parameters_changed": false,
+    "training_input_changed": false
+  }
+}

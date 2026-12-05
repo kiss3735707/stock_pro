@@ -1,0 +1,23 @@
+{
+  "test": "subscription_url_without_name_parameter",
+  "contains_subscription_credentials": false,
+  "configuration_changed": false,
+  "results": [
+    {
+      "route": "local_direct",
+      "started_at_utc": "2026-12-04T18:31:12.797782+00:00",
+      "completed_at_utc": "2026-12-04T18:31:17.816493+00:00",
+      "curl_exit": 35,
+      "http_status": null,
+      "error_class": "tls_handshake_failure"
+    },
+    {
+      "route": "local_clash",
+      "started_at_utc": "2026-12-04T18:31:12.798236+00:00",
+      "completed_at_utc": "2026-12-04T18:31:17.814097+00:00",
+      "curl_exit": 35,
+      "http_status": null,
+      "error_class": "tls_handshake_failure"
+    }
+  ]
+}

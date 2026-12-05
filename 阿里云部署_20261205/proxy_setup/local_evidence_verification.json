@@ -1,0 +1,11 @@
+{
+  "archive_sha256": "ae3579a91b19aa5a044099f22d1a3cd1eb84120bb65094423263c3e25f22cef6",
+  "evidence_secret_scan_passed": true,
+  "raw_response_hashes_verified": 9,
+  "rehearsal_sources_ok": 8,
+  "prediction_rows": 0,
+  "status": "network_rehearsal_incomplete",
+  "formal_records": 0,
+  "publication_receipts": 0,
+  "immutable_files_checked": 107
+}

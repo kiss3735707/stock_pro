@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "date": "2026-12-01",
+  "prediction_rows_with_independently_reconstructed_feature_price_dates": 1969,
+  "original_trade_mapping_rows": 1142,
+  "cash_primary_trade_mapping_rows": 1142,
+  "original_cash_audit_inputs_unchanged": true,
+  "checks": [
+    "all frozen h2 prediction dates covered",
+    "new-return and lag5 component price dates numerically reproduce saved features",
+    "timezone winter/summer conversions",
+    "website channel scenario classification and effective-date guard",
+    "baseline model explicitly marked as not using commodity values",
+    "new and original source/plan hashes match"
+  ],
+  "historical_quote_availability_certified": false,
+  "actual_auction_fills_certified": false
+}

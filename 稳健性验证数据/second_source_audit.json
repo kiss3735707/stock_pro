@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-01",
+  "stock_raw_price_checks": {
+    "600988.SS": {
+      "common_dates": 1209,
+      "first": "2021-11-30",
+      "last": "2026-11-30",
+      "yahoo_only_dates": [],
+      "tencent_only_dates": [
+        "2024-07-05"
+      ],
+      "max_open_absolute_yuan_difference": 0.3200000381469721,
+      "max_close_absolute_yuan_difference": 1.8310546892053026e-06,
+      "open_or_close_over_half_cent_count": 2,
+      "raw_h2_return_n": 1204,
+      "raw_h2_return_max_absolute_difference": 0.01999475197817835,
+      "largest_raw_price_differences": [
+        {
+          "date": "2021-12-20",
+          "max_yuan_difference": 0.3200000381469721
+        },
+        {
+          "date": "2025-05-23",
+          "max_yuan_difference": 0.21999969482421733
+        },
+        {
+          "date": "2026-01-22",
+          "max_yuan_difference": 1.8310546892053026e-06
+        },
+        {
+          "date": "2026-02-05",
+          "max_yuan_difference": 1.8310546892053026e-06
+        },
+        {
+          "date": "2026-02-24",
+          "max_yuan_difference": 1.8310546892053026e-06
+        }
+      ]
+    },
+    "601857.SS": {
+      "common_dates": 1211,
+      "first": "2021-11-30",
+      "last": "2026-11-30",
+      "yahoo_only_dates": [],
+      "tencent_only_dates": [
+        "2024-07-05"
+      ],
+      "max_open_absolute_yuan_difference": 0.019999885559082387,
+      "max_close_absolute_yuan_difference": 4.5776367230132564e-07,
+      "open_or_close_over_half_cent_count": 2,
+      "raw_h2_return_n": 1208,
+      "raw_h2_return_max_absolute_difference": 0.0040899457958286645,
+      "largest_raw_price_differences": [
+        {
+          "date": "2021-12-20",
+          "max_yuan_difference": 0.019999885559082387
+        },
+        {
+          "date": "2025-05-23",
+          "max_yuan_difference": 0.010000419616698508
+        },
+        {
+          "date": "2023-05-08",
+          "max_yuan_difference": 4.5776367230132564e-07
+        },
+        {
+          "date": "2023-07-20",
+          "max_yuan_difference": 4.5776367230132564e-07
+        },
+        {
+          "date": "2023-07-26",
+          "max_yuan_difference": 4.5776367230132564e-07
+        }
+      ]
+    }
+  },
+  "oil_spot_direction_checks": {
+    "brent": {
+      "source": "EIA brent physical spot vs Yahoo continuous futures; different instruments",
+      "eia_release_date": "11/25/2026",
+      "first_common_return_date": "2021-11-30",
+      "last_common_return_date": "2026-11-24",
+      "same_preceding_and_current_date_intervals": 1180,
+      "return_correlation": 0.8681184497856759,
+      "strict_sign_agreement_rate": 0.8584745762711864,
+      "median_absolute_return_difference": 0.004861792071460813,
+      "max_absolute_return_difference": 0.18078151705208378,
+      "largest_return_differences": [
+        {
+          "date": "2026-10-02",
+          "preceding_date": "2026-10-01",
+          "futures_return": -0.0005864290883145218,
+          "spot_return": 0.18019508796376926
+        },
+        {
+          "date": "2026-10-16",
+          "preceding_date": "2026-10-15",
+          "futures_return": 0.03719790888895069,
+          "spot_return": -0.055559952512861055
+        },
+        {
+          "date": "2026-04-01",
+          "preceding_date": "2026-03-31",
+          "futures_return": -0.14524710632565452,
+          "spot_return": -0.056279106480385144
+        },
+        {
+          "date": "2026-03-09",
+          "preceding_date": "2026-03-06",
+          "futures_return": 0.06764479963230086,
+          "spot_return": -0.014518487570503447
+        },
+        {
+          "date": "2026-03-19",
+          "preceding_date": "2026-03-18",
+          "futures_return": 0.011827195985707695,
+          "spot_return": -0.059615547463798824
+        }
+      ],
+      "annual": {
+        "2021": {
+          "n": 20,
+          "correlation": 0.984225108642192,
+          "sign_agreement_rate": 0.95
+        },
+        "2022": {
+          "n": 232,
+          "correlation": 0.9355494597439793,
+          "sign_agreement_rate": 0.896551724137931
+        },
+        "2023": {
+          "n": 236,
+          "correlation": 0.9303714714816113,
+          "sign_agreement_rate": 0.9279661016949152
+        },
+        "2024": {
+          "n": 238,
+          "correlation": 0.7653778243730673,
+          "sign_agreement_rate": 0.7394957983193278
+        },
+        "2025": {
+          "n": 239,
+          "correlation": 0.9164092744429405,
+          "sign_agreement_rate": 0.8870292887029289
+        },
+        "2026": {
+          "n": 215,
+          "correlation": 0.8227411394519906,
+          "sign_agreement_rate": 0.8325581395348837
+        }
+      }
+    },
+    "wti": {
+      "source": "EIA wti physical spot vs Yahoo continuous futures; different instruments",
+      "eia_release_date": "11/25/2026",
+      "first_common_return_date": "2021-11-30",
+      "last_common_return_date": "2026-11-24",
+      "same_preceding_and_current_date_intervals": 1238,
+      "return_correlation": 0.9684836947759535,
+      "strict_sign_agreement_rate": 0.9676898222940227,
+      "median_absolute_return_difference": 0.0007840635710658628,
+      "max_absolute_return_difference": 0.16384802608746085,
+      "largest_return_differences": [
+        {
+          "date": "2026-09-28",
+          "preceding_date": "2026-09-25",
+          "futures_return": 0.0020559983170915785,
+          "spot_return": 0.16590402440455243
+        },
+        {
+          "date": "2026-09-25",
+          "preceding_date": "2026-09-24",
+          "futures_return": -0.023253323475842747,
+          "spot_return": -0.11107634543178968
+        },
+        {
+          "date": "2026-10-12",
+          "preceding_date": "2026-10-09",
+          "futures_return": 0.02057702145940632,
+          "spot_return": -0.0378810898409806
+        },
+        {
+          "date": "2026-10-15",
+          "preceding_date": "2026-10-14",
+          "futures_return": 0.030287148950755682,
+          "spot_return": 0.08687980070583334
+        },
+        {
+          "date": "2026-06-23",
+          "preceding_date": "2026-06-22",
+          "futures_return": -0.02151831885750377,
+          "spot_return": -0.054725107676716456
+        }
+      ],
+      "annual": {
+        "2021": {
+          "n": 23,
+          "correlation": 0.9946387718477528,
+          "sign_agreement_rate": 1.0
+        },
+        "2022": {
+          "n": 251,
+          "correlation": 0.9911708938213535,
+          "sign_agreement_rate": 0.9601593625498008
+        },
+        "2023": {
+          "n": 246,
+          "correlation": 0.9939333960725972,
+          "sign_agreement_rate": 0.9715447154471545
+        },
+        "2024": {
+          "n": 248,
+          "correlation": 0.9925812541789738,
+          "sign_agreement_rate": 0.967741935483871
+        },
+        "2025": {
+          "n": 244,
+          "correlation": 0.9947592173446481,
+          "sign_agreement_rate": 0.9631147540983607
+        },
+        "2026": {
+          "n": 226,
+          "correlation": 0.9322062002328426,
+          "sign_agreement_rate": 0.9734513274336283
+        }
+      }
+    }
+  },
+  "limits": [
+    "Tencent and Yahoo are separate public distributors; upstream source independence is not established.",
+    "Raw stock OHLC checks do not independently validate dividend/split adjustments.",
+    "EIA is physical spot, not the Yahoo NYMEX continuous futures series: cannot validate contract rolls or settlements.",
+    "EIA publication timestamps and vintage history were not reconstructed; spot data are not predictive inputs.",
+    "Gold single-contract settlement and futures roll validation remain incomplete."
+  ],
+  "source_sha256": {
+    "sh600988_raw_2025_2026.json": "42536b325287bc97f11a760fc2fbb9b55aec37aec679522826288e0e817f3ad1",
+    "sh600988_raw_2021_2022.json": "932c0fbe1fa26678ba3085d969c6f28a9e2301bd628bbe3ea8bb8a1746871884",
+    "eia_wti_daily.html": "7df84281328bb07419f28410f1890a17ca74e6b78cab86afe8924a0c761c076a",
+    "sh601857_raw_2021_2022.json": "e8573d7be4d2c8bdfe878cb900ea3b1644dd99d700acf71e98b42503adcfec7c",
+    "eia_brent_daily.html": "a6da5694fadb9436ef8c5984732bfb27543ee2ad2ff837531a5cdf4625cafc40",
+    "sh601857_raw_2025_2026.json": "85e600eda2328d6554ea089fbe16ad183b4dad6a572172e317c11a4687adc46e",
+    "sh601857_raw_2023_2024.json": "e70d49ad886d75fa59061002e92ff35d5c30fdf49f394e65b048fb86b3eb58cb",
+    "sh600988_raw_2023_2024.json": "b339cd8bc5f829b39bdc9cb98670905f5898c7a676b501818bbe1b1e8be1a591"
+  }
+}

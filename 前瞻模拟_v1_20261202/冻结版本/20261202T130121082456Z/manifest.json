@@ -1,0 +1,30 @@
+{
+  "version": "v1_20261202",
+  "frozen_at_utc": "2026-12-02T13:01:21.230333+00:00",
+  "model_count": 18,
+  "numpy_version": "2.3.5",
+  "python_version": "3.12.14",
+  "first_candidate_date": "2026-12-03",
+  "training_label_cutoff": "2026-11-30",
+  "files": {
+    "models.json": "468e94ee093d7262cc443633613bd080b63bb9c7afac4fb220b23da5e7b4690e",
+    "original_build_dataset.py": "4dac0fd008ddf11eb9b7e9528ea9d2ada9f1d3b3f13e96282539e399f2ae69e5",
+    "original_forecast_results.json": "4e16d6cdf1de0110ed0b87a64d01705aab4a32e940a5d219ee04c6227d2777d5",
+    "original_model_definition.py": "30c3c4138ff5d421aa9fe2a7c0604d5d32a098c7f32098c53851faf6800b6d8e",
+    "original_reproduction.json": "e9fbc452e15333c184e75ba5379b8143c8a2767c8c9c36da000df67f082354d5",
+    "paper.py": "005eadaaf3e6f84e818bcd574a41140063e9543a68990a4cd2836e351bf50a5c",
+    "protocol.json": "1474f4f888ce0ad19608b765e8e4cdb84937e2fcc78dceb01c38c152123ccb8e",
+    "training_dataset.json": "356a5a3481d761491d5f79662218f8e15cdf823f10c32254155345e71879ec58",
+    "training_rows.json": "8cb938a9e81ecec21b982ddad1bfb09281e014af07478d95648cfbe8a4cf9881",
+    "upstream_sources/600988.SS.json": "54f8f849b7e7452699311d26ca77c55213a7de231776ac31145bd5e6171fce2a",
+    "upstream_sources/601857.SS.json": "94d6ed5cc188eb22a079bce96067161222feff77229add0b665bcd5855bfa15a",
+    "upstream_sources/BZ_F.json": "211075ffe18859dc17f055092f2d9f097d217585714e18b46f1b1c7e97995d6b",
+    "upstream_sources/CL_F.json": "45c02fc04d967bb73cf04ba09d7b77a5a5c1d7f470b9c1956dc9c4371e794550",
+    "upstream_sources/GC_F.json": "07c5e031183a6229444f3e1d8316827c76e7308d5a275054eb4643e5f4e971f7",
+    "upstream_sources/sh000300_2021_22.json": "921f7b4dd01eb4dee4f79f021625f16234d785d62398916ff0d40c7f1112928b",
+    "upstream_sources/sh000300_2023_24.json": "6c017a1e6c035df58e8e6a124b96ec7c6397d2afabcc29eb41c40ac5c3217844",
+    "upstream_sources/sh000300_2025_26.json": "f44fe380d950b4cdeb21e1862fe336192988133d5e2be9d07954be93232242f2",
+    "研究规则.md": "752d9e0378333c238c49961dd228c7fb7765aed719b88cf0db6d7819a1172c66"
+  },
+  "historical_publication_times_certified": false
+}

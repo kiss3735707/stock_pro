@@ -1,0 +1,48 @@
+{
+  "status": "evidence_integrity_and_offline_recomputation_passed",
+  "archive_sha256": "f6c42e2fbd25ac81b79cf93277d493bb331f62f14015950425794ab0736480f8",
+  "manifest_file_hashes_verified": 19,
+  "raw_rehearsal_responses_verified": 8,
+  "diagnostic_responses_verified": 2,
+  "frozen_bundle_manifest_sha256": "c50ef65b240630b5bb0df84ec56afa139b5659d839743502339a19134b9a22ca",
+  "cloud_python": "3.12.16",
+  "cloud_numpy": "2.3.5",
+  "cloud_immutable_distribution_count_matches_final_package": true,
+  "gold_pair_horizon_rows_recomputed": 3,
+  "gold_return_and_probability_max_error": 3.469446951953614e-18,
+  "successful_diagnostic_comparison_against_2051_yahoo_snapshot": [
+    {
+      "name": "original_host_standard_encoding",
+      "daily_bars": 70,
+      "latest_label": "2026-12-03",
+      "days_compared": 26,
+      "ohlc_fields_compared": 104,
+      "missing": [],
+      "mismatches": [],
+      "reference_received_at_utc": "2026-12-03T12:51:28.793951+00:00"
+    },
+    {
+      "name": "alternate_tencent_host_candidate",
+      "daily_bars": 70,
+      "latest_label": "2026-12-03",
+      "days_compared": 26,
+      "ohlc_fields_compared": 104,
+      "missing": [],
+      "mismatches": [],
+      "reference_received_at_utc": "2026-12-03T12:51:28.793951+00:00"
+    }
+  ],
+  "both_successful_tencent_payloads_have_identical_parsed_daily_bars": true,
+  "failed_response_contains_tencent_waf_javascript_redirect": true,
+  "original_host_success_and_failure_urls_exactly_equal": true,
+  "three_tencent_requests_overlap_seconds": 0.920901,
+  "failed_response_headers_saved": false,
+  "failed_response_http_date_saved": false,
+  "failed_response_final_url_saved": false,
+  "diagnostic_original_yahoo_reference_included": false,
+  "diagnostic_reference_limitation": "12:29 Yahoo bytes absent; independently compared to supplied 12:51 Yahoo instead.",
+  "causality_conclusion": "No controlled evidence establishes concurrency, host, encoding, route or cache as the failure cause.",
+  "actual_new_network_requests": 0,
+  "formal_signals_generated_by_audit": 0,
+  "trust_limit": "Hashes and local timestamps establish consistency, not independent third-party timing or unforgeability."
+}

@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "scope": "local offline transport-revision verification only",
+  "boundary_and_transport_tests": 26,
+  "cloud_control_tests": 7,
+  "total_tests": 33,
+  "checks": {
+    "status": "passed",
+    "checked_at_utc": "2026-12-03T12:44:26.870998+00:00",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "bundle": "冻结版本/20261203T124238496710Z_urlencode",
+    "manifest_sha256": "c50ef65b240630b5bb0df84ec56afa139b5659d839743502339a19134b9a22ca",
+    "immutable_distribution_files_checked": 62,
+    "frozen_models_checked": 18,
+    "independent_ridge_max_error": 2.2985086056692694e-17,
+    "replay_pair_horizon_rows": 9,
+    "replay_max_feature_error": 0.0,
+    "replay_max_return_error": 0.0,
+    "replay_max_probability_error": 0.0,
+    "boundary_tests_passed": 26,
+    "network_requests": 0,
+    "new_formal_records": 0,
+    "scope": "offline only; target-cloud network, scheduling and receipt times are not certified"
+  },
+  "cloud_deployed": false,
+  "new_formal_records": 0
+}

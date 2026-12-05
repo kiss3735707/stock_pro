@@ -1,0 +1,15 @@
+{
+  "started_at_utc": "2026-12-04T18:36:07.442148+00:00",
+  "old_config_sha256": "31ca37eb99086b85a56a7c1202466a97b25f3c78777fbd8729db234d34505858",
+  "new_config_sha256": "0cabbbd1070e87d85e90f4025226c923358f7e1d9457bfa215ba7519755cd74e",
+  "subscription_refresh_enabled": false,
+  "automatic_switching": false,
+  "rollback_performed": false,
+  "status": "new_subscription_node_active_diagnostic_passed",
+  "backup_path": "/etc/gold-oil-proxy/backups/subscription2_20261205/previous_config.yaml",
+  "configuration_validation_passed": true,
+  "diagnostic_exit_code": 0,
+  "active_config_sha256": "0cabbbd1070e87d85e90f4025226c923358f7e1d9457bfa215ba7519755cd74e",
+  "service_active": "active",
+  "completed_at_utc": "2026-12-04T18:36:08.796099+00:00"
+}

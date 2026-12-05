@@ -1,0 +1,17 @@
+{
+  "mode": "check",
+  "returncode": 0,
+  "status": "offline_acceptance_passed",
+  "started_at_utc": "2026-12-04T17:55:56.042781+00:00",
+  "completed_at_utc": "2026-12-04T17:55:57.824383+00:00",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "protected_files_checked": 107,
+  "models_checked": 18,
+  "tests_passed": 63,
+  "independent_ridge_max_error": 1.3010426069826053e-17,
+  "prediction_rows": 0,
+  "skipped_pairs": null,
+  "acceptance_error": null,
+  "error": null
+}

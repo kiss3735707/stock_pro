@@ -1,0 +1,250 @@
+{
+  "mode": "rehearsal",
+  "started_at_utc": "2026-12-04T17:56:27.869353+00:00",
+  "actual_beijing_date": "2026-12-05",
+  "deployment_id": "gold_oil_paper_safety_v1_2_20261205",
+  "config_sha256": "57d88a9723a18e8a375431dd5198c27d78cbe548c5b71d8d9da945e0172d22a3",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "status": "network_rehearsal_incomplete",
+  "actual_orders": 0,
+  "offline_acceptance": {
+    "status": "passed",
+    "checked_at_utc": "2026-12-04T17:56:29.421706+00:00",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "bundle": "冻结版本/20261204T172306245345Z_safety_v1_2",
+    "manifest_sha256": "c67dc3cbe5b5e3d35f7ad0ab52eafdedd42ac89c4cef0f20da43f0cdd783c423",
+    "immutable_distribution_files_checked": 107,
+    "frozen_models_checked": 18,
+    "independent_ridge_max_error": 1.3010426069826053e-17,
+    "replay_pair_horizon_rows": 9,
+    "replay_max_feature_error": 0.0,
+    "replay_max_return_error": 1.734723475976807e-18,
+    "replay_max_probability_error": 5.551115123125783e-17,
+    "boundary_tests_passed": 63,
+    "dec4_failure_replay": {
+      "gold_chifeng": {
+        "outcome": "blocked_missing_canonical_daily_close",
+        "error": "Missing or invalid commodity close inside eligible history",
+        "diagnostics": {
+          "commodity_daily_parse": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_2",
+            "excluded_appended_quotes": [
+              {
+                "date": "2026-12-03",
+                "kept_daily_index": 63,
+                "excluded_quote_index": 64,
+                "daily_timestamp": 1796274000,
+                "quote_timestamp": 1796344872,
+                "daily_close": null,
+                "excluded_quote_close": 3760.10009765625,
+                "reason": "Appended non-midnight quote cannot fill a missing daily close"
+              }
+            ],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        }
+      },
+      "brent_petrochina": {
+        "outcome": "blocked_missing_canonical_daily_close",
+        "error": "Missing or invalid commodity close inside eligible history",
+        "diagnostics": {
+          "commodity_daily_parse": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_2",
+            "excluded_appended_quotes": [
+              {
+                "date": "2026-12-03",
+                "kept_daily_index": 63,
+                "excluded_quote_index": 64,
+                "daily_timestamp": 1796274000,
+                "quote_timestamp": 1796344505,
+                "daily_close": null,
+                "excluded_quote_close": 90.18000030517578,
+                "reason": "Appended non-midnight quote cannot fill a missing daily close"
+              }
+            ],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        }
+      },
+      "wti_petrochina": {
+        "outcome": "blocked_missing_canonical_daily_close",
+        "error": "Missing or invalid commodity close inside eligible history",
+        "diagnostics": {
+          "commodity_daily_parse": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_2",
+            "excluded_appended_quotes": [
+              {
+                "date": "2026-12-03",
+                "kept_daily_index": 63,
+                "excluded_quote_index": 64,
+                "daily_timestamp": 1796274000,
+                "quote_timestamp": 1796344875,
+                "daily_close": null,
+                "excluded_quote_close": 84.36000061035156,
+                "reason": "Appended non-midnight quote cannot fill a missing daily close"
+              }
+            ],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        }
+      }
+    },
+    "network_requests": 0,
+    "new_formal_records": 0,
+    "scope": "offline only; target-cloud network, scheduling and receipt times are not certified"
+  },
+  "inner_exit_code": 2,
+  "record": "演练记录/20261204T175629426455Z/record.json",
+  "skipped_pairs": [
+    {
+      "pair": "gold_chifeng",
+      "reason": "ValueError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "brent_petrochina",
+      "reason": "ValueError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "wti_petrochina",
+      "reason": "ValueError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "both_models_skipped": true
+    }
+  ],
+  "predictions": [],
+  "input_diagnostics": {
+    "gold_chifeng": {},
+    "brent_petrochina": {},
+    "wti_petrochina": {}
+  },
+  "sources": [
+    {
+      "id": "yahoo_GC_F",
+      "provider": "yahoo",
+      "symbol": "GC=F",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=3mo&interval=1d&events=div%2Csplits",
+      "started_at_utc": "2026-12-04T17:56:29.459266+00:00",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "received_at_utc": "2026-12-04T17:57:09.624684+00:00",
+      "elapsed_seconds": 40.165418
+    },
+    {
+      "id": "yahoo_BZ_F",
+      "provider": "yahoo",
+      "symbol": "BZ=F",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=3mo&interval=1d&events=div%2Csplits",
+      "started_at_utc": "2026-12-04T17:56:29.460368+00:00",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "received_at_utc": "2026-12-04T17:57:09.632573+00:00",
+      "elapsed_seconds": 40.172205
+    },
+    {
+      "id": "yahoo_CL_F",
+      "provider": "yahoo",
+      "symbol": "CL=F",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=3mo&interval=1d&events=div%2Csplits",
+      "started_at_utc": "2026-12-04T17:56:29.462348+00:00",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "received_at_utc": "2026-12-04T17:57:09.631909+00:00",
+      "elapsed_seconds": 40.169561
+    },
+    {
+      "id": "yahoo_600988.SS",
+      "provider": "yahoo",
+      "symbol": "600988.SS",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/600988.SS?range=3mo&interval=1d&events=div%2Csplits",
+      "started_at_utc": "2026-12-04T17:57:09.624806+00:00",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "received_at_utc": "2026-12-04T17:57:49.789943+00:00",
+      "elapsed_seconds": 40.165137
+    },
+    {
+      "id": "yahoo_601857.SS",
+      "provider": "yahoo",
+      "symbol": "601857.SS",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/601857.SS?range=3mo&interval=1d&events=div%2Csplits",
+      "started_at_utc": "2026-12-04T17:57:09.631967+00:00",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "received_at_utc": "2026-12-04T17:57:49.777350+00:00",
+      "elapsed_seconds": 40.145383
+    },
+    {
+      "id": "tencent_sh600988",
+      "provider": "tencent",
+      "symbol": "sh600988",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600988%2Cday%2C%2C%2C70%2C",
+      "started_at_utc": "2026-12-04T17:57:09.632684+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Fri, 04 Dec 2026 17:57:09 GMT",
+      "final_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600988%2Cday%2C%2C%2C70%2C",
+      "response_headers": {
+        "Date": "Fri, 04 Dec 2026 17:57:09 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Server": "TAPISIX"
+      },
+      "raw_file": "tencent_sh600988.raw",
+      "bytes": 6093,
+      "sha256": "8b7fac36e7eacc2e98c1323138819bf8ac181c4c5c418816f1a6bd5334be0196",
+      "received_at_utc": "2026-12-04T17:57:09.741139+00:00",
+      "elapsed_seconds": 0.108455
+    },
+    {
+      "id": "tencent_sh601857",
+      "provider": "tencent",
+      "symbol": "sh601857",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601857%2Cday%2C%2C%2C70%2C",
+      "started_at_utc": "2026-12-04T17:57:09.741918+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Fri, 04 Dec 2026 17:57:09 GMT",
+      "final_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601857%2Cday%2C%2C%2C70%2C",
+      "response_headers": {
+        "Date": "Fri, 04 Dec 2026 17:57:09 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Server": "TAPISIX"
+      },
+      "raw_file": "tencent_sh601857.raw",
+      "bytes": 6279,
+      "sha256": "d0ac9396b5a7c09a912c6821d7cba00c32a4d5c9e0f7a7f156d22c0b809892b3",
+      "received_at_utc": "2026-12-04T17:57:09.854907+00:00",
+      "elapsed_seconds": 0.112989
+    },
+    {
+      "id": "tencent_sh000300",
+      "provider": "tencent",
+      "symbol": "sh000300",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300%2Cday%2C%2C%2C70%2C",
+      "started_at_utc": "2026-12-04T17:57:09.856550+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Fri, 04 Dec 2026 17:57:09 GMT",
+      "final_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300%2Cday%2C%2C%2C70%2C",
+      "response_headers": {
+        "Date": "Fri, 04 Dec 2026 17:57:09 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Server": "TAPISIX"
+      },
+      "raw_file": "tencent_sh000300.raw",
+      "bytes": 6865,
+      "sha256": "4cf8d2f3c12f553353a5f8b76d23cc0062a7a80b9af2fa624f5c432c9928ea21",
+      "received_at_utc": "2026-12-04T17:57:09.968048+00:00",
+      "elapsed_seconds": 0.111498
+    }
+  ],
+  "acceptance_error": "ValueError: Incomplete predictions: require all pair/horizons and zero skipped pairs",
+  "stdout": "{\"mode\": \"rehearsal\", \"sources_passed\": 3, \"prediction_pair_horizon_rows\": 0, \"skipped_pairs\": [{\"pair\": \"gold_chifeng\", \"reason\": \"ValueError: URLError: <urlopen error [Errno 101] Network is unreachable>\", \"both_models_skipped\": true}, {\"pair\": \"brent_petrochina\", \"reason\": \"ValueError: URLError: <urlopen error [Errno 101] Network is unreachable>\", \"both_models_skipped\": true}, {\"pair\": \"wti_petrochina\", \"reason\": \"ValueError: URLError: <urlopen error [Errno 101] Network is unreachable>\", \"both_models_skipped\": true}], \"formal_publication\": false, \"record\": \"/opt/gold_oil_paper/releases/v1_2_20261205/gold_oil_paper_v1_2/演练记录/20261204T175629426455Z/record.json\", \"report\": \"/opt/gold_oil_paper/releases/v1_2_20261205/gold_oil_paper_v1_2/演练记录/20261204T175629426455Z/运行说明.md\"}\n",
+  "completed_at_utc": "2026-12-04T17:57:49.832800+00:00",
+  "cloud_log": "/opt/gold_oil_paper/releases/v1_2_20261205/gold_oil_paper_v1_2/cloud_logs/20261204T175627869353Z.json"
+}

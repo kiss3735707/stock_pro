@@ -1,0 +1,18 @@
+{
+  "as_of": "2026-12-01",
+  "sha256": {
+    "原始数据/audit_preopen_availability.py": "e4607b4c9d457a16e0aed41ccfb8423095701290f1593e8e5a3bb686c3c41857",
+    "盘前时点补审方案_20261201.md": "3082d33ace314c743f1a58675e7b9da90bbfe1cbbddac3ab9453b3a7f57cff18",
+    "预测研究数据/forecast_dataset.json": "356a5a3481d761491d5f79662218f8e15cdf823f10c32254155345e71879ec58",
+    "预测研究数据/rolling_predictions.json": "2c6fca77e822f99a8c58621f10c5ea2add2f54f8ba5d4a7e4736f9629bcbaa4d",
+    "交易模拟审计数据/original_trade_ledger.json": "f1c94c0d4a4a4aac5af0b4387cc3296f237caa4ef9e21eb552379974b10bb588",
+    "交易模拟审计数据/cash_ledgers.json": "6d68118f599c3c9051701f8010e02ddea2fda649177cf260f3c6fd484854eb3e",
+    "交易模拟审计数据/audit_input_manifest.json": "14711385d736acf023929d81d8ed7c71ef23b2af2457fb9e733be864cfd918cd",
+    "原始数据/GC_F.json": "07c5e031183a6229444f3e1d8316827c76e7308d5a275054eb4643e5f4e971f7",
+    "原始数据/BZ_F.json": "211075ffe18859dc17f055092f2d9f097d217585714e18b46f1b1c7e97995d6b",
+    "原始数据/CL_F.json": "45c02fc04d967bb73cf04ba09d7b77a5a5c1d7f470b9c1956dc9c4371e794550",
+    "交易模拟审计数据/timing_source_excerpt_initial.json": "53871d6f74a0693036c5542ecf812098dfaef70e7b589b17ee0d272c31f51180",
+    "交易模拟审计数据/timing_source_excerpt_policy.json": "124e4be86258d1a88c0c75a3511e3e318031ed9121de90514804a963a7962f7b"
+  },
+  "historical_availability_certified": false
+}

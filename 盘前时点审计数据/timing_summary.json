@@ -1,0 +1,412 @@
+{
+  "as_of": "2026-12-01",
+  "input_freeze_assumption_beijing": "09:10",
+  "auction_end_boundary_beijing": "09:25",
+  "public_website_policy_scope_start_commodity_date": "2024-01-08",
+  "feed_reference_doc_update_date": "2025-02-12",
+  "archive_metadata": {
+    "gold_chifeng": {
+      "symbol": "GC=F",
+      "short_name": "Gold Feb 27",
+      "long_name": null,
+      "exchange_timezone": "America/New_York",
+      "bar_label_local_time_counts": {
+        "00:00:00": 1290,
+        "09:30:00": 11
+      },
+      "archive_last_label": "2026-11-30",
+      "study_last_allowed_commodity_date": "2026-11-27",
+      "single_current_market_timestamp_beijing": "2026-11-30T22:04:30+08:00",
+      "per_historical_bar_first_publication_time_present": false,
+      "per_historical_bar_receipt_time_present": false,
+      "per_historical_bar_contract_month_and_revision_id_present": false,
+      "evidence_limit": "daily timestamp labels plus one current metadata snapshot; no historical publication/receipt/revision log"
+    },
+    "brent_petrochina": {
+      "symbol": "BZ=F",
+      "short_name": "Brent Crude Oil Last Day Financ",
+      "long_name": "Brent Crude Oil Last Day Financial Futures",
+      "exchange_timezone": "America/New_York",
+      "bar_label_local_time_counts": {
+        "00:00:00": 1290,
+        "09:30:00": 11
+      },
+      "archive_last_label": "2026-11-30",
+      "study_last_allowed_commodity_date": "2026-11-27",
+      "single_current_market_timestamp_beijing": "2026-11-30T22:04:26+08:00",
+      "per_historical_bar_first_publication_time_present": false,
+      "per_historical_bar_receipt_time_present": false,
+      "per_historical_bar_contract_month_and_revision_id_present": false,
+      "evidence_limit": "daily timestamp labels plus one current metadata snapshot; no historical publication/receipt/revision log"
+    },
+    "wti_petrochina": {
+      "symbol": "CL=F",
+      "short_name": "Crude Oil Jan 27",
+      "long_name": null,
+      "exchange_timezone": "America/New_York",
+      "bar_label_local_time_counts": {
+        "00:00:00": 1290,
+        "09:30:00": 11
+      },
+      "archive_last_label": "2026-11-30",
+      "study_last_allowed_commodity_date": "2026-11-27",
+      "single_current_market_timestamp_beijing": "2026-11-30T22:04:31+08:00",
+      "per_historical_bar_first_publication_time_present": false,
+      "per_historical_bar_receipt_time_present": false,
+      "per_historical_bar_contract_month_and_revision_id_present": false,
+      "evidence_limit": "daily timestamp labels plus one current metadata snapshot; no historical publication/receipt/revision log"
+    }
+  },
+  "primary_h2_prediction_dates": {
+    "gold_chifeng": {
+      "records": 641,
+      "date_order_passed": 641,
+      "public_website_channel_scenario": {
+        "before_policy_start_unverified": 8,
+        "scheduled_after_freeze": 506,
+        "schedule_not_later_than_freeze": 127
+      },
+      "after_auction_end_in_applicable_public_channel_scenario": 506,
+      "feed_window_reference": {
+        "before_document_update_date_no_historical_rule_certification": 190,
+        "weekday_not_covered_by_documented_window": 127,
+        "current_doc_window_spans_freeze_actual_release_unknown": 323,
+        "current_doc_window_ends_before_freeze": 1
+      },
+      "actual_yahoo_quote_vintage_verified_records": 0,
+      "proven_lookahead_records": 0,
+      "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+      "gc_cl_nominal_session_reference": {
+        "applicable_records": 641,
+        "nominal_ends_before_freeze": 641
+      }
+    },
+    "brent_petrochina": {
+      "records": 664,
+      "date_order_passed": 664,
+      "public_website_channel_scenario": {
+        "before_policy_start_unverified": 8,
+        "scheduled_after_freeze": 525,
+        "schedule_not_later_than_freeze": 131
+      },
+      "after_auction_end_in_applicable_public_channel_scenario": 525,
+      "feed_window_reference": {
+        "before_document_update_date_no_historical_rule_certification": 190,
+        "weekday_not_covered_by_documented_window": 131,
+        "current_doc_window_spans_freeze_actual_release_unknown": 342,
+        "current_doc_window_ends_before_freeze": 1
+      },
+      "actual_yahoo_quote_vintage_verified_records": 0,
+      "proven_lookahead_records": 0,
+      "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+      "gc_cl_nominal_session_reference": {
+        "applicable_records": 0,
+        "nominal_ends_before_freeze": 0
+      }
+    },
+    "wti_petrochina": {
+      "records": 664,
+      "date_order_passed": 664,
+      "public_website_channel_scenario": {
+        "before_policy_start_unverified": 8,
+        "scheduled_after_freeze": 525,
+        "schedule_not_later_than_freeze": 131
+      },
+      "after_auction_end_in_applicable_public_channel_scenario": 525,
+      "feed_window_reference": {
+        "before_document_update_date_no_historical_rule_certification": 190,
+        "weekday_not_covered_by_documented_window": 131,
+        "current_doc_window_spans_freeze_actual_release_unknown": 342,
+        "current_doc_window_ends_before_freeze": 1
+      },
+      "actual_yahoo_quote_vintage_verified_records": 0,
+      "proven_lookahead_records": 0,
+      "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+      "gc_cl_nominal_session_reference": {
+        "applicable_records": 664,
+        "nominal_ends_before_freeze": 664
+      }
+    }
+  },
+  "original_trades": {
+    "gold_chifeng": {
+      "controls": {
+        "records": 155,
+        "date_order_passed": 155,
+        "public_website_channel_scenario": {
+          "before_policy_start_unverified": 2,
+          "scheduled_after_freeze": 122,
+          "schedule_not_later_than_freeze": 31
+        },
+        "after_auction_end_in_applicable_public_channel_scenario": 122,
+        "feed_window_reference": {
+          "before_document_update_date_no_historical_rule_certification": 45,
+          "weekday_not_covered_by_documented_window": 31,
+          "current_doc_window_spans_freeze_actual_release_unknown": 79
+        },
+        "actual_yahoo_quote_vintage_verified_records": 0,
+        "proven_lookahead_records": 0,
+        "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+        "gc_cl_nominal_session_reference": {
+          "applicable_records": 155,
+          "nominal_ends_before_freeze": 155
+        }
+      },
+      "augmented": {
+        "records": 153,
+        "date_order_passed": 153,
+        "public_website_channel_scenario": {
+          "before_policy_start_unverified": 1,
+          "scheduled_after_freeze": 118,
+          "schedule_not_later_than_freeze": 34
+        },
+        "after_auction_end_in_applicable_public_channel_scenario": 118,
+        "feed_window_reference": {
+          "before_document_update_date_no_historical_rule_certification": 43,
+          "weekday_not_covered_by_documented_window": 34,
+          "current_doc_window_spans_freeze_actual_release_unknown": 76
+        },
+        "actual_yahoo_quote_vintage_verified_records": 0,
+        "proven_lookahead_records": 0,
+        "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+        "gc_cl_nominal_session_reference": {
+          "applicable_records": 153,
+          "nominal_ends_before_freeze": 153
+        }
+      }
+    },
+    "brent_petrochina": {
+      "controls": {
+        "records": 210,
+        "date_order_passed": 210,
+        "public_website_channel_scenario": {
+          "before_policy_start_unverified": 1,
+          "scheduled_after_freeze": 165,
+          "schedule_not_later_than_freeze": 44
+        },
+        "after_auction_end_in_applicable_public_channel_scenario": 165,
+        "feed_window_reference": {
+          "before_document_update_date_no_historical_rule_certification": 58,
+          "weekday_not_covered_by_documented_window": 43,
+          "current_doc_window_spans_freeze_actual_release_unknown": 109
+        },
+        "actual_yahoo_quote_vintage_verified_records": 0,
+        "proven_lookahead_records": 0,
+        "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+        "gc_cl_nominal_session_reference": {
+          "applicable_records": 0,
+          "nominal_ends_before_freeze": 0
+        }
+      },
+      "augmented": {
+        "records": 206,
+        "date_order_passed": 206,
+        "public_website_channel_scenario": {
+          "before_policy_start_unverified": 1,
+          "schedule_not_later_than_freeze": 43,
+          "scheduled_after_freeze": 162
+        },
+        "after_auction_end_in_applicable_public_channel_scenario": 162,
+        "feed_window_reference": {
+          "before_document_update_date_no_historical_rule_certification": 61,
+          "weekday_not_covered_by_documented_window": 42,
+          "current_doc_window_spans_freeze_actual_release_unknown": 103
+        },
+        "actual_yahoo_quote_vintage_verified_records": 0,
+        "proven_lookahead_records": 0,
+        "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+        "gc_cl_nominal_session_reference": {
+          "applicable_records": 0,
+          "nominal_ends_before_freeze": 0
+        }
+      }
+    },
+    "wti_petrochina": {
+      "controls": {
+        "records": 210,
+        "date_order_passed": 210,
+        "public_website_channel_scenario": {
+          "before_policy_start_unverified": 1,
+          "scheduled_after_freeze": 164,
+          "schedule_not_later_than_freeze": 45
+        },
+        "after_auction_end_in_applicable_public_channel_scenario": 164,
+        "feed_window_reference": {
+          "before_document_update_date_no_historical_rule_certification": 58,
+          "weekday_not_covered_by_documented_window": 44,
+          "current_doc_window_spans_freeze_actual_release_unknown": 108
+        },
+        "actual_yahoo_quote_vintage_verified_records": 0,
+        "proven_lookahead_records": 0,
+        "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+        "gc_cl_nominal_session_reference": {
+          "applicable_records": 210,
+          "nominal_ends_before_freeze": 210
+        }
+      },
+      "augmented": {
+        "records": 208,
+        "date_order_passed": 208,
+        "public_website_channel_scenario": {
+          "before_policy_start_unverified": 1,
+          "scheduled_after_freeze": 164,
+          "schedule_not_later_than_freeze": 43
+        },
+        "after_auction_end_in_applicable_public_channel_scenario": 164,
+        "feed_window_reference": {
+          "before_document_update_date_no_historical_rule_certification": 61,
+          "weekday_not_covered_by_documented_window": 42,
+          "current_doc_window_spans_freeze_actual_release_unknown": 105
+        },
+        "actual_yahoo_quote_vintage_verified_records": 0,
+        "proven_lookahead_records": 0,
+        "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+        "gc_cl_nominal_session_reference": {
+          "applicable_records": 208,
+          "nominal_ends_before_freeze": 208
+        }
+      }
+    }
+  },
+  "cash_primary_yahoo_trades": {
+    "gold_chifeng": {
+      "controls": {
+        "records": 155,
+        "date_order_passed": 155,
+        "public_website_channel_scenario": {
+          "before_policy_start_unverified": 2,
+          "scheduled_after_freeze": 122,
+          "schedule_not_later_than_freeze": 31
+        },
+        "after_auction_end_in_applicable_public_channel_scenario": 122,
+        "feed_window_reference": {
+          "before_document_update_date_no_historical_rule_certification": 45,
+          "weekday_not_covered_by_documented_window": 31,
+          "current_doc_window_spans_freeze_actual_release_unknown": 79
+        },
+        "actual_yahoo_quote_vintage_verified_records": 0,
+        "proven_lookahead_records": 0,
+        "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+        "gc_cl_nominal_session_reference": {
+          "applicable_records": 155,
+          "nominal_ends_before_freeze": 155
+        }
+      },
+      "augmented": {
+        "records": 153,
+        "date_order_passed": 153,
+        "public_website_channel_scenario": {
+          "before_policy_start_unverified": 1,
+          "scheduled_after_freeze": 118,
+          "schedule_not_later_than_freeze": 34
+        },
+        "after_auction_end_in_applicable_public_channel_scenario": 118,
+        "feed_window_reference": {
+          "before_document_update_date_no_historical_rule_certification": 43,
+          "weekday_not_covered_by_documented_window": 34,
+          "current_doc_window_spans_freeze_actual_release_unknown": 76
+        },
+        "actual_yahoo_quote_vintage_verified_records": 0,
+        "proven_lookahead_records": 0,
+        "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+        "gc_cl_nominal_session_reference": {
+          "applicable_records": 153,
+          "nominal_ends_before_freeze": 153
+        }
+      }
+    },
+    "brent_petrochina": {
+      "controls": {
+        "records": 210,
+        "date_order_passed": 210,
+        "public_website_channel_scenario": {
+          "before_policy_start_unverified": 1,
+          "scheduled_after_freeze": 165,
+          "schedule_not_later_than_freeze": 44
+        },
+        "after_auction_end_in_applicable_public_channel_scenario": 165,
+        "feed_window_reference": {
+          "before_document_update_date_no_historical_rule_certification": 58,
+          "weekday_not_covered_by_documented_window": 43,
+          "current_doc_window_spans_freeze_actual_release_unknown": 109
+        },
+        "actual_yahoo_quote_vintage_verified_records": 0,
+        "proven_lookahead_records": 0,
+        "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+        "gc_cl_nominal_session_reference": {
+          "applicable_records": 0,
+          "nominal_ends_before_freeze": 0
+        }
+      },
+      "augmented": {
+        "records": 206,
+        "date_order_passed": 206,
+        "public_website_channel_scenario": {
+          "before_policy_start_unverified": 1,
+          "schedule_not_later_than_freeze": 43,
+          "scheduled_after_freeze": 162
+        },
+        "after_auction_end_in_applicable_public_channel_scenario": 162,
+        "feed_window_reference": {
+          "before_document_update_date_no_historical_rule_certification": 61,
+          "weekday_not_covered_by_documented_window": 42,
+          "current_doc_window_spans_freeze_actual_release_unknown": 103
+        },
+        "actual_yahoo_quote_vintage_verified_records": 0,
+        "proven_lookahead_records": 0,
+        "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+        "gc_cl_nominal_session_reference": {
+          "applicable_records": 0,
+          "nominal_ends_before_freeze": 0
+        }
+      }
+    },
+    "wti_petrochina": {
+      "controls": {
+        "records": 210,
+        "date_order_passed": 210,
+        "public_website_channel_scenario": {
+          "before_policy_start_unverified": 1,
+          "scheduled_after_freeze": 164,
+          "schedule_not_later_than_freeze": 45
+        },
+        "after_auction_end_in_applicable_public_channel_scenario": 164,
+        "feed_window_reference": {
+          "before_document_update_date_no_historical_rule_certification": 58,
+          "weekday_not_covered_by_documented_window": 44,
+          "current_doc_window_spans_freeze_actual_release_unknown": 108
+        },
+        "actual_yahoo_quote_vintage_verified_records": 0,
+        "proven_lookahead_records": 0,
+        "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+        "gc_cl_nominal_session_reference": {
+          "applicable_records": 210,
+          "nominal_ends_before_freeze": 210
+        }
+      },
+      "augmented": {
+        "records": 208,
+        "date_order_passed": 208,
+        "public_website_channel_scenario": {
+          "before_policy_start_unverified": 1,
+          "scheduled_after_freeze": 164,
+          "schedule_not_later_than_freeze": 43
+        },
+        "after_auction_end_in_applicable_public_channel_scenario": 164,
+        "feed_window_reference": {
+          "before_document_update_date_no_historical_rule_certification": 61,
+          "weekday_not_covered_by_documented_window": 42,
+          "current_doc_window_spans_freeze_actual_release_unknown": 105
+        },
+        "actual_yahoo_quote_vintage_verified_records": 0,
+        "proven_lookahead_records": 0,
+        "zero_means": "No record has evidence verifying the historical quote vintage; zero proven errors does not certify absence of lookahead.",
+        "gc_cl_nominal_session_reference": {
+          "applicable_records": 208,
+          "nominal_ends_before_freeze": 208
+        }
+      }
+    }
+  },
+  "claim": "No actual Yahoo historical first-publication or receipt records; scenarios cannot certify availability or prove lookahead."
+}

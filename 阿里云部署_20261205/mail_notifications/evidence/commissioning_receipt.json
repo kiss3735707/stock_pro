@@ -1,0 +1,31 @@
+{
+  "commissioned_at_utc": "2026-12-04T18:50:14.251278+00:00",
+  "timer_active": "active",
+  "timer_enabled": "enabled",
+  "timer_properties": "TimersCalendar={ OnCalendar=*-*-* 09:12:00 Asia/Shanghai ; next_elapse=Sat 2026-12-05 09:12:00 CST }\nNextElapseUSecRealtime=Sat 2026-12-05 09:12:00 CST\nLastTriggerUSec=",
+  "test_mail": {
+    "date": "2026-12-05",
+    "status": "smtp_server_accepted_inbox_delivery_unverified",
+    "test": true,
+    "message_id": "<179641011710.4923.5980992030497099866@163.com>",
+    "started_at_utc": "2026-12-04T18:48:37.103060+00:00",
+    "formal_verified": false,
+    "prediction_rows": 0,
+    "completed_at_utc": "2026-12-04T18:48:37.534090+00:00"
+  },
+  "daily_schedule": "Every day 09:12 Asia/Shanghai",
+  "sender": "zhaohd13@163.com",
+  "recipient": "635690160@qq.com",
+  "smtp_transport": "smtp.163.com:465 TLS",
+  "tests_passed": 11,
+  "systemd_readonly_preview_passed": true,
+  "protected_files_checked": 107,
+  "cloud_preopen_enabled": false,
+  "first_formal_date": null,
+  "actual_orders_enabled": false,
+  "formal_records": 0,
+  "publication_receipts": 0,
+  "script_sha256": "5bd54093d64e6ecb13b122a8e1d29df98a772f802af7d1d5392c90210086354e",
+  "email_only_timer": true,
+  "note": "Timer reads reports and sends mail; it does not run collection or predictions. SMTP accepted does not prove inbox delivery."
+}

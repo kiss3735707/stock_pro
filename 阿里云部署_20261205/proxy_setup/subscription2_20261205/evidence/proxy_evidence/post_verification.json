@@ -1,0 +1,20 @@
+{
+  "immutable_files_checked": 107,
+  "deployment_config": {
+    "deployment_id": "gold_oil_paper_safety_v1_2_20261205",
+    "timezone": "Asia/Shanghai",
+    "cloud_preopen_enabled": false,
+    "first_formal_date": null,
+    "local_schedule_disabled_verified": false,
+    "phase": "safety_revision_offline_acceptance_only",
+    "actual_orders_enabled": false
+  },
+  "formal_records": 0,
+  "publication_receipts": 0,
+  "service_active": "active",
+  "service_enabled": "enabled",
+  "service_resources": "MemoryCurrent=7589888\nCPUUsageNSec=221132000\nTasksCurrent=6",
+  "listener": "State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                          \nLISTEN 0      4096       127.0.0.1:17890      0.0.0.0:*    users:((\"mihomo\",pid=4703,fd=3))",
+  "project_cron_matches": [],
+  "project_timer_matches": []
+}

@@ -1,0 +1,17 @@
+{
+  "revision": "safety_v1_2",
+  "parent_bundle": "冻结版本/20261203T124238496710Z_urlencode",
+  "parent_manifest_sha256": "c50ef65b240630b5bb0df84ec56afa139b5659d839743502339a19134b9a22ca",
+  "parent_model_frozen_at_utc": "2026-12-03T12:42:38.496710+00:00",
+  "revision_frozen_at_utc": "2026-12-04T17:11:28.463971+00:00",
+  "retraining_performed": false,
+  "model_age_reset": false,
+  "transport_changed": false,
+  "changes": [
+    "strict duplicate-label handling",
+    "no quote fill for missing daily close",
+    "HTTP failure evidence headers redacted",
+    "formal completeness and source validation",
+    "empty/partial publication blocked"
+  ]
+}

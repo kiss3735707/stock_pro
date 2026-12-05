@@ -1,0 +1,21 @@
+{
+  "started_at_utc": "2026-12-04T17:46:25.965222+00:00",
+  "completed_at_utc": "2026-12-04T17:46:26.547891+00:00",
+  "args": [
+    "/usr/local/bin/workbench",
+    "exec",
+    "-r",
+    "cn-shanghai",
+    "-i",
+    "i-uf67a83ko3dhm31c5tsm",
+    "--timeout",
+    "30",
+    "-c",
+    "python3 /tmp/gold_oil_remote_stage_20261205.py /tmp/gold_oil_v1_2_20261205.zip /opt/gold_oil_paper/releases/v1_2_20261205",
+    "-o",
+    "json"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"instance_id\": \"i-uf67a83ko3dhm31c5tsm\",\n  \"session_id\": \"s-89j6fx1a61vlp32fw\",\n  \"request_id\": \"r-1796406385972734000\",\n  \"command\": \"python3 /tmp/gold_oil_remote_stage_20261205.py /tmp/gold_oil_v1_2_20261205.zip /opt/gold_oil_paper/releases/v1_2_20261205\",\n  \"exit_code\": 0,\n  \"stdout\": \"{\\n  \\\"status\\\": \\\"staged_only_not_runtime_accepted\\\",\\n  \\\"application_root\\\": \\\"/opt/gold_oil_paper/releases/v1_2_20261205/gold_oil_paper_v1_2\\\",\\n  \\\"archive_sha256\\\": \\\"89e3d720732938c589884be862b6357626fe1a013e7acc5e665b6c7ebd39265d\\\",\\n  \\\"archive_files\\\": 109,\\n  \\\"protected_files_verified\\\": 107,\\n  \\\"cloud_preopen_enabled\\\": false,\\n  \\\"scheduler_created\\\": false,\\n  \\\"network_rehearsal_attempted\\\": false\\n}\\n\",\n  \"output\": \"{\\n  \\\"status\\\": \\\"staged_only_not_runtime_accepted\\\",\\n  \\\"application_root\\\": \\\"/opt/gold_oil_paper/releases/v1_2_20261205/gold_oil_paper_v1_2\\\",\\n  \\\"archive_sha256\\\": \\\"89e3d720732938c589884be862b6357626fe1a013e7acc5e665b6c7ebd39265d\\\",\\n  \\\"archive_files\\\": 109,\\n  \\\"protected_files_verified\\\": 107,\\n  \\\"cloud_preopen_enabled\\\": false,\\n  \\\"scheduler_created\\\": false,\\n  \\\"network_rehearsal_attempted\\\": false\\n}\\n\",\n  \"stderr\": \"\",\n  \"started_at\": \"2026-12-05T01:46:25+08:00\",\n  \"duration\": \"574ms\"\n}\n",
+  "stderr": ""
+}

@@ -1,0 +1,9 @@
+{
+  "http_proxy": "http://127.0.0.1:17890",
+  "https_proxy": "http://127.0.0.1:17890",
+  "no_proxy": "web.ifzq.gtimg.cn,ifzq.gtimg.cn,localhost,127.0.0.1",
+  "yahoo_bypassed": false,
+  "tencent_bypassed": true,
+  "node_alias": "YAHOO_FIXED",
+  "automatic_switching": false
+}

@@ -1,0 +1,3752 @@
+{
+  "gold_chifeng": {
+    "yahoo": {
+      "0": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 187783.39999999994,
+          "marked_path_return": 0.8778339999999993,
+          "maximum_close_drawdown": -0.2617518631064958,
+          "average_marked_stock_fraction": 0.32102585251736937,
+          "fraction_days_with_intraday_position": 0.5353107344632768,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 94579.65999999989,
+              "return": -0.05420340000000112
+            },
+            "2025": {
+              "starting_equity": 94579.65999999989,
+              "ending_equity": 129947.54999999994,
+              "return": 0.3739481617929279
+            },
+            "2026": {
+              "starting_equity": 129947.54999999994,
+              "ending_equity": 187783.39999999994,
+              "return": 0.44507072276468485
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 379,
+            "assume_no_fill_at_lower_limit_close": 1,
+            "scheduled_date_blocked_by_existing_position": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 126,
+          "sum_realized_pnl": 87783.3999999999,
+          "positive_trade_rate": 0.46825396825396826,
+          "top5_positive_pnl": 117484.88000000002,
+          "top5_positive_pnl_divided_by_total_pnl": 1.3383496196319593,
+          "top5_dates": [
+            "2026-07-20",
+            "2025-04-10",
+            "2026-07-02",
+            "2026-08-18",
+            "2026-01-26"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": -29701.480000000112,
+          "total_costs": {
+            "commission": 9147.279999999997,
+            "transfer": 304.90000000000015,
+            "stamp": 7652.610000000001,
+            "slippage": 15245.609999999997,
+            "dividend_tax": 243.2
+          },
+          "gross_dividends": 1216.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 197540.93000000008,
+          "marked_path_return": 0.9754093000000008,
+          "maximum_close_drawdown": -0.2730171431758427,
+          "average_marked_stock_fraction": 0.3101451073580972,
+          "fraction_days_with_intraday_position": 0.5169491525423728,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 98687.86999999998,
+              "return": -0.013121300000000224
+            },
+            "2025": {
+              "starting_equity": 98687.86999999998,
+              "ending_equity": 121605.91999999998,
+              "return": 0.232227628380266
+            },
+            "2026": {
+              "starting_equity": 121605.91999999998,
+              "ending_equity": 197540.93000000008,
+              "return": 0.6244351426312149
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 366,
+            "missing_exit_price_or_volume": 2,
+            "missing_mark_carried_forward": 2,
+            "scheduled_date_blocked_by_existing_position": 1,
+            "exit_reference_missing": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 121,
+          "sum_realized_pnl": 97540.93000000005,
+          "positive_trade_rate": 0.49586776859504134,
+          "top5_positive_pnl": 114453.82000000004,
+          "top5_positive_pnl_divided_by_total_pnl": 1.1733927490746703,
+          "top5_dates": [
+            "2026-07-20",
+            "2026-07-02",
+            "2026-08-18",
+            "2026-01-26",
+            "2024-03-28"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": -16912.889999999985,
+          "total_costs": {
+            "commission": 8681.140000000007,
+            "transfer": 289.3600000000001,
+            "stamp": 7266.1399999999985,
+            "slippage": 14468.630000000001,
+            "dividend_tax": 236.8
+          },
+          "gross_dividends": 1184.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 243861.85000000003,
+          "marked_path_return": 1.4386185000000005,
+          "maximum_close_drawdown": -0.3975818465747636,
+          "average_marked_stock_fraction": 0.5428441133002961,
+          "fraction_days_with_intraday_position": 0.8997175141242938,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 101227.29,
+              "return": 0.01227289999999992
+            },
+            "2024": {
+              "starting_equity": 101227.29,
+              "ending_equity": 112821.6,
+              "return": 0.11453739401696916
+            },
+            "2025": {
+              "starting_equity": 112821.6,
+              "ending_equity": 210534.33999999988,
+              "return": 0.866081849574903
+            },
+            "2026": {
+              "starting_equity": 210534.33999999988,
+              "ending_equity": 243861.85000000003,
+              "return": 0.1582996389092639
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 637,
+            "missing_exit_price_or_volume": 3,
+            "missing_mark_carried_forward": 3,
+            "scheduled_date_blocked_by_existing_position": 4,
+            "exit_reference_missing": 2,
+            "assume_no_fill_at_upper_limit_open": 1,
+            "assume_no_fill_at_lower_limit_close": 2
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 210,
+          "sum_realized_pnl": 143861.85,
+          "positive_trade_rate": 0.5047619047619047,
+          "top5_positive_pnl": 166610.96999999994,
+          "top5_positive_pnl_divided_by_total_pnl": 1.158131707606985,
+          "top5_dates": [
+            "2026-07-20",
+            "2026-01-26",
+            "2025-04-10",
+            "2026-07-02",
+            "2026-08-18"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": -22749.119999999937,
+          "total_costs": {
+            "commission": 19802.99999999999,
+            "transfer": 660.1999999999999,
+            "stamp": 16555.539999999994,
+            "slippage": 33005.20999999998,
+            "dividend_tax": 547.2
+          },
+          "gross_dividends": 2736.0,
+          "maximum_holding_calendar_days": 12
+        }
+      },
+      "1": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 417796.21999999986,
+          "marked_path_return": 3.1779621999999987,
+          "maximum_close_drawdown": -0.23654026180212728,
+          "average_marked_stock_fraction": 0.33896063319952613,
+          "fraction_days_with_intraday_position": 0.5635593220338984,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 101433.27,
+              "return": 0.014332699999999976
+            },
+            "2024": {
+              "starting_equity": 101433.27,
+              "ending_equity": 104823.03999999996,
+              "return": 0.03341871951875319
+            },
+            "2025": {
+              "starting_equity": 104823.03999999996,
+              "ending_equity": 147205.06999999983,
+              "return": 0.40431979457951117
+            },
+            "2026": {
+              "starting_equity": 147205.06999999983,
+              "ending_equity": 417796.21999999986,
+              "return": 1.838191782389019
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 399,
+            "missing_mark_carried_forward": 3,
+            "exit_reference_missing": 2,
+            "scheduled_date_blocked_by_existing_position": 2,
+            "missing_exit_price_or_volume": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 132,
+          "sum_realized_pnl": 317796.2199999999,
+          "positive_trade_rate": 0.5303030303030303,
+          "top5_positive_pnl": 222987.8600000001,
+          "top5_positive_pnl_divided_by_total_pnl": 0.7016693275961563,
+          "top5_dates": [
+            "2026-08-19",
+            "2026-11-03",
+            "2026-07-21",
+            "2026-08-14",
+            "2026-06-11"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 94808.35999999981,
+          "total_costs": {
+            "commission": 13053.670000000002,
+            "transfer": 435.0199999999998,
+            "stamp": 10968.95,
+            "slippage": 21756.14,
+            "dividend_tax": 59.0
+          },
+          "gross_dividends": 295.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 503104.5099999998,
+          "marked_path_return": 4.031045099999997,
+          "maximum_close_drawdown": -0.268643492855405,
+          "average_marked_stock_fraction": 0.32732375136698705,
+          "fraction_days_with_intraday_position": 0.5451977401129944,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 101433.27,
+              "return": 0.014332699999999976
+            },
+            "2024": {
+              "starting_equity": 101433.27,
+              "ending_equity": 95834.94,
+              "return": -0.055192246094402764
+            },
+            "2025": {
+              "starting_equity": 95834.94,
+              "ending_equity": 179237.63999999993,
+              "return": 0.870274453137863
+            },
+            "2026": {
+              "starting_equity": 179237.63999999993,
+              "ending_equity": 503104.5099999998,
+              "return": 1.8069132688870484
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 386,
+            "missing_mark_carried_forward": 2,
+            "missing_exit_price_or_volume": 1,
+            "scheduled_date_blocked_by_existing_position": 1,
+            "exit_reference_missing": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 128,
+          "sum_realized_pnl": 403104.50999999983,
+          "positive_trade_rate": 0.5625,
+          "top5_positive_pnl": 283219.24,
+          "top5_positive_pnl_divided_by_total_pnl": 0.7025950664754411,
+          "top5_dates": [
+            "2026-08-19",
+            "2026-11-03",
+            "2026-07-21",
+            "2026-08-14",
+            "2026-06-11"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 119885.26999999984,
+          "total_costs": {
+            "commission": 15052.980000000007,
+            "transfer": 501.8299999999999,
+            "stamp": 12658.280000000004,
+            "slippage": 25088.399999999994,
+            "dividend_tax": 0.0
+          },
+          "gross_dividends": 0.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 195513.44000000024,
+          "marked_path_return": 0.9551344000000024,
+          "maximum_close_drawdown": -0.4196884767013974,
+          "average_marked_stock_fraction": 0.5544180778441852,
+          "fraction_days_with_intraday_position": 0.923728813559322,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 101433.27,
+              "return": 0.014332699999999976
+            },
+            "2024": {
+              "starting_equity": 101433.27,
+              "ending_equity": 100118.45000000006,
+              "return": -0.012962413614388546
+            },
+            "2025": {
+              "starting_equity": 100118.45000000006,
+              "ending_equity": 133409.0500000001,
+              "return": 0.3325121393709154
+            },
+            "2026": {
+              "starting_equity": 133409.0500000001,
+              "ending_equity": 195513.44000000024,
+              "return": 0.4655185686428325
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 654,
+            "missing_mark_carried_forward": 3,
+            "exit_reference_missing": 2,
+            "scheduled_date_blocked_by_existing_position": 2,
+            "missing_exit_price_or_volume": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 217,
+          "sum_realized_pnl": 95513.44000000015,
+          "positive_trade_rate": 0.47465437788018433,
+          "top5_positive_pnl": 131115.10000000003,
+          "top5_positive_pnl_divided_by_total_pnl": 1.3727397945252504,
+          "top5_dates": [
+            "2026-08-19",
+            "2026-11-03",
+            "2026-01-27",
+            "2026-07-21",
+            "2026-01-22"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": -35601.65999999989,
+          "total_costs": {
+            "commission": 15741.739999999996,
+            "transfer": 524.67,
+            "stamp": 13155.840000000002,
+            "slippage": 26236.309999999994,
+            "dividend_tax": 66.0
+          },
+          "gross_dividends": 330.0,
+          "maximum_holding_calendar_days": 12
+        }
+      },
+      "2": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 255017.26999999981,
+          "marked_path_return": 1.5501726999999983,
+          "maximum_close_drawdown": -0.22265761030730036,
+          "average_marked_stock_fraction": 0.3003733037343839,
+          "fraction_days_with_intraday_position": 0.4985875706214689,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 113287.67999999995,
+              "return": 0.13287679999999957
+            },
+            "2025": {
+              "starting_equity": 113287.67999999995,
+              "ending_equity": 159043.68999999997,
+              "return": 0.4038921972804108
+            },
+            "2026": {
+              "starting_equity": 159043.68999999997,
+              "ending_equity": 255017.26999999981,
+              "return": 0.6034416077745672
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 353,
+            "assume_no_fill_at_lower_limit_close": 2,
+            "scheduled_date_blocked_by_existing_position": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 117,
+          "sum_realized_pnl": 155017.26999999984,
+          "positive_trade_rate": 0.5641025641025641,
+          "top5_positive_pnl": 131391.5,
+          "top5_positive_pnl_divided_by_total_pnl": 0.847592658547013,
+          "top5_dates": [
+            "2026-11-04",
+            "2026-11-25",
+            "2026-05-06",
+            "2025-04-09",
+            "2025-04-14"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 23625.769999999844,
+          "total_costs": {
+            "commission": 10199.119999999994,
+            "transfer": 339.9299999999998,
+            "stamp": 8547.079999999998,
+            "slippage": 16998.6,
+            "dividend_tax": 0.0
+          },
+          "gross_dividends": 0.0,
+          "maximum_holding_calendar_days": 9
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 279134.01000000007,
+          "marked_path_return": 1.7913401000000007,
+          "maximum_close_drawdown": -0.23501058047877899,
+          "average_marked_stock_fraction": 0.2949656422125913,
+          "fraction_days_with_intraday_position": 0.4901129943502825,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 129089.51000000004,
+              "return": 0.2908951000000004
+            },
+            "2025": {
+              "starting_equity": 129089.51000000004,
+              "ending_equity": 215820.2700000001,
+              "return": 0.6718652816948492
+            },
+            "2026": {
+              "starting_equity": 215820.2700000001,
+              "ending_equity": 279134.01000000007,
+              "return": 0.2933632693537078
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 347,
+            "assume_no_fill_at_lower_limit_close": 2,
+            "scheduled_date_blocked_by_existing_position": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 115,
+          "sum_realized_pnl": 179134.01000000004,
+          "positive_trade_rate": 0.6,
+          "top5_positive_pnl": 150553.56999999995,
+          "top5_positive_pnl_divided_by_total_pnl": 0.8404521843730284,
+          "top5_dates": [
+            "2026-11-04",
+            "2026-11-25",
+            "2025-04-09",
+            "2026-05-06",
+            "2025-04-14"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 28580.44000000009,
+          "total_costs": {
+            "commission": 11424.359999999999,
+            "transfer": 380.80999999999983,
+            "stamp": 9575.199999999999,
+            "slippage": 19040.620000000003,
+            "dividend_tax": 0.0
+          },
+          "gross_dividends": 0.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 159364.51,
+          "marked_path_return": 0.5936451,
+          "maximum_close_drawdown": -0.3847574373997159,
+          "average_marked_stock_fraction": 0.5339138702948285,
+          "fraction_days_with_intraday_position": 0.8884180790960452,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100771.92,
+              "return": 0.007719199999999926
+            },
+            "2024": {
+              "starting_equity": 100771.92,
+              "ending_equity": 84866.95999999996,
+              "return": -0.15783126886934407
+            },
+            "2025": {
+              "starting_equity": 84866.95999999996,
+              "ending_equity": 146517.85000000003,
+              "return": 0.7264415975310075
+            },
+            "2026": {
+              "starting_equity": 146517.85000000003,
+              "ending_equity": 159364.51,
+              "return": 0.08767982877171598
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 629,
+            "assume_no_fill_at_lower_limit_close": 2,
+            "scheduled_date_blocked_by_existing_position": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 209,
+          "sum_realized_pnl": 59364.509999999995,
+          "positive_trade_rate": 0.5215311004784688,
+          "top5_positive_pnl": 104579.93999999999,
+          "top5_positive_pnl_divided_by_total_pnl": 1.761657596432616,
+          "top5_dates": [
+            "2025-04-09",
+            "2026-05-06",
+            "2025-04-14",
+            "2026-11-04",
+            "2026-07-01"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": -45215.42999999999,
+          "total_costs": {
+            "commission": 14463.199999999999,
+            "transfer": 482.12999999999994,
+            "stamp": 12080.16,
+            "slippage": 24105.400000000005,
+            "dividend_tax": 153.6
+          },
+          "gross_dividends": 768.0,
+          "maximum_holding_calendar_days": 12
+        }
+      }
+    },
+    "tencent": {
+      "0": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 187783.39999999994,
+          "marked_path_return": 0.8778339999999993,
+          "maximum_close_drawdown": -0.2617518631064958,
+          "average_marked_stock_fraction": 0.32102585251736937,
+          "fraction_days_with_intraday_position": 0.5353107344632768,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 94579.65999999989,
+              "return": -0.05420340000000112
+            },
+            "2025": {
+              "starting_equity": 94579.65999999989,
+              "ending_equity": 129947.54999999994,
+              "return": 0.3739481617929279
+            },
+            "2026": {
+              "starting_equity": 129947.54999999994,
+              "ending_equity": 187783.39999999994,
+              "return": 0.44507072276468485
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 379,
+            "assume_no_fill_at_lower_limit_close": 1,
+            "scheduled_date_blocked_by_existing_position": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 126,
+          "sum_realized_pnl": 87783.3999999999,
+          "positive_trade_rate": 0.46825396825396826,
+          "top5_positive_pnl": 117484.88000000002,
+          "top5_positive_pnl_divided_by_total_pnl": 1.3383496196319593,
+          "top5_dates": [
+            "2026-07-20",
+            "2025-04-10",
+            "2026-07-02",
+            "2026-08-18",
+            "2026-01-26"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": -29701.480000000112,
+          "total_costs": {
+            "commission": 9147.279999999997,
+            "transfer": 304.90000000000015,
+            "stamp": 7652.610000000001,
+            "slippage": 15245.609999999997,
+            "dividend_tax": 243.2
+          },
+          "gross_dividends": 1216.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 197540.93000000008,
+          "marked_path_return": 0.9754093000000008,
+          "maximum_close_drawdown": -0.2730171431758427,
+          "average_marked_stock_fraction": 0.3101451073580972,
+          "fraction_days_with_intraday_position": 0.5169491525423728,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 98687.86999999998,
+              "return": -0.013121300000000224
+            },
+            "2025": {
+              "starting_equity": 98687.86999999998,
+              "ending_equity": 121605.91999999998,
+              "return": 0.232227628380266
+            },
+            "2026": {
+              "starting_equity": 121605.91999999998,
+              "ending_equity": 197540.93000000008,
+              "return": 0.6244351426312149
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 366,
+            "missing_exit_price_or_volume": 2,
+            "missing_mark_carried_forward": 2,
+            "scheduled_date_blocked_by_existing_position": 1,
+            "exit_reference_missing": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 121,
+          "sum_realized_pnl": 97540.93000000005,
+          "positive_trade_rate": 0.49586776859504134,
+          "top5_positive_pnl": 114453.82000000004,
+          "top5_positive_pnl_divided_by_total_pnl": 1.1733927490746703,
+          "top5_dates": [
+            "2026-07-20",
+            "2026-07-02",
+            "2026-08-18",
+            "2026-01-26",
+            "2024-03-28"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": -16912.889999999985,
+          "total_costs": {
+            "commission": 8681.140000000007,
+            "transfer": 289.3600000000001,
+            "stamp": 7266.1399999999985,
+            "slippage": 14468.630000000001,
+            "dividend_tax": 236.8
+          },
+          "gross_dividends": 1184.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 235563.43000000008,
+          "marked_path_return": 1.3556343000000006,
+          "maximum_close_drawdown": -0.3988293537094515,
+          "average_marked_stock_fraction": 0.540402006638203,
+          "fraction_days_with_intraday_position": 0.8968926553672316,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 101227.29,
+              "return": 0.01227289999999992
+            },
+            "2024": {
+              "starting_equity": 101227.29,
+              "ending_equity": 109107.47999999997,
+              "return": 0.07784649771815455
+            },
+            "2025": {
+              "starting_equity": 109107.47999999997,
+              "ending_equity": 203768.72999999995,
+              "return": 0.8675963371163922
+            },
+            "2026": {
+              "starting_equity": 203768.72999999995,
+              "ending_equity": 235563.43000000008,
+              "return": 0.15603326378880666
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 635,
+            "assume_no_fill_at_upper_limit_open": 1,
+            "assume_no_fill_at_lower_limit_close": 2,
+            "scheduled_date_blocked_by_existing_position": 3,
+            "missing_exit_price_or_volume": 2,
+            "missing_mark_carried_forward": 2,
+            "exit_reference_missing": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 210,
+          "sum_realized_pnl": 135563.4300000001,
+          "positive_trade_rate": 0.5047619047619047,
+          "top5_positive_pnl": 161607.65,
+          "top5_positive_pnl_divided_by_total_pnl": 1.1921183316178992,
+          "top5_dates": [
+            "2026-07-20",
+            "2026-01-26",
+            "2025-04-10",
+            "2026-07-02",
+            "2026-08-18"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": -26044.219999999885,
+          "total_costs": {
+            "commission": 19235.350000000006,
+            "transfer": 641.2300000000005,
+            "stamp": 16079.909999999996,
+            "slippage": 32059.07999999999,
+            "dividend_tax": 528.0
+          },
+          "gross_dividends": 2640.0,
+          "maximum_holding_calendar_days": 12
+        }
+      },
+      "1": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 407774.9199999999,
+          "marked_path_return": 3.0777491999999995,
+          "maximum_close_drawdown": -0.23327166500827223,
+          "average_marked_stock_fraction": 0.337554305266215,
+          "fraction_days_with_intraday_position": 0.5621468926553672,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 101433.27,
+              "return": 0.014332699999999976
+            },
+            "2024": {
+              "starting_equity": 101433.27,
+              "ending_equity": 101541.23999999999,
+              "return": 0.0010644436485187647
+            },
+            "2025": {
+              "starting_equity": 101541.23999999999,
+              "ending_equity": 143821.2899999999,
+              "return": 0.41638303806413934
+            },
+            "2026": {
+              "starting_equity": 143821.2899999999,
+              "ending_equity": 407774.9199999999,
+              "return": 1.835288989550853
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 398,
+            "missing_mark_carried_forward": 2,
+            "missing_exit_price_or_volume": 1,
+            "scheduled_date_blocked_by_existing_position": 1,
+            "exit_reference_missing": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 132,
+          "sum_realized_pnl": 307774.92,
+          "positive_trade_rate": 0.5303030303030303,
+          "top5_positive_pnl": 217081.38,
+          "top5_positive_pnl_divided_by_total_pnl": 0.7053251122606092,
+          "top5_dates": [
+            "2026-08-19",
+            "2026-11-03",
+            "2026-07-21",
+            "2026-08-14",
+            "2026-01-27"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 90693.53999999998,
+          "total_costs": {
+            "commission": 12759.230000000003,
+            "transfer": 425.32,
+            "stamp": 10720.960000000003,
+            "slippage": 21265.570000000007,
+            "dividend_tax": 59.0
+          },
+          "gross_dividends": 295.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 503104.5099999998,
+          "marked_path_return": 4.031045099999997,
+          "maximum_close_drawdown": -0.268643492855405,
+          "average_marked_stock_fraction": 0.32732375136698705,
+          "fraction_days_with_intraday_position": 0.5451977401129944,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 101433.27,
+              "return": 0.014332699999999976
+            },
+            "2024": {
+              "starting_equity": 101433.27,
+              "ending_equity": 95834.94,
+              "return": -0.055192246094402764
+            },
+            "2025": {
+              "starting_equity": 95834.94,
+              "ending_equity": 179237.63999999993,
+              "return": 0.870274453137863
+            },
+            "2026": {
+              "starting_equity": 179237.63999999993,
+              "ending_equity": 503104.5099999998,
+              "return": 1.8069132688870484
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 386,
+            "missing_mark_carried_forward": 2,
+            "missing_exit_price_or_volume": 1,
+            "scheduled_date_blocked_by_existing_position": 1,
+            "exit_reference_missing": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 128,
+          "sum_realized_pnl": 403104.50999999983,
+          "positive_trade_rate": 0.5625,
+          "top5_positive_pnl": 283219.24,
+          "top5_positive_pnl_divided_by_total_pnl": 0.7025950664754411,
+          "top5_dates": [
+            "2026-08-19",
+            "2026-11-03",
+            "2026-07-21",
+            "2026-08-14",
+            "2026-06-11"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 119885.26999999984,
+          "total_costs": {
+            "commission": 15052.980000000007,
+            "transfer": 501.8299999999999,
+            "stamp": 12658.280000000004,
+            "slippage": 25088.399999999994,
+            "dividend_tax": 0.0
+          },
+          "gross_dividends": 0.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 188703.13000000018,
+          "marked_path_return": 0.8870313000000019,
+          "maximum_close_drawdown": -0.4210071214724993,
+          "average_marked_stock_fraction": 0.5529067476680399,
+          "fraction_days_with_intraday_position": 0.922316384180791,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 101433.27,
+              "return": 0.014332699999999976
+            },
+            "2024": {
+              "starting_equity": 101433.27,
+              "ending_equity": 96797.03000000003,
+              "return": -0.045707291108725734
+            },
+            "2025": {
+              "starting_equity": 96797.03000000003,
+              "ending_equity": 129921.91000000009,
+              "return": 0.3422096731686919
+            },
+            "2026": {
+              "starting_equity": 129921.91000000009,
+              "ending_equity": 188703.13000000018,
+              "return": 0.45243500499646316
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 653,
+            "missing_mark_carried_forward": 2,
+            "missing_exit_price_or_volume": 1,
+            "scheduled_date_blocked_by_existing_position": 1,
+            "exit_reference_missing": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 217,
+          "sum_realized_pnl": 88703.13000000003,
+          "positive_trade_rate": 0.47465437788018433,
+          "top5_positive_pnl": 126705.56999999998,
+          "top5_positive_pnl_divided_by_total_pnl": 1.428422762533858,
+          "top5_dates": [
+            "2026-08-19",
+            "2026-11-03",
+            "2026-01-27",
+            "2026-07-21",
+            "2026-01-22"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": -38002.439999999944,
+          "total_costs": {
+            "commission": 15330.050000000007,
+            "transfer": 511.0000000000003,
+            "stamp": 12810.72,
+            "slippage": 25550.100000000002,
+            "dividend_tax": 66.0
+          },
+          "gross_dividends": 330.0,
+          "maximum_holding_calendar_days": 12
+        }
+      },
+      "2": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 255017.26999999981,
+          "marked_path_return": 1.5501726999999983,
+          "maximum_close_drawdown": -0.22265761030730036,
+          "average_marked_stock_fraction": 0.3003733037343839,
+          "fraction_days_with_intraday_position": 0.4985875706214689,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 113287.67999999995,
+              "return": 0.13287679999999957
+            },
+            "2025": {
+              "starting_equity": 113287.67999999995,
+              "ending_equity": 159043.68999999997,
+              "return": 0.4038921972804108
+            },
+            "2026": {
+              "starting_equity": 159043.68999999997,
+              "ending_equity": 255017.26999999981,
+              "return": 0.6034416077745672
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 353,
+            "assume_no_fill_at_lower_limit_close": 2,
+            "scheduled_date_blocked_by_existing_position": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 117,
+          "sum_realized_pnl": 155017.26999999984,
+          "positive_trade_rate": 0.5641025641025641,
+          "top5_positive_pnl": 131391.5,
+          "top5_positive_pnl_divided_by_total_pnl": 0.847592658547013,
+          "top5_dates": [
+            "2026-11-04",
+            "2026-11-25",
+            "2026-05-06",
+            "2025-04-09",
+            "2025-04-14"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 23625.769999999844,
+          "total_costs": {
+            "commission": 10199.119999999994,
+            "transfer": 339.9299999999998,
+            "stamp": 8547.079999999998,
+            "slippage": 16998.6,
+            "dividend_tax": 0.0
+          },
+          "gross_dividends": 0.0,
+          "maximum_holding_calendar_days": 9
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 279134.01000000007,
+          "marked_path_return": 1.7913401000000007,
+          "maximum_close_drawdown": -0.23501058047877899,
+          "average_marked_stock_fraction": 0.2949656422125913,
+          "fraction_days_with_intraday_position": 0.4901129943502825,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 129089.51000000004,
+              "return": 0.2908951000000004
+            },
+            "2025": {
+              "starting_equity": 129089.51000000004,
+              "ending_equity": 215820.2700000001,
+              "return": 0.6718652816948492
+            },
+            "2026": {
+              "starting_equity": 215820.2700000001,
+              "ending_equity": 279134.01000000007,
+              "return": 0.2933632693537078
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 347,
+            "assume_no_fill_at_lower_limit_close": 2,
+            "scheduled_date_blocked_by_existing_position": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 115,
+          "sum_realized_pnl": 179134.01000000004,
+          "positive_trade_rate": 0.6,
+          "top5_positive_pnl": 150553.56999999995,
+          "top5_positive_pnl_divided_by_total_pnl": 0.8404521843730284,
+          "top5_dates": [
+            "2026-11-04",
+            "2026-11-25",
+            "2025-04-09",
+            "2026-05-06",
+            "2025-04-14"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 28580.44000000009,
+          "total_costs": {
+            "commission": 11424.359999999999,
+            "transfer": 380.80999999999983,
+            "stamp": 9575.199999999999,
+            "slippage": 19040.620000000003,
+            "dividend_tax": 0.0
+          },
+          "gross_dividends": 0.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 159364.51,
+          "marked_path_return": 0.5936451,
+          "maximum_close_drawdown": -0.3847574373997159,
+          "average_marked_stock_fraction": 0.5339138702948285,
+          "fraction_days_with_intraday_position": 0.8884180790960452,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100771.92,
+              "return": 0.007719199999999926
+            },
+            "2024": {
+              "starting_equity": 100771.92,
+              "ending_equity": 84866.95999999996,
+              "return": -0.15783126886934407
+            },
+            "2025": {
+              "starting_equity": 84866.95999999996,
+              "ending_equity": 146517.85000000003,
+              "return": 0.7264415975310075
+            },
+            "2026": {
+              "starting_equity": 146517.85000000003,
+              "ending_equity": 159364.51,
+              "return": 0.08767982877171598
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 629,
+            "assume_no_fill_at_lower_limit_close": 2,
+            "scheduled_date_blocked_by_existing_position": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 209,
+          "sum_realized_pnl": 59364.509999999995,
+          "positive_trade_rate": 0.5215311004784688,
+          "top5_positive_pnl": 104579.93999999999,
+          "top5_positive_pnl_divided_by_total_pnl": 1.761657596432616,
+          "top5_dates": [
+            "2025-04-09",
+            "2026-05-06",
+            "2025-04-14",
+            "2026-11-04",
+            "2026-07-01"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": -45215.42999999999,
+          "total_costs": {
+            "commission": 14463.199999999999,
+            "transfer": 482.12999999999994,
+            "stamp": 12080.16,
+            "slippage": 24105.400000000005,
+            "dividend_tax": 153.6
+          },
+          "gross_dividends": 768.0,
+          "maximum_holding_calendar_days": 12
+        }
+      }
+    }
+  },
+  "brent_petrochina": {
+    "yahoo": {
+      "0": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 145154.08000000002,
+          "marked_path_return": 0.4515408000000001,
+          "maximum_close_drawdown": -0.32455620715615974,
+          "average_marked_stock_fraction": 0.5055372976615141,
+          "fraction_days_with_intraday_position": 0.8389830508474576,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 141869.77999999997,
+              "return": 0.4186977999999997
+            },
+            "2025": {
+              "starting_equity": 141869.77999999997,
+              "ending_equity": 128224.51000000001,
+              "return": -0.09618165334435536
+            },
+            "2026": {
+              "starting_equity": 128224.51000000001,
+              "ending_equity": 145154.08000000002,
+              "return": 0.13203068586497224
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 594
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 198,
+          "sum_realized_pnl": 45154.07999999993,
+          "positive_trade_rate": 0.5050505050505051,
+          "top5_positive_pnl": 66636.78,
+          "top5_positive_pnl_divided_by_total_pnl": 1.4757643163142755,
+          "top5_dates": [
+            "2026-02-27",
+            "2024-01-25",
+            "2024-06-28",
+            "2026-01-26",
+            "2026-10-12"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": -21482.70000000007,
+          "total_costs": {
+            "commission": 13607.13,
+            "transfer": 453.61000000000024,
+            "stamp": 11360.39,
+            "slippage": 22678.590000000004,
+            "dividend_tax": 2244.2
+          },
+          "gross_dividends": 11221.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 208287.78999999975,
+          "marked_path_return": 1.0828778999999975,
+          "maximum_close_drawdown": -0.23117364948759833,
+          "average_marked_stock_fraction": 0.4902404042062666,
+          "fraction_days_with_intraday_position": 0.8135593220338984,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 158205.46999999997,
+              "return": 0.5820546999999998
+            },
+            "2025": {
+              "starting_equity": 158205.46999999997,
+              "ending_equity": 152135.31999999983,
+              "return": -0.03836877448042819
+            },
+            "2026": {
+              "starting_equity": 152135.31999999983,
+              "ending_equity": 208287.78999999975,
+              "return": 0.3690955525646509
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 576
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 192,
+          "sum_realized_pnl": 108287.78999999983,
+          "positive_trade_rate": 0.515625,
+          "top5_positive_pnl": 81373.22999999997,
+          "top5_positive_pnl_divided_by_total_pnl": 0.7514534187095341,
+          "top5_dates": [
+            "2026-02-27",
+            "2024-09-27",
+            "2024-01-25",
+            "2026-10-12",
+            "2026-11-18"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 26914.559999999867,
+          "total_costs": {
+            "commission": 15855.440000000006,
+            "transfer": 528.6100000000002,
+            "stamp": 13252.020000000002,
+            "slippage": 26425.740000000023,
+            "dividend_tax": 1944.4
+          },
+          "gross_dividends": 9722.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 199333.2599999998,
+          "marked_path_return": 0.993332599999998,
+          "maximum_close_drawdown": -0.3259260811415763,
+          "average_marked_stock_fraction": 0.5671854083765387,
+          "fraction_days_with_intraday_position": 0.9392655367231638,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100439.21,
+              "return": 0.00439210000000001
+            },
+            "2024": {
+              "starting_equity": 100439.21,
+              "ending_equity": 151707.79999999987,
+              "return": 0.5104439789998334
+            },
+            "2025": {
+              "starting_equity": 151707.79999999987,
+              "ending_equity": 158875.06999999995,
+              "return": 0.04724391231037606
+            },
+            "2026": {
+              "starting_equity": 158875.06999999995,
+              "ending_equity": 199333.2599999998,
+              "return": 0.2546541128195876
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 665,
+            "missing_exit_price_or_volume": 1,
+            "missing_mark_carried_forward": 1,
+            "scheduled_date_blocked_by_existing_position": 1,
+            "exit_reference_missing": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 221,
+          "sum_realized_pnl": 99333.26,
+          "positive_trade_rate": 0.5158371040723982,
+          "top5_positive_pnl": 81669.74999999997,
+          "top5_positive_pnl_divided_by_total_pnl": 0.8221792982531729,
+          "top5_dates": [
+            "2026-02-27",
+            "2024-09-27",
+            "2024-01-25",
+            "2026-10-12",
+            "2026-11-18"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 17663.510000000024,
+          "total_costs": {
+            "commission": 17513.219999999994,
+            "transfer": 583.7500000000001,
+            "stamp": 14632.089999999995,
+            "slippage": 29188.679999999986,
+            "dividend_tax": 2572.0
+          },
+          "gross_dividends": 12860.0,
+          "maximum_holding_calendar_days": 12
+        }
+      },
+      "1": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 183151.01999999984,
+          "marked_path_return": 0.8315101999999985,
+          "maximum_close_drawdown": -0.2863842912099088,
+          "average_marked_stock_fraction": 0.5060712148332621,
+          "fraction_days_with_intraday_position": 0.8389830508474576,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 166666.73,
+              "return": 0.6666673000000001
+            },
+            "2025": {
+              "starting_equity": 166666.73,
+              "ending_equity": 170883.83999999988,
+              "return": 0.02530265038499202
+            },
+            "2026": {
+              "starting_equity": 170883.83999999988,
+              "ending_equity": 183151.01999999984,
+              "return": 0.07178665928855521
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 594
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 198,
+          "sum_realized_pnl": 83151.01999999984,
+          "positive_trade_rate": 0.5404040404040404,
+          "top5_positive_pnl": 60649.69,
+          "top5_positive_pnl_divided_by_total_pnl": 0.7293920146740246,
+          "top5_dates": [
+            "2026-03-02",
+            "2024-01-23",
+            "2026-03-26",
+            "2026-10-13",
+            "2024-04-15"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 22501.32999999984,
+          "total_costs": {
+            "commission": 16694.920000000016,
+            "transfer": 556.6100000000004,
+            "stamp": 13944.560000000003,
+            "slippage": 27825.090000000033,
+            "dividend_tax": 3513.8
+          },
+          "gross_dividends": 17569.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 191952.63999999975,
+          "marked_path_return": 0.9195263999999974,
+          "maximum_close_drawdown": -0.24989154489847265,
+          "average_marked_stock_fraction": 0.49344246082591436,
+          "fraction_days_with_intraday_position": 0.8177966101694916,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 160708.12999999986,
+              "return": 0.6070812999999986
+            },
+            "2025": {
+              "starting_equity": 160708.12999999986,
+              "ending_equity": 157779.62999999974,
+              "return": -0.018222475739093746
+            },
+            "2026": {
+              "starting_equity": 157779.62999999974,
+              "ending_equity": 191952.63999999975,
+              "return": 0.21658695739114142
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 579
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 193,
+          "sum_realized_pnl": 91952.63999999993,
+          "positive_trade_rate": 0.533678756476684,
+          "top5_positive_pnl": 60290.03,
+          "top5_positive_pnl_divided_by_total_pnl": 0.6556639374356196,
+          "top5_dates": [
+            "2026-03-02",
+            "2024-01-23",
+            "2026-10-13",
+            "2026-10-29",
+            "2026-03-26"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 31662.609999999928,
+          "total_costs": {
+            "commission": 15908.10999999999,
+            "transfer": 530.3000000000002,
+            "stamp": 13290.359999999993,
+            "slippage": 26513.589999999964,
+            "dividend_tax": 3485.9999999999995
+          },
+          "gross_dividends": 17430.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 197782.25999999983,
+          "marked_path_return": 0.9778225999999983,
+          "maximum_close_drawdown": -0.2868664572011749,
+          "average_marked_stock_fraction": 0.5741128695272661,
+          "fraction_days_with_intraday_position": 0.9505649717514124,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100581.55,
+              "return": 0.0058154999999999735
+            },
+            "2024": {
+              "starting_equity": 100581.55,
+              "ending_equity": 157616.5799999999,
+              "return": 0.5670526055722933
+            },
+            "2025": {
+              "starting_equity": 157616.5799999999,
+              "ending_equity": 169101.00999999978,
+              "return": 0.07286308331268132
+            },
+            "2026": {
+              "starting_equity": 169101.00999999978,
+              "ending_equity": 197782.25999999983,
+              "return": 0.16961016377134652
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 673,
+            "missing_mark_carried_forward": 1,
+            "exit_reference_missing": 1,
+            "scheduled_date_blocked_by_existing_position": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 224,
+          "sum_realized_pnl": 97782.2599999999,
+          "positive_trade_rate": 0.5446428571428571,
+          "top5_positive_pnl": 64987.93999999999,
+          "top5_positive_pnl_divided_by_total_pnl": 0.6646189196281622,
+          "top5_dates": [
+            "2026-03-02",
+            "2026-07-16",
+            "2024-01-23",
+            "2026-10-13",
+            "2026-10-29"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 32794.319999999905,
+          "total_costs": {
+            "commission": 18526.97999999999,
+            "transfer": 617.5300000000005,
+            "stamp": 15476.47,
+            "slippage": 30878.359999999986,
+            "dividend_tax": 3509.4
+          },
+          "gross_dividends": 17547.0,
+          "maximum_holding_calendar_days": 12
+        }
+      },
+      "2": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 211883.7600000001,
+          "marked_path_return": 1.1188376000000009,
+          "maximum_close_drawdown": -0.225120221229404,
+          "average_marked_stock_fraction": 0.49550770764909696,
+          "fraction_days_with_intraday_position": 0.8220338983050848,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 158186.11000000004,
+              "return": 0.5818611000000005
+            },
+            "2025": {
+              "starting_equity": 158186.11000000004,
+              "ending_equity": 165548.47000000012,
+              "return": 0.04654239237566471
+            },
+            "2026": {
+              "starting_equity": 165548.47000000012,
+              "ending_equity": 211883.7600000001,
+              "return": 0.2798895695019106
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 582
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 194,
+          "sum_realized_pnl": 111883.76000000002,
+          "positive_trade_rate": 0.5463917525773195,
+          "top5_positive_pnl": 66348.29999999997,
+          "top5_positive_pnl_divided_by_total_pnl": 0.5930109964127052,
+          "top5_dates": [
+            "2024-01-24",
+            "2026-02-26",
+            "2026-10-22",
+            "2024-12-23",
+            "2026-07-17"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 45535.46000000005,
+          "total_costs": {
+            "commission": 16685.100000000006,
+            "transfer": 556.1399999999995,
+            "stamp": 13945.010000000004,
+            "slippage": 27808.58999999998,
+            "dividend_tax": 2034.4
+          },
+          "gross_dividends": 10172.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 198434.1200000002,
+          "marked_path_return": 0.984341200000002,
+          "maximum_close_drawdown": -0.2681867265208401,
+          "average_marked_stock_fraction": 0.4801258843935914,
+          "fraction_days_with_intraday_position": 0.7966101694915254,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 173030.55999999994,
+              "return": 0.7303055999999994
+            },
+            "2025": {
+              "starting_equity": 173030.55999999994,
+              "ending_equity": 172275.77000000002,
+              "return": -0.004362177409585444
+            },
+            "2026": {
+              "starting_equity": 172275.77000000002,
+              "ending_equity": 198434.1200000002,
+              "return": 0.15183998306900715
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 564
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 188,
+          "sum_realized_pnl": 98434.1200000002,
+          "positive_trade_rate": 0.526595744680851,
+          "top5_positive_pnl": 69171.56999999999,
+          "top5_positive_pnl_divided_by_total_pnl": 0.702719443217452,
+          "top5_dates": [
+            "2024-01-24",
+            "2026-02-26",
+            "2024-09-26",
+            "2026-10-22",
+            "2024-12-23"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 29262.550000000207,
+          "total_costs": {
+            "commission": 16483.27999999999,
+            "transfer": 549.4599999999997,
+            "stamp": 13773.160000000002,
+            "slippage": 27471.979999999996,
+            "dividend_tax": 2028.0
+          },
+          "gross_dividends": 10140.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 255266.26000000013,
+          "marked_path_return": 1.5526626000000014,
+          "maximum_close_drawdown": -0.22831649185261926,
+          "average_marked_stock_fraction": 0.5542537586186499,
+          "fraction_days_with_intraday_position": 0.9194915254237288,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 99037.64,
+              "return": -0.009623599999999954
+            },
+            "2024": {
+              "starting_equity": 99037.64,
+              "ending_equity": 175939.75,
+              "return": 0.7764937654007102
+            },
+            "2025": {
+              "starting_equity": 175939.75,
+              "ending_equity": 193957.25,
+              "return": 0.10240721610665005
+            },
+            "2026": {
+              "starting_equity": 193957.25,
+              "ending_equity": 255266.26000000013,
+              "return": 0.31609547980289543
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 651,
+            "assume_no_fill_at_upper_limit_open": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 217,
+          "sum_realized_pnl": 155266.26000000013,
+          "positive_trade_rate": 0.543778801843318,
+          "top5_positive_pnl": 73893.23000000003,
+          "top5_positive_pnl_divided_by_total_pnl": 0.4759129897248763,
+          "top5_dates": [
+            "2024-01-24",
+            "2026-02-26",
+            "2026-10-22",
+            "2024-09-26",
+            "2026-07-17"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 81373.0300000001,
+          "total_costs": {
+            "commission": 20924.569999999996,
+            "transfer": 697.5900000000006,
+            "stamp": 17492.219999999998,
+            "slippage": 34874.35999999999,
+            "dividend_tax": 2248.0
+          },
+          "gross_dividends": 11240.0,
+          "maximum_holding_calendar_days": 12
+        }
+      }
+    },
+    "tencent": {
+      "0": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 145154.08000000002,
+          "marked_path_return": 0.4515408000000001,
+          "maximum_close_drawdown": -0.32455620715615974,
+          "average_marked_stock_fraction": 0.5055372976615141,
+          "fraction_days_with_intraday_position": 0.8389830508474576,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 141869.77999999997,
+              "return": 0.4186977999999997
+            },
+            "2025": {
+              "starting_equity": 141869.77999999997,
+              "ending_equity": 128224.51000000001,
+              "return": -0.09618165334435536
+            },
+            "2026": {
+              "starting_equity": 128224.51000000001,
+              "ending_equity": 145154.08000000002,
+              "return": 0.13203068586497224
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 594
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 198,
+          "sum_realized_pnl": 45154.07999999993,
+          "positive_trade_rate": 0.5050505050505051,
+          "top5_positive_pnl": 66636.78,
+          "top5_positive_pnl_divided_by_total_pnl": 1.4757643163142755,
+          "top5_dates": [
+            "2026-02-27",
+            "2024-01-25",
+            "2024-06-28",
+            "2026-01-26",
+            "2026-10-12"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": -21482.70000000007,
+          "total_costs": {
+            "commission": 13607.13,
+            "transfer": 453.61000000000024,
+            "stamp": 11360.39,
+            "slippage": 22678.590000000004,
+            "dividend_tax": 2244.2
+          },
+          "gross_dividends": 11221.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 208287.78999999975,
+          "marked_path_return": 1.0828778999999975,
+          "maximum_close_drawdown": -0.23117364948759833,
+          "average_marked_stock_fraction": 0.4902404042062666,
+          "fraction_days_with_intraday_position": 0.8135593220338984,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 158205.46999999997,
+              "return": 0.5820546999999998
+            },
+            "2025": {
+              "starting_equity": 158205.46999999997,
+              "ending_equity": 152135.31999999983,
+              "return": -0.03836877448042819
+            },
+            "2026": {
+              "starting_equity": 152135.31999999983,
+              "ending_equity": 208287.78999999975,
+              "return": 0.3690955525646509
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 576
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 192,
+          "sum_realized_pnl": 108287.78999999983,
+          "positive_trade_rate": 0.515625,
+          "top5_positive_pnl": 81373.22999999997,
+          "top5_positive_pnl_divided_by_total_pnl": 0.7514534187095341,
+          "top5_dates": [
+            "2026-02-27",
+            "2024-09-27",
+            "2024-01-25",
+            "2026-10-12",
+            "2026-11-18"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 26914.559999999867,
+          "total_costs": {
+            "commission": 15855.440000000006,
+            "transfer": 528.6100000000002,
+            "stamp": 13252.020000000002,
+            "slippage": 26425.740000000023,
+            "dividend_tax": 1944.4
+          },
+          "gross_dividends": 9722.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 197660.50999999983,
+          "marked_path_return": 0.9766050999999984,
+          "maximum_close_drawdown": -0.3261254425761926,
+          "average_marked_stock_fraction": 0.5645328355119712,
+          "fraction_days_with_intraday_position": 0.9364406779661016,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100439.21,
+              "return": 0.00439210000000001
+            },
+            "2024": {
+              "starting_equity": 100439.21,
+              "ending_equity": 150509.96,
+              "return": 0.49851795927108533
+            },
+            "2025": {
+              "starting_equity": 150509.96,
+              "ending_equity": 157634.56999999986,
+              "return": 0.04733646862971641
+            },
+            "2026": {
+              "starting_equity": 157634.56999999986,
+              "ending_equity": 197660.50999999983,
+              "return": 0.2539160033233827
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 663
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 221,
+          "sum_realized_pnl": 97660.51,
+          "positive_trade_rate": 0.5158371040723982,
+          "top5_positive_pnl": 81097.31000000001,
+          "top5_positive_pnl_divided_by_total_pnl": 0.8304002303489918,
+          "top5_dates": [
+            "2026-02-27",
+            "2024-09-27",
+            "2024-01-25",
+            "2026-10-12",
+            "2026-11-18"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 16563.199999999983,
+          "total_costs": {
+            "commission": 17390.51,
+            "transfer": 579.7600000000006,
+            "stamp": 14529.349999999991,
+            "slippage": 28984.27000000003,
+            "dividend_tax": 2557.6
+          },
+          "gross_dividends": 12788.0,
+          "maximum_holding_calendar_days": 12
+        }
+      },
+      "1": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 183283.04999999987,
+          "marked_path_return": 0.8328304999999987,
+          "maximum_close_drawdown": -0.2867246934314541,
+          "average_marked_stock_fraction": 0.5061409730642842,
+          "fraction_days_with_intraday_position": 0.8389830508474576,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 166666.73,
+              "return": 0.6666673000000001
+            },
+            "2025": {
+              "starting_equity": 166666.73,
+              "ending_equity": 171211.5599999999,
+              "return": 0.02726896963779102
+            },
+            "2026": {
+              "starting_equity": 171211.5599999999,
+              "ending_equity": 183283.04999999987,
+              "return": 0.0705062788984574
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 594
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 198,
+          "sum_realized_pnl": 83283.04999999989,
+          "positive_trade_rate": 0.5404040404040404,
+          "top5_positive_pnl": 60649.69,
+          "top5_positive_pnl_divided_by_total_pnl": 0.7282356974198242,
+          "top5_dates": [
+            "2026-03-02",
+            "2024-01-23",
+            "2026-03-26",
+            "2026-10-13",
+            "2024-04-15"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 22633.359999999884,
+          "total_costs": {
+            "commission": 16711.060000000012,
+            "transfer": 557.1300000000005,
+            "stamp": 13958.020000000006,
+            "slippage": 27851.940000000035,
+            "dividend_tax": 3513.8
+          },
+          "gross_dividends": 17569.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 192309.1799999998,
+          "marked_path_return": 0.9230917999999979,
+          "maximum_close_drawdown": -0.2496812835576938,
+          "average_marked_stock_fraction": 0.4934218098604925,
+          "fraction_days_with_intraday_position": 0.8177966101694916,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 160708.12999999986,
+              "return": 0.6070812999999986
+            },
+            "2025": {
+              "starting_equity": 160708.12999999986,
+              "ending_equity": 158032.3899999998,
+              "return": -0.01664968660888566
+            },
+            "2026": {
+              "starting_equity": 158032.3899999998,
+              "ending_equity": 192309.1799999998,
+              "return": 0.21689724492554996
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 579
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 193,
+          "sum_realized_pnl": 92309.17999999993,
+          "positive_trade_rate": 0.533678756476684,
+          "top5_positive_pnl": 60431.350000000006,
+          "top5_positive_pnl_divided_by_total_pnl": 0.6546624073575352,
+          "top5_dates": [
+            "2026-03-02",
+            "2024-01-23",
+            "2026-10-13",
+            "2026-10-29",
+            "2026-03-26"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 31877.82999999993,
+          "total_costs": {
+            "commission": 15923.769999999995,
+            "transfer": 530.7899999999998,
+            "stamp": 13303.529999999993,
+            "slippage": 26539.72999999998,
+            "dividend_tax": 3485.9999999999995
+          },
+          "gross_dividends": 17430.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 198661.77000000005,
+          "marked_path_return": 0.9866177000000005,
+          "maximum_close_drawdown": -0.2864168718545924,
+          "average_marked_stock_fraction": 0.5725937441289067,
+          "fraction_days_with_intraday_position": 0.9491525423728814,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100581.55,
+              "return": 0.0058154999999999735
+            },
+            "2024": {
+              "starting_equity": 100581.55,
+              "ending_equity": 157983.75999999995,
+              "return": 0.5707031756818219
+            },
+            "2025": {
+              "starting_equity": 157983.75999999995,
+              "ending_equity": 169628.14999999997,
+              "return": 0.07370624676865534
+            },
+            "2026": {
+              "starting_equity": 169628.14999999997,
+              "ending_equity": 198661.77000000005,
+              "return": 0.17116038817849577
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 672
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 224,
+          "sum_realized_pnl": 98661.77,
+          "positive_trade_rate": 0.5446428571428571,
+          "top5_positive_pnl": 65297.06000000004,
+          "top5_positive_pnl_divided_by_total_pnl": 0.6618273724462883,
+          "top5_dates": [
+            "2026-03-02",
+            "2026-07-16",
+            "2024-01-23",
+            "2026-10-13",
+            "2026-10-29"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 33364.70999999996,
+          "total_costs": {
+            "commission": 18571.739999999998,
+            "transfer": 619.1099999999999,
+            "stamp": 15514.03999999999,
+            "slippage": 30952.94000000001,
+            "dividend_tax": 3519.4
+          },
+          "gross_dividends": 17597.0,
+          "maximum_holding_calendar_days": 12
+        }
+      },
+      "2": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 211883.7600000001,
+          "marked_path_return": 1.1188376000000009,
+          "maximum_close_drawdown": -0.225120221229404,
+          "average_marked_stock_fraction": 0.49550770764909696,
+          "fraction_days_with_intraday_position": 0.8220338983050848,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 158186.11000000004,
+              "return": 0.5818611000000005
+            },
+            "2025": {
+              "starting_equity": 158186.11000000004,
+              "ending_equity": 165548.47000000012,
+              "return": 0.04654239237566471
+            },
+            "2026": {
+              "starting_equity": 165548.47000000012,
+              "ending_equity": 211883.7600000001,
+              "return": 0.2798895695019106
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 582
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 194,
+          "sum_realized_pnl": 111883.76000000002,
+          "positive_trade_rate": 0.5463917525773195,
+          "top5_positive_pnl": 66348.29999999997,
+          "top5_positive_pnl_divided_by_total_pnl": 0.5930109964127052,
+          "top5_dates": [
+            "2024-01-24",
+            "2026-02-26",
+            "2026-10-22",
+            "2024-12-23",
+            "2026-07-17"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 45535.46000000005,
+          "total_costs": {
+            "commission": 16685.100000000006,
+            "transfer": 556.1399999999995,
+            "stamp": 13945.010000000004,
+            "slippage": 27808.58999999998,
+            "dividend_tax": 2034.4
+          },
+          "gross_dividends": 10172.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 198434.1200000002,
+          "marked_path_return": 0.984341200000002,
+          "maximum_close_drawdown": -0.2681867265208401,
+          "average_marked_stock_fraction": 0.4801258843935914,
+          "fraction_days_with_intraday_position": 0.7966101694915254,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 173030.55999999994,
+              "return": 0.7303055999999994
+            },
+            "2025": {
+              "starting_equity": 173030.55999999994,
+              "ending_equity": 172275.77000000002,
+              "return": -0.004362177409585444
+            },
+            "2026": {
+              "starting_equity": 172275.77000000002,
+              "ending_equity": 198434.1200000002,
+              "return": 0.15183998306900715
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 564
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 188,
+          "sum_realized_pnl": 98434.1200000002,
+          "positive_trade_rate": 0.526595744680851,
+          "top5_positive_pnl": 69171.56999999999,
+          "top5_positive_pnl_divided_by_total_pnl": 0.702719443217452,
+          "top5_dates": [
+            "2024-01-24",
+            "2026-02-26",
+            "2024-09-26",
+            "2026-10-22",
+            "2024-12-23"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 29262.550000000207,
+          "total_costs": {
+            "commission": 16483.27999999999,
+            "transfer": 549.4599999999997,
+            "stamp": 13773.160000000002,
+            "slippage": 27471.979999999996,
+            "dividend_tax": 2028.0
+          },
+          "gross_dividends": 10140.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 255266.26000000013,
+          "marked_path_return": 1.5526626000000014,
+          "maximum_close_drawdown": -0.22831649185261926,
+          "average_marked_stock_fraction": 0.5542537586186499,
+          "fraction_days_with_intraday_position": 0.9194915254237288,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 99037.64,
+              "return": -0.009623599999999954
+            },
+            "2024": {
+              "starting_equity": 99037.64,
+              "ending_equity": 175939.75,
+              "return": 0.7764937654007102
+            },
+            "2025": {
+              "starting_equity": 175939.75,
+              "ending_equity": 193957.25,
+              "return": 0.10240721610665005
+            },
+            "2026": {
+              "starting_equity": 193957.25,
+              "ending_equity": 255266.26000000013,
+              "return": 0.31609547980289543
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 651,
+            "assume_no_fill_at_upper_limit_open": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 217,
+          "sum_realized_pnl": 155266.26000000013,
+          "positive_trade_rate": 0.543778801843318,
+          "top5_positive_pnl": 73893.23000000003,
+          "top5_positive_pnl_divided_by_total_pnl": 0.4759129897248763,
+          "top5_dates": [
+            "2024-01-24",
+            "2026-02-26",
+            "2026-10-22",
+            "2024-09-26",
+            "2026-07-17"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 81373.0300000001,
+          "total_costs": {
+            "commission": 20924.569999999996,
+            "transfer": 697.5900000000006,
+            "stamp": 17492.219999999998,
+            "slippage": 34874.35999999999,
+            "dividend_tax": 2248.0
+          },
+          "gross_dividends": 11240.0,
+          "maximum_holding_calendar_days": 12
+        }
+      }
+    }
+  },
+  "wti_petrochina": {
+    "yahoo": {
+      "0": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 150390.43000000025,
+          "marked_path_return": 0.5039043000000025,
+          "maximum_close_drawdown": -0.3254790300606254,
+          "average_marked_stock_fraction": 0.5107014902665109,
+          "fraction_days_with_intraday_position": 0.847457627118644,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 141869.77999999997,
+              "return": 0.4186977999999997
+            },
+            "2025": {
+              "starting_equity": 141869.77999999997,
+              "ending_equity": 132728.03000000003,
+              "return": -0.06443761314072627
+            },
+            "2026": {
+              "starting_equity": 132728.03000000003,
+              "ending_equity": 150390.43000000025,
+              "return": 0.13307211747209857
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 600
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 200,
+          "sum_realized_pnl": 50390.43000000011,
+          "positive_trade_rate": 0.51,
+          "top5_positive_pnl": 68243.15000000001,
+          "top5_positive_pnl_divided_by_total_pnl": 1.354287907445915,
+          "top5_dates": [
+            "2026-02-27",
+            "2024-01-25",
+            "2024-06-28",
+            "2026-01-26",
+            "2026-10-12"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": -17852.7199999999,
+          "total_costs": {
+            "commission": 14011.239999999996,
+            "transfer": 467.0299999999996,
+            "stamp": 11698.830000000009,
+            "slippage": 23352.269999999982,
+            "dividend_tax": 2306.2
+          },
+          "gross_dividends": 11531.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 206810.21999999988,
+          "marked_path_return": 1.068102199999999,
+          "maximum_close_drawdown": -0.20744985037602948,
+          "average_marked_stock_fraction": 0.5030318045874078,
+          "fraction_days_with_intraday_position": 0.8347457627118644,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 156177.53999999998,
+              "return": 0.5617753999999997
+            },
+            "2025": {
+              "starting_equity": 156177.53999999998,
+              "ending_equity": 146079.66999999987,
+              "return": -0.0646563519953004
+            },
+            "2026": {
+              "starting_equity": 146079.66999999987,
+              "ending_equity": 206810.21999999988,
+              "return": 0.41573581046561836
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 591
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 197,
+          "sum_realized_pnl": 106810.21999999987,
+          "positive_trade_rate": 0.5177664974619289,
+          "top5_positive_pnl": 79674.76999999997,
+          "top5_positive_pnl_divided_by_total_pnl": 0.7459470638671101,
+          "top5_dates": [
+            "2026-02-27",
+            "2024-09-27",
+            "2024-01-25",
+            "2026-10-12",
+            "2026-11-18"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 27135.449999999895,
+          "total_costs": {
+            "commission": 15919.259999999987,
+            "transfer": 530.6799999999998,
+            "stamp": 13304.249999999993,
+            "slippage": 26532.19,
+            "dividend_tax": 2643.3999999999996
+          },
+          "gross_dividends": 13217.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 199333.2599999998,
+          "marked_path_return": 0.993332599999998,
+          "maximum_close_drawdown": -0.3259260811415763,
+          "average_marked_stock_fraction": 0.5671854083765387,
+          "fraction_days_with_intraday_position": 0.9392655367231638,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100439.21,
+              "return": 0.00439210000000001
+            },
+            "2024": {
+              "starting_equity": 100439.21,
+              "ending_equity": 151707.79999999987,
+              "return": 0.5104439789998334
+            },
+            "2025": {
+              "starting_equity": 151707.79999999987,
+              "ending_equity": 158875.06999999995,
+              "return": 0.04724391231037606
+            },
+            "2026": {
+              "starting_equity": 158875.06999999995,
+              "ending_equity": 199333.2599999998,
+              "return": 0.2546541128195876
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 665,
+            "missing_exit_price_or_volume": 1,
+            "missing_mark_carried_forward": 1,
+            "scheduled_date_blocked_by_existing_position": 1,
+            "exit_reference_missing": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 221,
+          "sum_realized_pnl": 99333.26,
+          "positive_trade_rate": 0.5158371040723982,
+          "top5_positive_pnl": 81669.74999999997,
+          "top5_positive_pnl_divided_by_total_pnl": 0.8221792982531729,
+          "top5_dates": [
+            "2026-02-27",
+            "2024-09-27",
+            "2024-01-25",
+            "2026-10-12",
+            "2026-11-18"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 17663.510000000024,
+          "total_costs": {
+            "commission": 17513.219999999994,
+            "transfer": 583.7500000000001,
+            "stamp": 14632.089999999995,
+            "slippage": 29188.679999999986,
+            "dividend_tax": 2572.0
+          },
+          "gross_dividends": 12860.0,
+          "maximum_holding_calendar_days": 12
+        }
+      },
+      "1": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 179332.49000000005,
+          "marked_path_return": 0.7933249000000004,
+          "maximum_close_drawdown": -0.28699439350420963,
+          "average_marked_stock_fraction": 0.5111999265529271,
+          "fraction_days_with_intraday_position": 0.847457627118644,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 166882.63,
+              "return": 0.6688263000000001
+            },
+            "2025": {
+              "starting_equity": 166882.63,
+              "ending_equity": 167626.00000000015,
+              "return": 0.004454448015351442
+            },
+            "2026": {
+              "starting_equity": 167626.00000000015,
+              "ending_equity": 179332.49000000005,
+              "return": 0.06983695846706284
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 600
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 200,
+          "sum_realized_pnl": 79332.48999999999,
+          "positive_trade_rate": 0.535,
+          "top5_positive_pnl": 59779.31,
+          "top5_positive_pnl_divided_by_total_pnl": 0.7535287244860208,
+          "top5_dates": [
+            "2026-03-02",
+            "2024-01-23",
+            "2026-03-26",
+            "2026-10-13",
+            "2024-04-15"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 19553.179999999993,
+          "total_costs": {
+            "commission": 16638.149999999998,
+            "transfer": 554.71,
+            "stamp": 13896.259999999991,
+            "slippage": 27730.389999999992,
+            "dividend_tax": 3455.0
+          },
+          "gross_dividends": 17275.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 199259.69999999963,
+          "marked_path_return": 0.9925969999999964,
+          "maximum_close_drawdown": -0.2273772948734022,
+          "average_marked_stock_fraction": 0.48322426261703866,
+          "fraction_days_with_intraday_position": 0.8008474576271186,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 160664.04999999993,
+              "return": 0.6066404999999992
+            },
+            "2025": {
+              "starting_equity": 160664.04999999993,
+              "ending_equity": 158998.87999999966,
+              "return": -0.010364297426837421
+            },
+            "2026": {
+              "starting_equity": 158998.87999999966,
+              "ending_equity": 199259.69999999963,
+              "return": 0.2532144880517402
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 567
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 189,
+          "sum_realized_pnl": 99259.69999999975,
+          "positive_trade_rate": 0.5396825396825397,
+          "top5_positive_pnl": 61158.83,
+          "top5_positive_pnl_divided_by_total_pnl": 0.6161496559026489,
+          "top5_dates": [
+            "2026-03-02",
+            "2024-01-23",
+            "2026-10-13",
+            "2026-10-29",
+            "2026-03-26"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 38100.86999999975,
+          "total_costs": {
+            "commission": 15705.770000000015,
+            "transfer": 523.4699999999999,
+            "stamp": 13123.409999999993,
+            "slippage": 26176.45,
+            "dividend_tax": 3503.2
+          },
+          "gross_dividends": 17516.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 197782.25999999983,
+          "marked_path_return": 0.9778225999999983,
+          "maximum_close_drawdown": -0.2868664572011749,
+          "average_marked_stock_fraction": 0.5741128695272661,
+          "fraction_days_with_intraday_position": 0.9505649717514124,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100581.55,
+              "return": 0.0058154999999999735
+            },
+            "2024": {
+              "starting_equity": 100581.55,
+              "ending_equity": 157616.5799999999,
+              "return": 0.5670526055722933
+            },
+            "2025": {
+              "starting_equity": 157616.5799999999,
+              "ending_equity": 169101.00999999978,
+              "return": 0.07286308331268132
+            },
+            "2026": {
+              "starting_equity": 169101.00999999978,
+              "ending_equity": 197782.25999999983,
+              "return": 0.16961016377134652
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 673,
+            "missing_mark_carried_forward": 1,
+            "exit_reference_missing": 1,
+            "scheduled_date_blocked_by_existing_position": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 224,
+          "sum_realized_pnl": 97782.2599999999,
+          "positive_trade_rate": 0.5446428571428571,
+          "top5_positive_pnl": 64987.93999999999,
+          "top5_positive_pnl_divided_by_total_pnl": 0.6646189196281622,
+          "top5_dates": [
+            "2026-03-02",
+            "2026-07-16",
+            "2024-01-23",
+            "2026-10-13",
+            "2026-10-29"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 32794.319999999905,
+          "total_costs": {
+            "commission": 18526.97999999999,
+            "transfer": 617.5300000000005,
+            "stamp": 15476.47,
+            "slippage": 30878.359999999986,
+            "dividend_tax": 3509.4
+          },
+          "gross_dividends": 17547.0,
+          "maximum_holding_calendar_days": 12
+        }
+      },
+      "2": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 211883.7600000001,
+          "marked_path_return": 1.1188376000000009,
+          "maximum_close_drawdown": -0.225120221229404,
+          "average_marked_stock_fraction": 0.49550770764909696,
+          "fraction_days_with_intraday_position": 0.8220338983050848,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 158186.11000000004,
+              "return": 0.5818611000000005
+            },
+            "2025": {
+              "starting_equity": 158186.11000000004,
+              "ending_equity": 165548.47000000012,
+              "return": 0.04654239237566471
+            },
+            "2026": {
+              "starting_equity": 165548.47000000012,
+              "ending_equity": 211883.7600000001,
+              "return": 0.2798895695019106
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 582
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 194,
+          "sum_realized_pnl": 111883.76000000002,
+          "positive_trade_rate": 0.5463917525773195,
+          "top5_positive_pnl": 66348.29999999997,
+          "top5_positive_pnl_divided_by_total_pnl": 0.5930109964127052,
+          "top5_dates": [
+            "2024-01-24",
+            "2026-02-26",
+            "2026-10-22",
+            "2024-12-23",
+            "2026-07-17"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 45535.46000000005,
+          "total_costs": {
+            "commission": 16685.100000000006,
+            "transfer": 556.1399999999995,
+            "stamp": 13945.010000000004,
+            "slippage": 27808.58999999998,
+            "dividend_tax": 2034.4
+          },
+          "gross_dividends": 10172.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 216090.32000000012,
+          "marked_path_return": 1.1609032000000012,
+          "maximum_close_drawdown": -0.24240912047490826,
+          "average_marked_stock_fraction": 0.4852223734112255,
+          "fraction_days_with_intraday_position": 0.8050847457627118,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 171732.87,
+              "return": 0.7173286999999999
+            },
+            "2025": {
+              "starting_equity": 171732.87,
+              "ending_equity": 169195.69000000012,
+              "return": -0.014773991723307733
+            },
+            "2026": {
+              "starting_equity": 169195.69000000012,
+              "ending_equity": 216090.32000000012,
+              "return": 0.2771620837386577
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 570
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 190,
+          "sum_realized_pnl": 116090.32000000014,
+          "positive_trade_rate": 0.531578947368421,
+          "top5_positive_pnl": 69716.71999999999,
+          "top5_positive_pnl_divided_by_total_pnl": 0.6005386151058926,
+          "top5_dates": [
+            "2024-01-24",
+            "2026-02-26",
+            "2026-10-22",
+            "2024-09-26",
+            "2024-12-23"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 46373.60000000015,
+          "total_costs": {
+            "commission": 16829.31,
+            "transfer": 560.9799999999997,
+            "stamp": 14066.360000000002,
+            "slippage": 28049.030000000002,
+            "dividend_tax": 2086.0
+          },
+          "gross_dividends": 10430.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 255266.26000000013,
+          "marked_path_return": 1.5526626000000014,
+          "maximum_close_drawdown": -0.22831649185261926,
+          "average_marked_stock_fraction": 0.5542537586186499,
+          "fraction_days_with_intraday_position": 0.9194915254237288,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 99037.64,
+              "return": -0.009623599999999954
+            },
+            "2024": {
+              "starting_equity": 99037.64,
+              "ending_equity": 175939.75,
+              "return": 0.7764937654007102
+            },
+            "2025": {
+              "starting_equity": 175939.75,
+              "ending_equity": 193957.25,
+              "return": 0.10240721610665005
+            },
+            "2026": {
+              "starting_equity": 193957.25,
+              "ending_equity": 255266.26000000013,
+              "return": 0.31609547980289543
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 651,
+            "assume_no_fill_at_upper_limit_open": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 217,
+          "sum_realized_pnl": 155266.26000000013,
+          "positive_trade_rate": 0.543778801843318,
+          "top5_positive_pnl": 73893.23000000003,
+          "top5_positive_pnl_divided_by_total_pnl": 0.4759129897248763,
+          "top5_dates": [
+            "2024-01-24",
+            "2026-02-26",
+            "2026-10-22",
+            "2024-09-26",
+            "2026-07-17"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 81373.0300000001,
+          "total_costs": {
+            "commission": 20924.569999999996,
+            "transfer": 697.5900000000006,
+            "stamp": 17492.219999999998,
+            "slippage": 34874.35999999999,
+            "dividend_tax": 2248.0
+          },
+          "gross_dividends": 11240.0,
+          "maximum_holding_calendar_days": 12
+        }
+      }
+    },
+    "tencent": {
+      "0": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 150390.43000000025,
+          "marked_path_return": 0.5039043000000025,
+          "maximum_close_drawdown": -0.3254790300606254,
+          "average_marked_stock_fraction": 0.5107014902665109,
+          "fraction_days_with_intraday_position": 0.847457627118644,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 141869.77999999997,
+              "return": 0.4186977999999997
+            },
+            "2025": {
+              "starting_equity": 141869.77999999997,
+              "ending_equity": 132728.03000000003,
+              "return": -0.06443761314072627
+            },
+            "2026": {
+              "starting_equity": 132728.03000000003,
+              "ending_equity": 150390.43000000025,
+              "return": 0.13307211747209857
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 600
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 200,
+          "sum_realized_pnl": 50390.43000000011,
+          "positive_trade_rate": 0.51,
+          "top5_positive_pnl": 68243.15000000001,
+          "top5_positive_pnl_divided_by_total_pnl": 1.354287907445915,
+          "top5_dates": [
+            "2026-02-27",
+            "2024-01-25",
+            "2024-06-28",
+            "2026-01-26",
+            "2026-10-12"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": -17852.7199999999,
+          "total_costs": {
+            "commission": 14011.239999999996,
+            "transfer": 467.0299999999996,
+            "stamp": 11698.830000000009,
+            "slippage": 23352.269999999982,
+            "dividend_tax": 2306.2
+          },
+          "gross_dividends": 11531.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 206810.21999999988,
+          "marked_path_return": 1.068102199999999,
+          "maximum_close_drawdown": -0.20744985037602948,
+          "average_marked_stock_fraction": 0.5030318045874078,
+          "fraction_days_with_intraday_position": 0.8347457627118644,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 156177.53999999998,
+              "return": 0.5617753999999997
+            },
+            "2025": {
+              "starting_equity": 156177.53999999998,
+              "ending_equity": 146079.66999999987,
+              "return": -0.0646563519953004
+            },
+            "2026": {
+              "starting_equity": 146079.66999999987,
+              "ending_equity": 206810.21999999988,
+              "return": 0.41573581046561836
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 591
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 197,
+          "sum_realized_pnl": 106810.21999999987,
+          "positive_trade_rate": 0.5177664974619289,
+          "top5_positive_pnl": 79674.76999999997,
+          "top5_positive_pnl_divided_by_total_pnl": 0.7459470638671101,
+          "top5_dates": [
+            "2026-02-27",
+            "2024-09-27",
+            "2024-01-25",
+            "2026-10-12",
+            "2026-11-18"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 27135.449999999895,
+          "total_costs": {
+            "commission": 15919.259999999987,
+            "transfer": 530.6799999999998,
+            "stamp": 13304.249999999993,
+            "slippage": 26532.19,
+            "dividend_tax": 2643.3999999999996
+          },
+          "gross_dividends": 13217.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 0,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 197660.50999999983,
+          "marked_path_return": 0.9766050999999984,
+          "maximum_close_drawdown": -0.3261254425761926,
+          "average_marked_stock_fraction": 0.5645328355119712,
+          "fraction_days_with_intraday_position": 0.9364406779661016,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100439.21,
+              "return": 0.00439210000000001
+            },
+            "2024": {
+              "starting_equity": 100439.21,
+              "ending_equity": 150509.96,
+              "return": 0.49851795927108533
+            },
+            "2025": {
+              "starting_equity": 150509.96,
+              "ending_equity": 157634.56999999986,
+              "return": 0.04733646862971641
+            },
+            "2026": {
+              "starting_equity": 157634.56999999986,
+              "ending_equity": 197660.50999999983,
+              "return": 0.2539160033233827
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 663
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 221,
+          "sum_realized_pnl": 97660.51,
+          "positive_trade_rate": 0.5158371040723982,
+          "top5_positive_pnl": 81097.31000000001,
+          "top5_positive_pnl_divided_by_total_pnl": 0.8304002303489918,
+          "top5_dates": [
+            "2026-02-27",
+            "2024-09-27",
+            "2024-01-25",
+            "2026-10-12",
+            "2026-11-18"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 16563.199999999983,
+          "total_costs": {
+            "commission": 17390.51,
+            "transfer": 579.7600000000006,
+            "stamp": 14529.349999999991,
+            "slippage": 28984.27000000003,
+            "dividend_tax": 2557.6
+          },
+          "gross_dividends": 12788.0,
+          "maximum_holding_calendar_days": 12
+        }
+      },
+      "1": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 179609.69000000003,
+          "marked_path_return": 0.7960969000000002,
+          "maximum_close_drawdown": -0.28701181438032974,
+          "average_marked_stock_fraction": 0.5112796861835086,
+          "fraction_days_with_intraday_position": 0.847457627118644,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 166882.63,
+              "return": 0.6688263000000001
+            },
+            "2025": {
+              "starting_equity": 166882.63,
+              "ending_equity": 167954.7200000001,
+              "return": 0.006424215629871721
+            },
+            "2026": {
+              "starting_equity": 167954.7200000001,
+              "ending_equity": 179609.69000000003,
+              "return": 0.06939352463568715
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 600
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 200,
+          "sum_realized_pnl": 79609.69,
+          "positive_trade_rate": 0.535,
+          "top5_positive_pnl": 59856.69999999998,
+          "top5_positive_pnl_divided_by_total_pnl": 0.7518770642116555,
+          "top5_dates": [
+            "2026-03-02",
+            "2024-01-23",
+            "2026-03-26",
+            "2026-10-13",
+            "2024-04-15"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 19752.99000000002,
+          "total_costs": {
+            "commission": 16656.69,
+            "transfer": 555.3500000000004,
+            "stamp": 13911.789999999992,
+            "slippage": 27761.28,
+            "dividend_tax": 3460.2
+          },
+          "gross_dividends": 17301.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 199618.5899999997,
+          "marked_path_return": 0.9961858999999971,
+          "maximum_close_drawdown": -0.22713693634704302,
+          "average_marked_stock_fraction": 0.48316213055943585,
+          "fraction_days_with_intraday_position": 0.8008474576271186,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 160664.04999999993,
+              "return": 0.6066404999999992
+            },
+            "2025": {
+              "starting_equity": 160664.04999999993,
+              "ending_equity": 159198.3799999997,
+              "return": -0.009122575958966705
+            },
+            "2026": {
+              "starting_equity": 159198.3799999997,
+              "ending_equity": 199618.5899999997,
+              "return": 0.2538983750965309
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 567
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 189,
+          "sum_realized_pnl": 99618.5899999998,
+          "positive_trade_rate": 0.5396825396825397,
+          "top5_positive_pnl": 61300.14,
+          "top5_positive_pnl_divided_by_total_pnl": 0.6153484003337141,
+          "top5_dates": [
+            "2026-03-02",
+            "2024-01-23",
+            "2026-10-13",
+            "2026-10-29",
+            "2026-03-26"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 38318.44999999979,
+          "total_costs": {
+            "commission": 15717.410000000013,
+            "transfer": 523.8699999999999,
+            "stamp": 13133.16,
+            "slippage": 26195.770000000004,
+            "dividend_tax": 3513.2
+          },
+          "gross_dividends": 17566.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 1,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 198661.77000000005,
+          "marked_path_return": 0.9866177000000005,
+          "maximum_close_drawdown": -0.2864168718545924,
+          "average_marked_stock_fraction": 0.5725937441289067,
+          "fraction_days_with_intraday_position": 0.9491525423728814,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100581.55,
+              "return": 0.0058154999999999735
+            },
+            "2024": {
+              "starting_equity": 100581.55,
+              "ending_equity": 157983.75999999995,
+              "return": 0.5707031756818219
+            },
+            "2025": {
+              "starting_equity": 157983.75999999995,
+              "ending_equity": 169628.14999999997,
+              "return": 0.07370624676865534
+            },
+            "2026": {
+              "starting_equity": 169628.14999999997,
+              "ending_equity": 198661.77000000005,
+              "return": 0.17116038817849577
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 672
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 224,
+          "sum_realized_pnl": 98661.77,
+          "positive_trade_rate": 0.5446428571428571,
+          "top5_positive_pnl": 65297.06000000004,
+          "top5_positive_pnl_divided_by_total_pnl": 0.6618273724462883,
+          "top5_dates": [
+            "2026-03-02",
+            "2026-07-16",
+            "2024-01-23",
+            "2026-10-13",
+            "2026-10-29"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 33364.70999999996,
+          "total_costs": {
+            "commission": 18571.739999999998,
+            "transfer": 619.1099999999999,
+            "stamp": 15514.03999999999,
+            "slippage": 30952.94000000001,
+            "dividend_tax": 3519.4
+          },
+          "gross_dividends": 17597.0,
+          "maximum_holding_calendar_days": 12
+        }
+      },
+      "2": {
+        "controls": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 211883.7600000001,
+          "marked_path_return": 1.1188376000000009,
+          "maximum_close_drawdown": -0.225120221229404,
+          "average_marked_stock_fraction": 0.49550770764909696,
+          "fraction_days_with_intraday_position": 0.8220338983050848,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 158186.11000000004,
+              "return": 0.5818611000000005
+            },
+            "2025": {
+              "starting_equity": 158186.11000000004,
+              "ending_equity": 165548.47000000012,
+              "return": 0.04654239237566471
+            },
+            "2026": {
+              "starting_equity": 165548.47000000012,
+              "ending_equity": 211883.7600000001,
+              "return": 0.2798895695019106
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 582
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 194,
+          "sum_realized_pnl": 111883.76000000002,
+          "positive_trade_rate": 0.5463917525773195,
+          "top5_positive_pnl": 66348.29999999997,
+          "top5_positive_pnl_divided_by_total_pnl": 0.5930109964127052,
+          "top5_dates": [
+            "2024-01-24",
+            "2026-02-26",
+            "2026-10-22",
+            "2024-12-23",
+            "2026-07-17"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 45535.46000000005,
+          "total_costs": {
+            "commission": 16685.100000000006,
+            "transfer": 556.1399999999995,
+            "stamp": 13945.010000000004,
+            "slippage": 27808.58999999998,
+            "dividend_tax": 2034.4
+          },
+          "gross_dividends": 10172.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "augmented": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": false,
+          "buy_hold": false,
+          "model": "augmented",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 216090.32000000012,
+          "marked_path_return": 1.1609032000000012,
+          "maximum_close_drawdown": -0.24240912047490826,
+          "average_marked_stock_fraction": 0.4852223734112255,
+          "fraction_days_with_intraday_position": 0.8050847457627118,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 100000.0,
+              "return": 0.0
+            },
+            "2024": {
+              "starting_equity": 100000.0,
+              "ending_equity": 171732.87,
+              "return": 0.7173286999999999
+            },
+            "2025": {
+              "starting_equity": 171732.87,
+              "ending_equity": 169195.69000000012,
+              "return": -0.014773991723307733
+            },
+            "2026": {
+              "starting_equity": 169195.69000000012,
+              "ending_equity": 216090.32000000012,
+              "return": 0.2771620837386577
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 570
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 190,
+          "sum_realized_pnl": 116090.32000000014,
+          "positive_trade_rate": 0.531578947368421,
+          "top5_positive_pnl": 69716.71999999999,
+          "top5_positive_pnl_divided_by_total_pnl": 0.6005386151058926,
+          "top5_dates": [
+            "2024-01-24",
+            "2026-02-26",
+            "2026-10-22",
+            "2024-09-26",
+            "2024-12-23"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 46373.60000000015,
+          "total_costs": {
+            "commission": 16829.31,
+            "transfer": 560.9799999999997,
+            "stamp": 14066.360000000002,
+            "slippage": 28049.030000000002,
+            "dividend_tax": 2086.0
+          },
+          "gross_dividends": 10430.0,
+          "maximum_holding_calendar_days": 12
+        },
+        "always": {
+          "initial_cash_assumption": 100000.0,
+          "horizon": 2,
+          "slippage_each_side_assumption": 0.0005,
+          "barrier_assumption": "conservative",
+          "share_sizing": "preopen_limit_budget",
+          "phase": 2,
+          "always_buy": true,
+          "buy_hold": false,
+          "model": "controls",
+          "first_date": "2023-12-26",
+          "last_date": "2026-11-30",
+          "terminal_equity": 255266.26000000013,
+          "marked_path_return": 1.5526626000000014,
+          "maximum_close_drawdown": -0.22831649185261926,
+          "average_marked_stock_fraction": 0.5542537586186499,
+          "fraction_days_with_intraday_position": 0.9194915254237288,
+          "yearly": {
+            "2023": {
+              "starting_equity": 100000.0,
+              "ending_equity": 99037.64,
+              "return": -0.009623599999999954
+            },
+            "2024": {
+              "starting_equity": 99037.64,
+              "ending_equity": 175939.75,
+              "return": 0.7764937654007102
+            },
+            "2025": {
+              "starting_equity": 175939.75,
+              "ending_equity": 193957.25,
+              "return": 0.10240721610665005
+            },
+            "2026": {
+              "starting_equity": 193957.25,
+              "ending_equity": 255266.26000000013,
+              "return": 0.31609547980289543
+            }
+          },
+          "flags": {
+            "days_with_intraday_position": 651,
+            "assume_no_fill_at_upper_limit_open": 1
+          },
+          "open_position_at_cutoff": null,
+          "evidence": "conditional raw daily-price cash ledger, not verified auction execution or live performance",
+          "n_trades": 217,
+          "sum_realized_pnl": 155266.26000000013,
+          "positive_trade_rate": 0.543778801843318,
+          "top5_positive_pnl": 73893.23000000003,
+          "top5_positive_pnl_divided_by_total_pnl": 0.4759129897248763,
+          "top5_dates": [
+            "2024-01-24",
+            "2026-02-26",
+            "2026-10-22",
+            "2024-09-26",
+            "2026-07-17"
+          ],
+          "frozen_trade_list_pnl_excluding_original_top5": 81373.0300000001,
+          "total_costs": {
+            "commission": 20924.569999999996,
+            "transfer": 697.5900000000006,
+            "stamp": 17492.219999999998,
+            "slippage": 34874.35999999999,
+            "dividend_tax": 2248.0
+          },
+          "gross_dividends": 11240.0,
+          "maximum_holding_calendar_days": 12
+        }
+      }
+    }
+  }
+}

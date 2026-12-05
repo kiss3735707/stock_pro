@@ -1,0 +1,215 @@
+{
+  "status": "passed",
+  "scope": "本次整理的源文件保全、数值与原生结构核对；不刷新市场数据、不重跑完整交易引擎",
+  "original_file_hashes": 156,
+  "source_bytes": 74348629,
+  "prediction_score_checks": [
+    {
+      "pair": "gold_chifeng",
+      "horizon": 1,
+      "rows": 638,
+      "passed": true
+    },
+    {
+      "pair": "gold_chifeng",
+      "horizon": 2,
+      "rows": 637,
+      "passed": true
+    },
+    {
+      "pair": "gold_chifeng",
+      "horizon": 3,
+      "rows": 636,
+      "passed": true
+    },
+    {
+      "pair": "brent_petrochina",
+      "horizon": 1,
+      "rows": 662,
+      "passed": true
+    },
+    {
+      "pair": "brent_petrochina",
+      "horizon": 2,
+      "rows": 662,
+      "passed": true
+    },
+    {
+      "pair": "brent_petrochina",
+      "horizon": 3,
+      "rows": 661,
+      "passed": true
+    },
+    {
+      "pair": "wti_petrochina",
+      "horizon": 1,
+      "rows": 662,
+      "passed": true
+    },
+    {
+      "pair": "wti_petrochina",
+      "horizon": 2,
+      "rows": 662,
+      "passed": true
+    },
+    {
+      "pair": "wti_petrochina",
+      "horizon": 3,
+      "rows": 661,
+      "passed": true
+    }
+  ],
+  "equal_capital_slot_checks": [
+    {
+      "pair": "gold_chifeng",
+      "phase": "0",
+      "slots": 213,
+      "passed": true
+    },
+    {
+      "pair": "gold_chifeng",
+      "phase": "1",
+      "slots": 217,
+      "passed": true
+    },
+    {
+      "pair": "gold_chifeng",
+      "phase": "2",
+      "slots": 210,
+      "passed": true
+    },
+    {
+      "pair": "brent_petrochina",
+      "phase": "0",
+      "slots": 221,
+      "passed": true
+    },
+    {
+      "pair": "brent_petrochina",
+      "phase": "1",
+      "slots": 224,
+      "passed": true
+    },
+    {
+      "pair": "brent_petrochina",
+      "phase": "2",
+      "slots": 218,
+      "passed": true
+    },
+    {
+      "pair": "wti_petrochina",
+      "phase": "0",
+      "slots": 221,
+      "passed": true
+    },
+    {
+      "pair": "wti_petrochina",
+      "phase": "1",
+      "slots": 224,
+      "passed": true
+    },
+    {
+      "pair": "wti_petrochina",
+      "phase": "2",
+      "slots": 218,
+      "passed": true
+    }
+  ],
+  "independent_frozen_models": [
+    {
+      "model": "gold_chifeng/h1/controls",
+      "n": 1125,
+      "independent_coefficient_error": 1.0842021724855044e-17
+    },
+    {
+      "model": "gold_chifeng/h1/augmented",
+      "n": 1125,
+      "independent_coefficient_error": 1.3877787807814457e-17
+    },
+    {
+      "model": "gold_chifeng/h2/controls",
+      "n": 1124,
+      "independent_coefficient_error": 8.673617379884035e-18
+    },
+    {
+      "model": "gold_chifeng/h2/augmented",
+      "n": 1124,
+      "independent_coefficient_error": 1.0408340855860843e-17
+    },
+    {
+      "model": "gold_chifeng/h3/controls",
+      "n": 1123,
+      "independent_coefficient_error": 1.0408340855860843e-17
+    },
+    {
+      "model": "gold_chifeng/h3/augmented",
+      "n": 1123,
+      "independent_coefficient_error": 2.2985086056692694e-17
+    },
+    {
+      "model": "brent_petrochina/h1/controls",
+      "n": 1149,
+      "independent_coefficient_error": 6.071532165918825e-18
+    },
+    {
+      "model": "brent_petrochina/h1/augmented",
+      "n": 1149,
+      "independent_coefficient_error": 6.071532165918825e-18
+    },
+    {
+      "model": "brent_petrochina/h2/controls",
+      "n": 1149,
+      "independent_coefficient_error": 7.37257477290143e-18
+    },
+    {
+      "model": "brent_petrochina/h2/augmented",
+      "n": 1149,
+      "independent_coefficient_error": 1.0408340855860843e-17
+    },
+    {
+      "model": "brent_petrochina/h3/controls",
+      "n": 1148,
+      "independent_coefficient_error": 2.6020852139652106e-18
+    },
+    {
+      "model": "brent_petrochina/h3/augmented",
+      "n": 1148,
+      "independent_coefficient_error": 3.686287386450715e-18
+    },
+    {
+      "model": "wti_petrochina/h1/controls",
+      "n": 1148,
+      "independent_coefficient_error": 6.938893903907228e-18
+    },
+    {
+      "model": "wti_petrochina/h1/augmented",
+      "n": 1148,
+      "independent_coefficient_error": 7.806255641895632e-18
+    },
+    {
+      "model": "wti_petrochina/h2/controls",
+      "n": 1148,
+      "independent_coefficient_error": 3.469446951953614e-18
+    },
+    {
+      "model": "wti_petrochina/h2/augmented",
+      "n": 1148,
+      "independent_coefficient_error": 5.204170427930421e-18
+    },
+    {
+      "model": "wti_petrochina/h3/controls",
+      "n": 1147,
+      "independent_coefficient_error": 4.119968255444917e-18
+    },
+    {
+      "model": "wti_petrochina/h3/augmented",
+      "n": 1147,
+      "independent_coefficient_error": 4.553649124439119e-18
+    }
+  ],
+  "native_equations": 33,
+  "native_tables": 24,
+  "glossary_entries": 68,
+  "formal_prediction_days": 0,
+  "main_characters": 35685
+}

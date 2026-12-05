@@ -1,0 +1,138 @@
+{
+  "automation_id": "12-4-08-50",
+  "status": "failed_invalid_empty_prediction_publication",
+  "valid_formal_sample": false,
+  "failure_reason": "Three commodity responses each contain two timestamps mapping to 2026-12-03 in America/New_York; frozen parser rejects duplicate daily labels. Frozen publisher nonetheless emitted an empty record and receipt.",
+  "target_date": "2026-12-04",
+  "version": "v1_20261202",
+  "started_at_beijing": "2026-12-04T08:51:19.250193+08:00",
+  "completed_at_beijing": "2026-12-04T08:51:20.778792+08:00",
+  "sources_passed": 8,
+  "sources_required": 8,
+  "prediction_rows": 0,
+  "required_prediction_rows": 9,
+  "skipped_pairs": [
+    {
+      "pair": "gold_chifeng",
+      "reason": "ValueError: Duplicate Yahoo daily label",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "brent_petrochina",
+      "reason": "ValueError: Duplicate Yahoo daily label",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "wti_petrochina",
+      "reason": "ValueError: Duplicate Yahoo daily label",
+      "both_models_skipped": true
+    }
+  ],
+  "duplicate_daily_labels": [
+    {
+      "symbol": "GC=F",
+      "date": "2026-12-03",
+      "rows": [
+        {
+          "index": 63,
+          "unix_timestamp": 1796274000,
+          "exchange_time": "2026-12-03T00:00:00-05:00",
+          "ohlcv": {
+            "high": 3766.300048828125,
+            "close": null,
+            "low": 3750.89990234375,
+            "volume": 4191,
+            "open": 3759.10009765625
+          }
+        },
+        {
+          "index": 64,
+          "unix_timestamp": 1796344872,
+          "exchange_time": "2026-12-03T19:41:12-05:00",
+          "ohlcv": {
+            "high": 3766.300048828125,
+            "close": 3760.10009765625,
+            "low": 3750.89990234375,
+            "volume": 4191,
+            "open": 3759.10009765625
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "BZ=F",
+      "date": "2026-12-03",
+      "rows": [
+        {
+          "index": 63,
+          "unix_timestamp": 1796274000,
+          "exchange_time": "2026-12-03T00:00:00-05:00",
+          "ohlcv": {
+            "high": 90.22000122070312,
+            "open": 90.1500015258789,
+            "volume": 23,
+            "low": 90.1500015258789,
+            "close": null
+          }
+        },
+        {
+          "index": 64,
+          "unix_timestamp": 1796344505,
+          "exchange_time": "2026-12-03T19:35:05-05:00",
+          "ohlcv": {
+            "high": 90.22000122070312,
+            "open": 90.1500015258789,
+            "volume": 23,
+            "low": 90.1500015258789,
+            "close": 90.18000030517578
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "CL=F",
+      "date": "2026-12-03",
+      "rows": [
+        {
+          "index": 63,
+          "unix_timestamp": 1796274000,
+          "exchange_time": "2026-12-03T00:00:00-05:00",
+          "ohlcv": {
+            "open": 84.38999938964844,
+            "low": 84.31999969482422,
+            "volume": 1392,
+            "close": null,
+            "high": 84.58000183105469
+          }
+        },
+        {
+          "index": 64,
+          "unix_timestamp": 1796344875,
+          "exchange_time": "2026-12-03T19:41:15-05:00",
+          "ohlcv": {
+            "open": 84.38999938964844,
+            "low": 84.31999969482422,
+            "volume": 1392,
+            "close": 84.36000061035156,
+            "high": 84.58000183105469
+          }
+        }
+      ]
+    }
+  ],
+  "max_http_clock_skew_seconds": 0.959093,
+  "formal_record_and_receipt_exist": true,
+  "formal_record_and_receipt_hash_verified": true,
+  "formal_record_sha256": "f00bb056f8a07fd5be4d6d69400302d82dfaf79782beb3d3609dca16bf91a345",
+  "publication_receipt_sha256": "4624fe9ff24d2b5877e4a9ded4a7ee221655c1746c31c99689d2b8c12876ebc5",
+  "frozen_manifest_sha256": "16a1a03de2cbc26a869ae81015f6dd4366c0d9ef738fc73f91d7adbff4c21212",
+  "frozen_files_unchanged": true,
+  "actual_orders": 0,
+  "retries": 0,
+  "retroactive_predictions_generated": false,
+  "formal_sample_decision": "EXCLUDE: no forecasts; formal file presence and formally_published flag are insufficient. Preserve original files unchanged as failure evidence.",
+  "remaining_code_defect": "Frozen publish() lacks completeness gate. Fix requires a separate explicit version; original runtime was not edited.",
+  "timing_interpretation": "Duplicate rows observed, not an authenticated mapping of trading sessions or final settlement. Do not automatically select the last row.",
+  "run_directory": "/Volumes/SSD - Data/素材/投资研究/黄金原油事件研究_20261130/前瞻模拟_v1_20261202/盘前运行/20261204T005119250193Z",
+  "audit_created_at_utc": "2026-12-04T00:52:30.812711+00:00"
+}

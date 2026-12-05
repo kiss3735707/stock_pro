@@ -1,0 +1,213 @@
+{
+  "diagnostic": "/workspace/tencent_501_concurrency_diag/diagnostic.json",
+  "started_at_beijing": "2026-12-03T21:41:50.311868+08:00",
+  "completed_at_beijing": "2026-12-03T21:42:29.443372+08:00",
+  "request_count": 12,
+  "summary": {
+    "overall": {
+      "200": 12,
+      "501": 0,
+      "other": 0,
+      "total": 12
+    },
+    "by_mode": {
+      "serial": {
+        "200": 6,
+        "501": 0,
+        "other": 0,
+        "total": 6
+      },
+      "concurrent": {
+        "200": 6,
+        "501": 0,
+        "other": 0,
+        "total": 6
+      }
+    },
+    "by_symbol": {
+      "sh600988": {
+        "200": 4,
+        "501": 0,
+        "other": 0,
+        "total": 4
+      },
+      "sh601857": {
+        "200": 4,
+        "501": 0,
+        "other": 0,
+        "total": 4
+      },
+      "sh000300": {
+        "200": 4,
+        "501": 0,
+        "other": 0,
+        "total": 4
+      }
+    },
+    "by_round": {
+      "1": {
+        "200": 6,
+        "501": 0,
+        "other": 0,
+        "total": 6
+      },
+      "2": {
+        "200": 6,
+        "501": 0,
+        "other": 0,
+        "total": 6
+      }
+    },
+    "by_group": [
+      {
+        "round": 1,
+        "group_index": 1,
+        "mode": "serial",
+        "statuses": [
+          200,
+          200,
+          200
+        ],
+        "all_200": true,
+        "any_501": false
+      },
+      {
+        "round": 1,
+        "group_index": 2,
+        "mode": "concurrent",
+        "statuses": [
+          200,
+          200,
+          200
+        ],
+        "all_200": true,
+        "any_501": false
+      },
+      {
+        "round": 2,
+        "group_index": 3,
+        "mode": "concurrent",
+        "statuses": [
+          200,
+          200,
+          200
+        ],
+        "all_200": true,
+        "any_501": false
+      },
+      {
+        "round": 2,
+        "group_index": 4,
+        "mode": "serial",
+        "statuses": [
+          200,
+          200,
+          200
+        ],
+        "all_200": true,
+        "any_501": false
+      }
+    ],
+    "serial_all_200_while_concurrent_had_501": false,
+    "concurrent_all_200_while_serial_had_501": false,
+    "note": "This diagnostic only screens timing/concurrency clues. It does not prove long-term reliability, does not certify preopen availability, and a later success must not be treated as overwriting an earlier failure. All 12 results are retained."
+  },
+  "per_request": [
+    {
+      "seq": 1,
+      "round": 1,
+      "mode": "serial",
+      "symbol": "sh600988",
+      "status": 200,
+      "classification": "json_daily_ok"
+    },
+    {
+      "seq": 2,
+      "round": 1,
+      "mode": "serial",
+      "symbol": "sh601857",
+      "status": 200,
+      "classification": "json_daily_ok"
+    },
+    {
+      "seq": 3,
+      "round": 1,
+      "mode": "serial",
+      "symbol": "sh000300",
+      "status": 200,
+      "classification": "json_daily_ok"
+    },
+    {
+      "seq": 4,
+      "round": 1,
+      "mode": "concurrent",
+      "symbol": "sh600988",
+      "status": 200,
+      "classification": "json_daily_ok"
+    },
+    {
+      "seq": 5,
+      "round": 1,
+      "mode": "concurrent",
+      "symbol": "sh601857",
+      "status": 200,
+      "classification": "json_daily_ok"
+    },
+    {
+      "seq": 6,
+      "round": 1,
+      "mode": "concurrent",
+      "symbol": "sh000300",
+      "status": 200,
+      "classification": "json_daily_ok"
+    },
+    {
+      "seq": 7,
+      "round": 2,
+      "mode": "concurrent",
+      "symbol": "sh600988",
+      "status": 200,
+      "classification": "json_daily_ok"
+    },
+    {
+      "seq": 8,
+      "round": 2,
+      "mode": "concurrent",
+      "symbol": "sh601857",
+      "status": 200,
+      "classification": "json_daily_ok"
+    },
+    {
+      "seq": 9,
+      "round": 2,
+      "mode": "concurrent",
+      "symbol": "sh000300",
+      "status": 200,
+      "classification": "json_daily_ok"
+    },
+    {
+      "seq": 10,
+      "round": 2,
+      "mode": "serial",
+      "symbol": "sh600988",
+      "status": 200,
+      "classification": "json_daily_ok"
+    },
+    {
+      "seq": 11,
+      "round": 2,
+      "mode": "serial",
+      "symbol": "sh601857",
+      "status": 200,
+      "classification": "json_daily_ok"
+    },
+    {
+      "seq": 12,
+      "round": 2,
+      "mode": "serial",
+      "symbol": "sh000300",
+      "status": 200,
+      "classification": "json_daily_ok"
+    }
+  ]
+}

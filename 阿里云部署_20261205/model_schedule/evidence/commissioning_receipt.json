@@ -1,0 +1,59 @@
+{
+  "status": "scheduled_first_live_trading_day_acceptance_pending",
+  "commissioned_at_utc": "2026-12-04T19:00:35.672814+00:00",
+  "first_formal_date": "2026-12-07",
+  "schedule_beijing": "Trading days 08:50; weekday timer with exchange-calendar gate",
+  "timer_active": "active",
+  "timer_enabled": "enabled",
+  "timer_properties": "TimersCalendar={ OnCalendar=Mon..Fri *-*-* 08:50:00 Asia/Shanghai ; next_elapse=Mon 2026-12-07 08:50:00 CST }\nNextElapseUSecRealtime=Mon 2026-12-07 08:50:00 CST\nPersistent=no",
+  "mail_timer_active": "active",
+  "mail_schedule_beijing": "Daily 09:12",
+  "deployment_config": {
+    "deployment_id": "gold_oil_paper_safety_v1_2_20261205",
+    "timezone": "Asia/Shanghai",
+    "cloud_preopen_enabled": true,
+    "first_formal_date": "2026-12-07",
+    "local_schedule_disabled_verified": true,
+    "phase": "cloud_preopen_scheduled_pending_first_trading_day_acceptance",
+    "actual_orders_enabled": false
+  },
+  "original_config_sha256": "57d88a9723a18e8a375431dd5198c27d78cbe548c5b71d8d9da945e0172d22a3",
+  "current_config_sha256": "2a81d654839689b9836a6e5224a8dfce4ef7012b5a1b01f1076c905983b5fd02",
+  "immutable_files_checked_before": 107,
+  "immutable_files_checked_after": 107,
+  "cloud_offline_tests_passed": 63,
+  "dispatch_tests_passed": 8,
+  "mail_tests_passed": 12,
+  "real_clock_weekend_service_test": {
+    "date": "2026-12-05",
+    "started_at_utc": "2026-12-04T19:00:34.848662+00:00",
+    "status": "skipped_nontrading_day",
+    "collection_invocations": 0,
+    "actual_orders": 0,
+    "protected_files_checked": 107,
+    "config_sha256": "2a81d654839689b9836a6e5224a8dfce4ef7012b5a1b01f1076c905983b5fd02",
+    "completed_at_utc": "2026-12-04T19:00:34.966683+00:00"
+  },
+  "mail_preview": {
+    "date": "2026-12-05",
+    "headline": "休市日，无正式预测",
+    "prediction_rows": 0,
+    "formal_verified": false,
+    "run_count": 5
+  },
+  "formal_records_after_setup": 0,
+  "publication_receipts_after_setup": 0,
+  "new_live_market_requests_during_cutover": 0,
+  "first_full_preopen_acceptance_completed": false,
+  "local_handover_audit": {
+    "checked_at_utc": "2026-12-04T18:55:24.171242+00:00",
+    "codex_automation_files_checked": 0,
+    "matching_automations": [],
+    "matching_launch_agents_or_daemons": [],
+    "crontab_elevated_check": "no crontab for hd",
+    "local_schedule_disabled_verified": true,
+    "scope": "Current Mac user crontab, Codex automations and launch plist definitions; no independent access to former Grok runtime."
+  },
+  "scheduler_script_sha256": "467f99a1b1557bedd291cdd61d4a3b2ce440ed206a8080db74ebacff7628afdf",
+  "mail_script_sha256": "c4555c8a9e3b13910fc2215becc4ec952853697a0a0b7c63b54045ecf66eb65f"
+}
