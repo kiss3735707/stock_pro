@@ -1,0 +1,24 @@
+[Unit]
+Description=Daily gold oil research email report (read only)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/gold_oil_paper/releases/v1_3_20261207/gold_oil_paper_v1_3/.venv/bin/python /opt/gold_oil_mail/daily_mail.py send
+TimeoutStartSec=120
+UMask=0077
+NoNewPrivileges=true
+CapabilityBoundingSet=
+PrivateTmp=true
+PrivateDevices=true
+ProtectHome=true
+ProtectSystem=strict
+ReadOnlyPaths=/opt/gold_oil_paper
+ReadWritePaths=/var/lib/gold-oil-mail
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+MemoryMax=256M

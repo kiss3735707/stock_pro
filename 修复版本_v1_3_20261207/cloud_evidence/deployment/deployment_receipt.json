@@ -1,0 +1,37 @@
+{
+  "status": "v1_3_deployed_saved_input_replay_complete",
+  "deployed_at_utc": "2026-12-07T12:53:46.253772+00:00",
+  "application": "/opt/gold_oil_paper/releases/v1_3_20261207/gold_oil_paper_v1_3",
+  "previous_application": "/opt/gold_oil_paper/releases/v1_2_20261205/gold_oil_paper_v1_2",
+  "protected_files": 151,
+  "old_protected_files_unchanged": 107,
+  "cloud_tests_passed": 77,
+  "schedule_tests_passed": 8,
+  "mail_tests_passed": 12,
+  "new_offline_replay": {
+    "status": "repair_replay_complete_excluded_from_formal_sample",
+    "actual_replayed_at_utc": "2026-12-07T12:53:44.282765+00:00",
+    "record": "/opt/gold_oil_paper/releases/v1_3_20261207/gold_oil_paper_v1_3/修复后离线回放/20261207T125344221443Z/record.json",
+    "report": "/opt/gold_oil_paper/releases/v1_3_20261207/gold_oil_paper_v1_3/修复后离线回放/20261207T125344221443Z/回放结果.md",
+    "prediction_rows": 9,
+    "network_requests": 0,
+    "formal_publication": false,
+    "eligible_for_formal_scoring": false
+  },
+  "original_daily_attempt_marker_unchanged": true,
+  "original_mail_receipt_unchanged": true,
+  "formal_signals_created": 0,
+  "actual_orders": 0,
+  "model_parameters_changed": false,
+  "training_input_changed": false,
+  "first_new_version_live_preopen_acceptance_pending": true,
+  "next_timers": "NEXT                        LEFT LAST                         PASSED UNIT                   ACTIVATES\nTue 2026-12-08 08:50:00 CST  11h Mon 2026-12-07 08:50:00 CST 12h ago gold-oil-preopen.timer gold-oil-preopen.service\nTue 2026-12-08 09:12:00 CST  12h Mon 2026-12-07 09:12:09 CST 11h ago gold-oil-mail.timer    gold-oil-mail.service\n\n2 timers listed.\nPass --all to see loaded but inactive timers, too.\n",
+  "wrapper_hashes": {
+    "/opt/gold_oil_schedule/run_preopen.py": "3e1ecb68a9cdfa8dfd2dfbd7110ec604753ff3dcb89fe0cc9ddde44c58d3245b",
+    "/opt/gold_oil_proxy/bin/run_with_yahoo_proxy.py": "036fb165e7bc29c7ff9ac277ded3098cccb99ec9daff7e991e55ddbc1458bdee",
+    "/opt/gold_oil_mail/daily_mail.py": "30fcd5d4a6ed30752a86039413806898d40766cf07256cbd768ed4e75af3fe7c",
+    "/opt/gold_oil_mail/test_daily_mail.py": "fde82b5dbcb01c60d29bfe674dc81e1fc50624439b419cc2aee01058c62161e2",
+    "/etc/systemd/system/gold-oil-preopen.service": "7ae4714fb86eebc3ce292a263489b3e6b9eb6394b90f7a8858e04078dbaf0190",
+    "/etc/systemd/system/gold-oil-mail.service": "5836ac2bc8b7258d4462f302b477526de7760cc01223fdb9e4663f7a3f4aa5ad"
+  }
+}

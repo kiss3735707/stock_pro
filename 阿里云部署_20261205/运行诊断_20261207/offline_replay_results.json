@@ -1,0 +1,107 @@
+{
+  "purpose": "offline_root_cause_investigation_only",
+  "target_date": "2026-12-07",
+  "saved_raw_hashes_verified": 8,
+  "network_requests": 0,
+  "formal_publication": false,
+  "production_files_changed": false,
+  "original_parser_results": {
+    "gold_chifeng": {
+      "error": "Noncanonical commodity daily timestamp:2026-12-06T19:40:00-05:00",
+      "type": "ValueError"
+    },
+    "brent_petrochina": {
+      "error": "Noncanonical commodity daily timestamp:2026-12-06T19:38:51-05:00",
+      "type": "ValueError"
+    },
+    "wti_petrochina": {
+      "error": "Noncanonical commodity daily timestamp:2026-12-06T19:39:43-05:00",
+      "type": "ValueError"
+    }
+  },
+  "tail_exclusion_hypothesis": {
+    "gold_chifeng": {
+      "all_other_feature_checks_passed": true,
+      "stock_history_session_count": 26,
+      "previous_stock_session": "2026-12-04",
+      "commodity": {
+        "new_bar_count": 1,
+        "last_bar_label": "2026-12-04",
+        "new_return_denominator_date": "2026-12-03",
+        "lag5_denominator_date": "2026-11-27",
+        "all_required_price_dates": [
+          "2026-11-27",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "excluded_dates": [],
+        "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+        "final_settlement_certified": false,
+        "daily_bar_selection": {
+          "policy": "strict_daily_bar_no_quote_fill_v1_2",
+          "excluded_appended_quotes": [],
+          "unresolved_duplicates": [],
+          "final_settlement_certified": false
+        }
+      },
+      "all_model_outputs_finite_and_probabilities_valid": true,
+      "note": "Diagnostic values are deliberately not presented as a retroactive trading signal."
+    },
+    "brent_petrochina": {
+      "all_other_feature_checks_passed": true,
+      "stock_history_session_count": 26,
+      "previous_stock_session": "2026-12-04",
+      "commodity": {
+        "new_bar_count": 1,
+        "last_bar_label": "2026-12-04",
+        "new_return_denominator_date": "2026-12-03",
+        "lag5_denominator_date": "2026-11-27",
+        "all_required_price_dates": [
+          "2026-11-27",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "excluded_dates": [],
+        "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+        "final_settlement_certified": false,
+        "daily_bar_selection": {
+          "policy": "strict_daily_bar_no_quote_fill_v1_2",
+          "excluded_appended_quotes": [],
+          "unresolved_duplicates": [],
+          "final_settlement_certified": false
+        }
+      },
+      "all_model_outputs_finite_and_probabilities_valid": true,
+      "note": "Diagnostic values are deliberately not presented as a retroactive trading signal."
+    },
+    "wti_petrochina": {
+      "all_other_feature_checks_passed": true,
+      "stock_history_session_count": 26,
+      "previous_stock_session": "2026-12-04",
+      "commodity": {
+        "new_bar_count": 1,
+        "last_bar_label": "2026-12-04",
+        "new_return_denominator_date": "2026-12-03",
+        "lag5_denominator_date": "2026-11-27",
+        "all_required_price_dates": [
+          "2026-11-27",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "excluded_dates": [],
+        "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+        "final_settlement_certified": false,
+        "daily_bar_selection": {
+          "policy": "strict_daily_bar_no_quote_fill_v1_2",
+          "excluded_appended_quotes": [],
+          "unresolved_duplicates": [],
+          "final_settlement_certified": false
+        }
+      },
+      "all_model_outputs_finite_and_probabilities_valid": true,
+      "note": "Diagnostic values are deliberately not presented as a retroactive trading signal."
+    }
+  },
+  "diagnostic_pair_horizon_rows": 9,
+  "warning": "Not a formal forecast. An in-memory exclusion tests the cause; no frozen production contract is changed."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "repair_replay_complete_excluded_from_formal_sample",
+  "actual_replayed_at_utc": "2026-12-07T12:53:44.282765+00:00",
+  "record": "/opt/gold_oil_paper/releases/v1_3_20261207/gold_oil_paper_v1_3/修复后离线回放/20261207T125344221443Z/record.json",
+  "report": "/opt/gold_oil_paper/releases/v1_3_20261207/gold_oil_paper_v1_3/修复后离线回放/20261207T125344221443Z/回放结果.md",
+  "prediction_rows": 9,
+  "network_requests": 0,
+  "formal_publication": false,
+  "eligible_for_formal_scoring": false
+}

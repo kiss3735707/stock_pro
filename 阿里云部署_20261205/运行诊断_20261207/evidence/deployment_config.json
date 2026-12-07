@@ -1,0 +1,9 @@
+{
+  "deployment_id": "gold_oil_paper_safety_v1_2_20261205",
+  "timezone": "Asia/Shanghai",
+  "cloud_preopen_enabled": true,
+  "first_formal_date": "2026-12-07",
+  "local_schedule_disabled_verified": true,
+  "phase": "cloud_preopen_scheduled_pending_first_trading_day_acceptance",
+  "actual_orders_enabled": false
+}

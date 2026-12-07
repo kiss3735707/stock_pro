@@ -1,0 +1,104 @@
+{
+  "mode": "check",
+  "started_at_utc": "2026-12-07T12:53:42.247650+00:00",
+  "actual_beijing_date": "2026-12-07",
+  "deployment_id": "gold_oil_paper_parser_v1_3_20261207",
+  "config_sha256": "302da2767a59664b233a620fb8b3afcc2a5f12ef0f5f9ebe3bdc97ab59c35732",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "status": "offline_acceptance_passed",
+  "actual_orders": 0,
+  "offline_acceptance": {
+    "status": "passed",
+    "checked_at_utc": "2026-12-07T12:53:43.908881+00:00",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "bundle": "冻结版本/20261207T124952834958Z_parser_v1_3",
+    "manifest_sha256": "93ac38f4392b556f32f5b045f3adb9cd4b1d77c34e8ae11c4a4c2d01f6311b72",
+    "immutable_distribution_files_checked": 151,
+    "frozen_models_checked": 18,
+    "independent_ridge_max_error": 1.3010426069826053e-17,
+    "replay_pair_horizon_rows": 9,
+    "replay_max_feature_error": 0.0,
+    "replay_max_return_error": 1.734723475976807e-18,
+    "replay_max_probability_error": 5.551115123125783e-17,
+    "boundary_tests_passed": 77,
+    "dec4_failure_replay": {
+      "gold_chifeng": {
+        "outcome": "blocked_missing_canonical_daily_close",
+        "error": "Missing or invalid commodity close inside eligible history",
+        "diagnostics": {
+          "commodity_daily_parse": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [
+              {
+                "date": "2026-12-03",
+                "kept_daily_index": 63,
+                "excluded_quote_index": 64,
+                "daily_timestamp": 1796274000,
+                "quote_timestamp": 1796344872,
+                "daily_close": null,
+                "excluded_quote_close": 3760.10009765625,
+                "reason": "Appended non-midnight quote cannot fill a missing daily close"
+              }
+            ],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        }
+      },
+      "brent_petrochina": {
+        "outcome": "blocked_missing_canonical_daily_close",
+        "error": "Missing or invalid commodity close inside eligible history",
+        "diagnostics": {
+          "commodity_daily_parse": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [
+              {
+                "date": "2026-12-03",
+                "kept_daily_index": 63,
+                "excluded_quote_index": 64,
+                "daily_timestamp": 1796274000,
+                "quote_timestamp": 1796344505,
+                "daily_close": null,
+                "excluded_quote_close": 90.18000030517578,
+                "reason": "Appended non-midnight quote cannot fill a missing daily close"
+              }
+            ],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        }
+      },
+      "wti_petrochina": {
+        "outcome": "blocked_missing_canonical_daily_close",
+        "error": "Missing or invalid commodity close inside eligible history",
+        "diagnostics": {
+          "commodity_daily_parse": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [
+              {
+                "date": "2026-12-03",
+                "kept_daily_index": 63,
+                "excluded_quote_index": 64,
+                "daily_timestamp": 1796274000,
+                "quote_timestamp": 1796344875,
+                "daily_close": null,
+                "excluded_quote_close": 84.36000061035156,
+                "reason": "Appended non-midnight quote cannot fill a missing daily close"
+              }
+            ],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        }
+      }
+    },
+    "network_requests": 0,
+    "new_formal_records": 0,
+    "scope": "offline only; target-cloud network, scheduling and receipt times are not certified"
+  },
+  "stdout": "",
+  "completed_at_utc": "2026-12-07T12:53:43.920135+00:00",
+  "cloud_log": "/opt/gold_oil_paper/releases/v1_3_20261207/gold_oil_paper_v1_3/cloud_logs/20261207T125342247650Z.json"
+}

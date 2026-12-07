@@ -9,5 +9,35 @@
   "first_live_trading_day_acceptance_pending": true,
   "immutable_files_checked": 107,
   "evidence_sha256": "4663a48ccf3d128b04371e815adb04a943dc524e6dd8b4eb0c276c9efe5752b3",
-  "commissioned_at_utc": "2026-12-04T19:00:35.672814+00:00"
+  "commissioned_at_utc": "2026-12-04T19:00:35.672814+00:00",
+  "latest_observed_run": {
+    "date": "2026-12-07",
+    "scheduled_trigger_beijing": "2026-12-07 08:50:00",
+    "status": "formal_not_published",
+    "source_success_count": 8,
+    "source_count": 8,
+    "prediction_rows": 0,
+    "root_cause": "Noncanonical commodity daily timestamp in appended current quote; V1.2 parser rejects all three commodity payloads",
+    "mail_submission_status": "smtp_server_accepted_inbox_delivery_unverified",
+    "evidence_sha256": "9962ea949dea09743ac4102c49c1ef13e2be114b37e61135007fc85fbcdc4ba6",
+    "report": "运行诊断_20261207/运行失败诊断.md",
+    "production_fix_deployed": true
+  },
+  "active_application": "/opt/gold_oil_paper/releases/v1_3_20261207/gold_oil_paper_v1_3",
+  "active_parser_revision": "v1_3",
+  "latest_repair": {
+    "deployed_at_utc": "2026-12-07T12:53:46.253772+00:00",
+    "protected_files": 151,
+    "cloud_tests_passed": 77,
+    "schedule_tests_passed": 8,
+    "mail_tests_passed": 12,
+    "saved_preopen_replay_rows": 9,
+    "replay_formal_publication": false,
+    "replay_eligible_for_formal_scoring": false,
+    "replay_mail_status": "smtp_server_accepted_inbox_delivery_unverified",
+    "next_model_trigger_beijing": "2026-12-08 08:50:00",
+    "first_new_version_live_preopen_acceptance_pending": true,
+    "evidence_sha256": "a8565ad98a9c673e7bc1cf82a30d9f67c25bc06f5e7e18309e2cadd284f60e8a",
+    "report": "../修复版本_v1_3_20261207/线上修复与补算说明.md"
+  }
 }

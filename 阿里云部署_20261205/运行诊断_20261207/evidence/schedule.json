@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-07",
+  "started_at_utc": "2026-12-07T00:50:00.764745+00:00",
+  "status": "formal_not_published",
+  "collection_invocations": 1,
+  "actual_orders": 0,
+  "protected_files_checked": 107,
+  "config_sha256": "2a81d654839689b9836a6e5224a8dfce4ef7012b5a1b01f1076c905983b5fd02",
+  "exit_code": 2,
+  "prediction_rows": 0,
+  "record": "盘前运行/20261207T005003081268Z/record.json",
+  "publication": null,
+  "cloud_log": "/opt/gold_oil_paper/releases/v1_2_20261205/gold_oil_paper_v1_2/cloud_logs/20261207T005001299678Z.json",
+  "source_success_count": 8,
+  "source_count": 8,
+  "completed_at_utc": "2026-12-07T00:50:04.897494+00:00"
+}

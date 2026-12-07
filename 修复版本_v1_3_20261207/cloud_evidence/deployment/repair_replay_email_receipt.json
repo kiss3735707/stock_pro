@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-07",
+  "status": "smtp_server_accepted_inbox_delivery_unverified",
+  "test": false,
+  "message_id": "<179664813033.24939.11201576670434176428@163.com>",
+  "started_at_utc": "2026-12-07T12:55:30.338630+00:00",
+  "formal_verified": false,
+  "prediction_rows": 9,
+  "completed_at_utc": "2026-12-07T12:55:30.869952+00:00"
+}

@@ -1,0 +1,7 @@
+{
+  "0_run_preopen.py": "/opt/gold_oil_schedule/run_preopen.py",
+  "1_run_with_yahoo_proxy.py": "/opt/gold_oil_proxy/bin/run_with_yahoo_proxy.py",
+  "2_daily_mail.py": "/opt/gold_oil_mail/daily_mail.py",
+  "3_gold-oil-preopen.service": "/etc/systemd/system/gold-oil-preopen.service",
+  "4_gold-oil-mail.service": "/etc/systemd/system/gold-oil-mail.service"
+}
