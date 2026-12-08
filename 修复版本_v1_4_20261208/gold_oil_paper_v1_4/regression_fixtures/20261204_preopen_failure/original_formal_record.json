@@ -1,0 +1,33 @@
+{
+  "mode": "preopen",
+  "target_date": "2026-12-04",
+  "started_at_utc": "2026-12-04T00:51:19.250193+00:00",
+  "source_run_directory": "盘前运行/20261204T005119250193Z",
+  "bundle": "冻结版本/20261202T130121082456Z",
+  "bundle_manifest_sha256": "16a1a03de2cbc26a869ae81015f6dd4366c0d9ef738fc73f91d7adbff4c21212",
+  "protocol_sha256": "1474f4f888ce0ad19608b765e8e4cdb84937e2fcc78dceb01c38c152123ccb8e",
+  "preopen_gate_reasons": [],
+  "predictions": [],
+  "skipped_pairs": [
+    {
+      "pair": "gold_chifeng",
+      "reason": "ValueError: Duplicate Yahoo daily label",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "brent_petrochina",
+      "reason": "ValueError: Duplicate Yahoo daily label",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "wti_petrochina",
+      "reason": "ValueError: Duplicate Yahoo daily label",
+      "both_models_skipped": true
+    }
+  ],
+  "actual_orders": 0,
+  "execution_status": "signal_only_no_execution_or_realized_profit_claim",
+  "sources_sha256": "9943645e291242c5302108c2e1a990cf361fdf879cbc31d1ddcb9f237e75218d",
+  "completed_at_utc": "2026-12-04T00:51:20.778792+00:00",
+  "status": "candidate_ready_for_publication"
+}

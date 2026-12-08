@@ -1,0 +1,172 @@
+{
+  "target_date": "2026-12-08",
+  "network_requests": 0,
+  "formal_records_created": 0,
+  "raw_source_hashes_verified": 8,
+  "parser_sha256": "f4d06726b247f3a560c44495958ea4866cf7ce5dcedd5cdf4ea8ba5057204d90",
+  "source_http_statuses": {
+    "yahoo_GC_F": 200,
+    "yahoo_BZ_F": 200,
+    "yahoo_CL_F": 200,
+    "yahoo_600988.SS": 200,
+    "yahoo_601857.SS": 200,
+    "tencent_sh600988": 200,
+    "tencent_sh601857": 200,
+    "tencent_sh000300": 200
+  },
+  "pair_results": {
+    "gold_chifeng": {
+      "reproduced_error": "Missing or invalid commodity close inside eligible history",
+      "tail_rows": [
+        {
+          "index": 62,
+          "new_york_time": "2026-12-04T00:00:00-05:00",
+          "open": 3759.10009765625,
+          "high": 3821.800048828125,
+          "low": 3653.60009765625,
+          "close": 3783.300048828125,
+          "volume": 217253
+        },
+        {
+          "index": 63,
+          "new_york_time": "2026-12-07T00:00:00-05:00",
+          "open": 3805.199951171875,
+          "high": 3820.89990234375,
+          "low": 3795.0,
+          "close": null,
+          "volume": 4809
+        },
+        {
+          "index": 64,
+          "new_york_time": "2026-12-07T19:39:50-05:00",
+          "open": 3805.199951171875,
+          "high": 3820.89990234375,
+          "low": 3795.0,
+          "close": 3796.10009765625,
+          "volume": 4809
+        }
+      ],
+      "diagnostics": {
+        "commodity_daily_parse": {
+          "policy": "strict_daily_bar_no_quote_fill_v1_3",
+          "excluded_appended_quotes": [
+            {
+              "date": "2026-12-07",
+              "kept_daily_index": 63,
+              "excluded_quote_index": 64,
+              "daily_timestamp": 1796619600,
+              "quote_timestamp": 1796690390,
+              "daily_close": null,
+              "excluded_quote_close": 3796.10009765625,
+              "reason": "Appended non-midnight quote cannot fill a missing daily close"
+            }
+          ],
+          "unresolved_duplicates": [],
+          "final_settlement_certified": false
+        }
+      }
+    },
+    "brent_petrochina": {
+      "reproduced_error": "Missing or invalid commodity close inside eligible history",
+      "tail_rows": [
+        {
+          "index": 62,
+          "new_york_time": "2026-12-04T00:00:00-05:00",
+          "open": 92.87999725341797,
+          "high": 93.12999725341797,
+          "low": 90.0,
+          "close": 91.62999725341797,
+          "volume": 17064
+        },
+        {
+          "index": 63,
+          "new_york_time": "2026-12-07T00:00:00-05:00",
+          "open": 89.5199966430664,
+          "high": 89.52999877929688,
+          "low": 89.26000213623047,
+          "close": null,
+          "volume": 133
+        },
+        {
+          "index": 64,
+          "new_york_time": "2026-12-07T19:37:17-05:00",
+          "open": 89.5199966430664,
+          "high": 89.52999877929688,
+          "low": 89.26000213623047,
+          "close": 89.44999694824219,
+          "volume": 133
+        }
+      ],
+      "diagnostics": {
+        "commodity_daily_parse": {
+          "policy": "strict_daily_bar_no_quote_fill_v1_3",
+          "excluded_appended_quotes": [
+            {
+              "date": "2026-12-07",
+              "kept_daily_index": 63,
+              "excluded_quote_index": 64,
+              "daily_timestamp": 1796619600,
+              "quote_timestamp": 1796690237,
+              "daily_close": null,
+              "excluded_quote_close": 89.44999694824219,
+              "reason": "Appended non-midnight quote cannot fill a missing daily close"
+            }
+          ],
+          "unresolved_duplicates": [],
+          "final_settlement_certified": false
+        }
+      }
+    },
+    "wti_petrochina": {
+      "reproduced_error": "Missing or invalid commodity close inside eligible history",
+      "tail_rows": [
+        {
+          "index": 62,
+          "new_york_time": "2026-12-04T00:00:00-05:00",
+          "open": 84.38999938964844,
+          "high": 84.58000183105469,
+          "low": 81.6500015258789,
+          "close": 83.1500015258789,
+          "volume": 185252
+        },
+        {
+          "index": 63,
+          "new_york_time": "2026-12-07T00:00:00-05:00",
+          "open": 81.31999969482422,
+          "high": 81.33000183105469,
+          "low": 80.88999938964844,
+          "close": null,
+          "volume": 3039
+        },
+        {
+          "index": 64,
+          "new_york_time": "2026-12-07T19:40:02-05:00",
+          "open": 81.31999969482422,
+          "high": 81.33000183105469,
+          "low": 80.88999938964844,
+          "close": 81.16000366210938,
+          "volume": 3039
+        }
+      ],
+      "diagnostics": {
+        "commodity_daily_parse": {
+          "policy": "strict_daily_bar_no_quote_fill_v1_3",
+          "excluded_appended_quotes": [
+            {
+              "date": "2026-12-07",
+              "kept_daily_index": 63,
+              "excluded_quote_index": 64,
+              "daily_timestamp": 1796619600,
+              "quote_timestamp": 1796690402,
+              "daily_close": null,
+              "excluded_quote_close": 81.16000366210938,
+              "reason": "Appended non-midnight quote cannot fill a missing daily close"
+            }
+          ],
+          "unresolved_duplicates": [],
+          "final_settlement_certified": false
+        }
+      }
+    }
+  }
+}

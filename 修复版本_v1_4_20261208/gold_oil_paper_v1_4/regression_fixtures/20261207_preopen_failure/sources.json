@@ -1,0 +1,180 @@
+[
+  {
+    "id": "yahoo_GC_F",
+    "provider": "yahoo",
+    "symbol": "GC=F",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=3mo&interval=1d&events=div%2Csplits",
+    "started_at_utc": "2026-12-07T00:50:03.119312+00:00",
+    "ok": true,
+    "http_status": 200,
+    "http_date": "Mon, 07 Dec 2026 00:50:03 GMT",
+    "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=3mo&interval=1d&events=div%2Csplits",
+    "response_headers": {
+      "content-type": "application/json;charset=utf-8",
+      "content-length": "7059",
+      "date": "Mon, 07 Dec 2026 00:50:03 GMT",
+      "server": "ATS",
+      "Age": "0"
+    },
+    "raw_file": "yahoo_GC_F.raw",
+    "bytes": 7059,
+    "sha256": "4c8bf0210f52e3841031ea1eaf47b52de3de8df622acbd2d8b1bc1552725efdb",
+    "received_at_utc": "2026-12-07T00:50:03.800450+00:00",
+    "elapsed_seconds": 0.681138
+  },
+  {
+    "id": "yahoo_BZ_F",
+    "provider": "yahoo",
+    "symbol": "BZ=F",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=3mo&interval=1d&events=div%2Csplits",
+    "started_at_utc": "2026-12-07T00:50:03.120504+00:00",
+    "ok": true,
+    "http_status": 200,
+    "http_date": "Mon, 07 Dec 2026 00:50:03 GMT",
+    "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=3mo&interval=1d&events=div%2Csplits",
+    "response_headers": {
+      "content-type": "application/json;charset=utf-8",
+      "content-length": "7909",
+      "date": "Mon, 07 Dec 2026 00:50:03 GMT",
+      "server": "ATS",
+      "Age": "0"
+    },
+    "raw_file": "yahoo_BZ_F.raw",
+    "bytes": 7909,
+    "sha256": "1f88497260231ab9ca3ee8e18492f52547a95dc75ccd93bcf62c05a3418b9f4b",
+    "received_at_utc": "2026-12-07T00:50:03.906115+00:00",
+    "elapsed_seconds": 0.785611
+  },
+  {
+    "id": "yahoo_CL_F",
+    "provider": "yahoo",
+    "symbol": "CL=F",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=3mo&interval=1d&events=div%2Csplits",
+    "started_at_utc": "2026-12-07T00:50:03.122775+00:00",
+    "ok": true,
+    "http_status": 200,
+    "http_date": "Mon, 07 Dec 2026 00:50:03 GMT",
+    "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=3mo&interval=1d&events=div%2Csplits",
+    "response_headers": {
+      "content-type": "application/json;charset=utf-8",
+      "content-length": "7879",
+      "date": "Mon, 07 Dec 2026 00:50:03 GMT",
+      "server": "ATS",
+      "Age": "0"
+    },
+    "raw_file": "yahoo_CL_F.raw",
+    "bytes": 7879,
+    "sha256": "2c3e237d85931971027b0ddaa4442b675b61176f15b02bad87ec6433432c54ca",
+    "received_at_utc": "2026-12-07T00:50:03.901538+00:00",
+    "elapsed_seconds": 0.778763
+  },
+  {
+    "id": "yahoo_600988.SS",
+    "provider": "yahoo",
+    "symbol": "600988.SS",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/600988.SS?range=3mo&interval=1d&events=div%2Csplits",
+    "started_at_utc": "2026-12-07T00:50:03.801569+00:00",
+    "ok": true,
+    "http_status": 200,
+    "http_date": "Mon, 07 Dec 2026 00:50:04 GMT",
+    "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/600988.SS?range=3mo&interval=1d&events=div%2Csplits",
+    "response_headers": {
+      "content-type": "application/json;charset=utf-8",
+      "content-length": "7521",
+      "date": "Mon, 07 Dec 2026 00:50:04 GMT",
+      "server": "ATS",
+      "Age": "0"
+    },
+    "raw_file": "yahoo_600988.SS.raw",
+    "bytes": 7521,
+    "sha256": "413dff5060f124459f64d3ddba7751a9308cbb770d62c1d0fed142ac14f2ff50",
+    "received_at_utc": "2026-12-07T00:50:04.491769+00:00",
+    "elapsed_seconds": 0.6902
+  },
+  {
+    "id": "yahoo_601857.SS",
+    "provider": "yahoo",
+    "symbol": "601857.SS",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/601857.SS?range=3mo&interval=1d&events=div%2Csplits",
+    "started_at_utc": "2026-12-07T00:50:03.902850+00:00",
+    "ok": true,
+    "http_status": 200,
+    "http_date": "Mon, 07 Dec 2026 00:50:04 GMT",
+    "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/601857.SS?range=3mo&interval=1d&events=div%2Csplits",
+    "response_headers": {
+      "content-type": "application/json;charset=utf-8",
+      "content-length": "7964",
+      "date": "Mon, 07 Dec 2026 00:50:04 GMT",
+      "server": "ATS",
+      "Age": "0"
+    },
+    "raw_file": "yahoo_601857.SS.raw",
+    "bytes": 7964,
+    "sha256": "2931b981a66c748ec67f82ebbc025d6cfd39005d3e6361a7db1287569d6e4ee6",
+    "received_at_utc": "2026-12-07T00:50:04.790474+00:00",
+    "elapsed_seconds": 0.887624
+  },
+  {
+    "id": "tencent_sh600988",
+    "provider": "tencent",
+    "symbol": "sh600988",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600988%2Cday%2C%2C%2C70%2C",
+    "started_at_utc": "2026-12-07T00:50:03.907060+00:00",
+    "ok": true,
+    "http_status": 200,
+    "http_date": "Mon, 07 Dec 2026 00:50:03 GMT",
+    "final_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600988%2Cday%2C%2C%2C70%2C",
+    "response_headers": {
+      "Date": "Mon, 07 Dec 2026 00:50:03 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Server": "TAPISIX"
+    },
+    "raw_file": "tencent_sh600988.raw",
+    "bytes": 6101,
+    "sha256": "6c47e3be75cb7244c07aa7c4244490600a3c09806b870f78af43d6d96a8169a7",
+    "received_at_utc": "2026-12-07T00:50:04.006361+00:00",
+    "elapsed_seconds": 0.099301
+  },
+  {
+    "id": "tencent_sh601857",
+    "provider": "tencent",
+    "symbol": "sh601857",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601857%2Cday%2C%2C%2C70%2C",
+    "started_at_utc": "2026-12-07T00:50:04.006982+00:00",
+    "ok": true,
+    "http_status": 200,
+    "http_date": "Mon, 07 Dec 2026 00:50:04 GMT",
+    "final_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601857%2Cday%2C%2C%2C70%2C",
+    "response_headers": {
+      "Date": "Mon, 07 Dec 2026 00:50:04 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Server": "TAPISIX"
+    },
+    "raw_file": "tencent_sh601857.raw",
+    "bytes": 6287,
+    "sha256": "e23aa7c9b28bbbabfb176042bbd5ae71f09cba46ce2125110cfd0e0254937628",
+    "received_at_utc": "2026-12-07T00:50:04.112548+00:00",
+    "elapsed_seconds": 0.105566
+  },
+  {
+    "id": "tencent_sh000300",
+    "provider": "tencent",
+    "symbol": "sh000300",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300%2Cday%2C%2C%2C70%2C",
+    "started_at_utc": "2026-12-07T00:50:04.113535+00:00",
+    "ok": true,
+    "http_status": 200,
+    "http_date": "Mon, 07 Dec 2026 00:50:04 GMT",
+    "final_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300%2Cday%2C%2C%2C70%2C",
+    "response_headers": {
+      "Date": "Mon, 07 Dec 2026 00:50:04 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Server": "TAPISIX"
+    },
+    "raw_file": "tencent_sh000300.raw",
+    "bytes": 6873,
+    "sha256": "8f4f6d6c92010704500a1d332971aae0def697eaae7d175b6f29a0b2cc90b6e8",
+    "received_at_utc": "2026-12-07T00:50:04.216257+00:00",
+    "elapsed_seconds": 0.102722
+  }
+]

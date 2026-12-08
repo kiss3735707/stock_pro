@@ -1,0 +1,9 @@
+{
+  "deployment_id": "gold_oil_paper_parser_v1_3_20261207",
+  "timezone": "Asia/Shanghai",
+  "cloud_preopen_enabled": true,
+  "first_formal_date": "2026-12-07",
+  "local_schedule_disabled_verified": true,
+  "phase": "parser_v1_3_deployed_first_live_acceptance_pending",
+  "actual_orders_enabled": false
+}

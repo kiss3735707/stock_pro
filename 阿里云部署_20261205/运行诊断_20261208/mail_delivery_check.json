@@ -1,0 +1,29 @@
+{
+  "receipt": {
+    "date": "2026-12-08",
+    "status": "smtp_server_accepted_inbox_delivery_unverified",
+    "test": false,
+    "message_id": "<179669232975.27104.14326453069899568791@163.com>",
+    "started_at_utc": "2026-12-08T01:12:09.760149+00:00",
+    "formal_verified": false,
+    "prediction_rows": 0,
+    "completed_at_utc": "2026-12-08T01:12:10.302977+00:00"
+  },
+  "receipt_sha256": "5b00a1e51d01d435ef25b46d35e887c421c2885a93c7b82caac0a3e7a407315d",
+  "sender": "zhaohd13@163.com",
+  "recipient": "635690160@qq.com",
+  "related_state_files": [
+    "daily_2026-12-08.json",
+    "preview/report_20261208T112617111984Z.json"
+  ],
+  "current_preview": {
+    "date": "2026-12-08",
+    "subject": "[黄金原油日报] 2026-12-08｜无有效正式预测",
+    "headline": "无有效正式预测",
+    "formal_verified": false,
+    "prediction_rows": 9,
+    "run_count": 3,
+    "text": "黄金原油研究日报｜2026-12-08\n状态：无有效正式预测\n生成时间：2026-12-08T19:30:48+08:00\n正式运行开关：开启\n当天已完成的程序日志：3 次。\n\n云端调度状态：formal_not_published；模型调用次数：1\n08:50:01｜正式盘前｜未正式发布｜成功响应 8/8｜预测 0 条\n19:26:07｜离线检查｜离线检查通过｜成功响应 0/0｜预测 0 条\n19:26:09｜演练｜演练完整，不纳入正式样本｜成功响应 8/8｜预测 9 条\n\n预测来源：演练预测，不纳入正式样本\n接口 yahoo_GC_F：HTTP 200；成功=True；\n接口 yahoo_BZ_F：HTTP 200；成功=True；\n接口 yahoo_CL_F：HTTP 200；成功=True；\n接口 yahoo_600988.SS：HTTP 200；成功=True；\n接口 yahoo_601857.SS：HTTP 200；成功=True；\n接口 tencent_sh600988：HTTP 200；成功=True；\n接口 tencent_sh601857：HTTP 200；成功=True；\n接口 tencent_sh000300：HTTP 200；成功=True；\n资格检查：outside_preopen_window\n\n预测为开盘至未来相应交易日收盘的模型毛收益估计，尚未扣除交易成本；上涨概率是模型输出。\n黄金对应赤峰黄金；布伦特与WTI对应同一只中国石油，不是两笔独立机会。\n演练和未校验输出不计入正式样本；邮件不代表已成交或已实现收益。\n\n配对 | 交易日窗口 | 基准预测收益 | 加入商品后收益 | 基准上涨概率 | 加入商品后上涨概率\n黄金→赤峰黄金 | 1 | 1.18% | 1.43% | 56.54% | 59.35%\n黄金→赤峰黄金 | 2（主窗口） | 1.73% | 1.94% | 63.03% | 66.97%\n黄金→赤峰黄金 | 3 | 2.10% | 2.26% | 60.71% | 66.89%\n布伦特→中国石油 | 1 | 0.64% | 0.64% | 56.93% | 58.70%\n布伦特→中国石油 | 2（主窗口） | 0.83% | 0.81% | 58.76% | 58.34%\n布伦特→中国石油 | 3 | 1.13% | 1.06% | 61.36% | 63.53%\nWTI→中国石油（敏感性对照） | 1 | 0.64% | 0.66% | 56.92% | 56.89%\nWTI→中国石油（敏感性对照） | 2（主窗口） | 0.83% | 0.91% | 58.78% | 59.00%\nWTI→中国石油（敏感性对照） | 3 | 1.13% | 1.18% | 61.39% | 63.60%\n"
+  },
+  "today_mail_journal": "2026-12-08T09:12:09+08:00 iZuf67a83ko3dhm31c5tsmZ systemd[1]: Starting gold-oil-mail.service - Daily gold oil research email report (read only)...\n2026-12-08T09:12:10+08:00 iZuf67a83ko3dhm31c5tsmZ python[27104]: {\"date\": \"2026-12-08\", \"status\": \"smtp_server_accepted_inbox_delivery_unverified\", \"test\": false, \"message_id\": \"<179669232975.27104.14326453069899568791@163.com>\", \"started_at_utc\": \"2026-12-08T01:12:09.760149+00:00\", \"formal_verified\": false, \"prediction_rows\": 0, \"completed_at_utc\": \"2026-12-08T01:12:10.302977+00:00\"}\n2026-12-08T09:12:10+08:00 iZuf67a83ko3dhm31c5tsmZ systemd[1]: gold-oil-mail.service: Deactivated successfully.\n2026-12-08T09:12:10+08:00 iZuf67a83ko3dhm31c5tsmZ systemd[1]: Finished gold-oil-mail.service - Daily gold oil research email report (read only).\n"
+}

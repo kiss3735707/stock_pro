@@ -1,0 +1,157 @@
+[
+  {
+    "variant": "range3mo",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&events=div%2Csplits&range=3mo",
+    "started_at_utc": "2026-12-08T11:17:38.157931+00:00",
+    "http_status": 200,
+    "http_date": "Tue, 08 Dec 2026 11:17:40 GMT",
+    "sha256": "0372401e82feb1ea23b70b9d4884201497d0d8090ee8e52e0af7cdbe54f6183a",
+    "received_at_utc": "2026-12-08T11:17:41.342881+00:00",
+    "tail": [
+      {
+        "ny_time": "2026-12-03T00:00:00-05:00",
+        "close": 3770.89990234375,
+        "open": 3687.10009765625
+      },
+      {
+        "ny_time": "2026-12-04T00:00:00-05:00",
+        "close": 3783.300048828125,
+        "open": 3759.10009765625
+      },
+      {
+        "ny_time": "2026-12-07T00:00:00-05:00",
+        "close": 3784.800048828125,
+        "open": 3825.60009765625
+      },
+      {
+        "ny_time": "2026-12-08T00:00:00-05:00",
+        "close": 3807.199951171875,
+        "open": 3805.199951171875
+      }
+    ]
+  },
+  {
+    "variant": "bounded_18_dec7",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&events=div%2Csplits&period1=1788235200&period2=1796684400",
+    "started_at_utc": "2026-12-08T11:17:41.343071+00:00",
+    "http_status": 200,
+    "http_date": "Tue, 08 Dec 2026 11:17:43 GMT",
+    "sha256": "181b74da8859f4a34fdcd583b75db4462c78436e710718d2a685a73bf9c112e7",
+    "received_at_utc": "2026-12-08T11:17:44.082396+00:00",
+    "tail": [
+      {
+        "ny_time": "2026-12-02T00:00:00-05:00",
+        "close": 3679.5,
+        "open": 3633.0
+      },
+      {
+        "ny_time": "2026-12-03T00:00:00-05:00",
+        "close": 3770.89990234375,
+        "open": 3687.10009765625
+      },
+      {
+        "ny_time": "2026-12-04T00:00:00-05:00",
+        "close": 3783.300048828125,
+        "open": 3759.10009765625
+      },
+      {
+        "ny_time": "2026-12-07T00:00:00-05:00",
+        "close": 3784.800048828125,
+        "open": 3825.60009765625
+      }
+    ]
+  },
+  {
+    "variant": "bounded_midnight_dec8",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&events=div%2Csplits&period1=1788235200&period2=1796706000",
+    "started_at_utc": "2026-12-08T11:17:44.082601+00:00",
+    "http_status": 200,
+    "http_date": "Tue, 08 Dec 2026 11:17:44 GMT",
+    "sha256": "64b2232242872c1452beb2e206e21d416a84a5beca2523278f4a048ef3a90fad",
+    "received_at_utc": "2026-12-08T11:17:45.760648+00:00",
+    "tail": [
+      {
+        "ny_time": "2026-12-03T00:00:00-05:00",
+        "close": 3770.89990234375,
+        "open": 3687.10009765625
+      },
+      {
+        "ny_time": "2026-12-04T00:00:00-05:00",
+        "close": 3783.300048828125,
+        "open": 3759.10009765625
+      },
+      {
+        "ny_time": "2026-12-07T00:00:00-05:00",
+        "close": 3784.800048828125,
+        "open": 3825.60009765625
+      },
+      {
+        "ny_time": "2026-12-08T00:00:00-05:00",
+        "close": 3806.89990234375,
+        "open": 3805.199951171875
+      }
+    ]
+  },
+  {
+    "variant": "bounded_00_dec7",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&events=div%2Csplits&period1=1788235200&period2=1796619600",
+    "started_at_utc": "2026-12-08T11:17:45.760882+00:00",
+    "http_status": 200,
+    "http_date": "Tue, 08 Dec 2026 11:17:46 GMT",
+    "sha256": "00653a901a5e406b9fa0d68d9c3383def4cc798192c7cef1cb0fcfd78eed544c",
+    "received_at_utc": "2026-12-08T11:17:46.917965+00:00",
+    "tail": [
+      {
+        "ny_time": "2026-12-02T00:00:00-05:00",
+        "close": 3679.5,
+        "open": 3633.0
+      },
+      {
+        "ny_time": "2026-12-03T00:00:00-05:00",
+        "close": 3770.89990234375,
+        "open": 3687.10009765625
+      },
+      {
+        "ny_time": "2026-12-04T00:00:00-05:00",
+        "close": 3783.300048828125,
+        "open": 3759.10009765625
+      },
+      {
+        "ny_time": "2026-12-07T00:00:00-05:00",
+        "close": 3784.800048828125,
+        "open": 3825.60009765625
+      }
+    ]
+  },
+  {
+    "variant": "bounded_dec3_18",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&events=div%2Csplits&period1=1788235200&period2=1796338800",
+    "started_at_utc": "2026-12-08T11:17:46.918127+00:00",
+    "http_status": 200,
+    "http_date": "Tue, 08 Dec 2026 11:17:48 GMT",
+    "sha256": "74fb02aa8df514e5b3609c7cf9ed63c029527b7aa81d2bce5c63ed2ab640013e",
+    "received_at_utc": "2026-12-08T11:17:48.955404+00:00",
+    "tail": [
+      {
+        "ny_time": "2026-11-30T00:00:00-05:00",
+        "close": 3665.800048828125,
+        "open": 3684.10009765625
+      },
+      {
+        "ny_time": "2026-12-01T00:00:00-05:00",
+        "close": 3627.699951171875,
+        "open": 3653.0
+      },
+      {
+        "ny_time": "2026-12-02T00:00:00-05:00",
+        "close": 3679.5,
+        "open": 3633.0
+      },
+      {
+        "ny_time": "2026-12-03T00:00:00-05:00",
+        "close": 3770.89990234375,
+        "open": 3687.10009765625
+      }
+    ]
+  }
+]

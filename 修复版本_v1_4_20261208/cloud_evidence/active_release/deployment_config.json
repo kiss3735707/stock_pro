@@ -1,0 +1,9 @@
+{
+  "deployment_id": "gold_oil_paper_bounded_history_v1_4_20261208",
+  "timezone": "Asia/Shanghai",
+  "cloud_preopen_enabled": true,
+  "first_formal_date": "2026-12-07",
+  "local_schedule_disabled_verified": true,
+  "phase": "bounded_history_v1_4_deployed_live_preopen_acceptance_pending",
+  "actual_orders_enabled": false
+}

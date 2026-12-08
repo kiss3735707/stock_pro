@@ -1,0 +1,9 @@
+Id=gold-oil-preopen.service
+ActiveState=inactive
+Result=success
+ExecStart={ path=/opt/gold_oil_paper/releases/v1_4_20261208/gold_oil_paper_v1_4/.venv/bin/python ; argv[]=/opt/gold_oil_paper/releases/v1_4_20261208/gold_oil_paper_v1_4/.venv/bin/python /opt/gold_oil_schedule/run_preopen.py ; ignore_errors=no ; start_time=[n/a] ; stop_time=[n/a] ; pid=0 ; code=(null) ; status=0/0 }
+
+Id=gold-oil-mail.service
+ActiveState=inactive
+Result=success
+ExecStart={ path=/opt/gold_oil_paper/releases/v1_4_20261208/gold_oil_paper_v1_4/.venv/bin/python ; argv[]=/opt/gold_oil_paper/releases/v1_4_20261208/gold_oil_paper_v1_4/.venv/bin/python /opt/gold_oil_mail/daily_mail.py send ; ignore_errors=no ; start_time=[n/a] ; stop_time=[n/a] ; pid=0 ; code=(null) ; status=0/0 }

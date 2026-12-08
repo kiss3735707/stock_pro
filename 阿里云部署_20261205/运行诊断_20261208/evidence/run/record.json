@@ -1,0 +1,94 @@
+{
+  "mode": "preopen",
+  "target_date": "2026-12-08",
+  "started_at_utc": "2026-12-08T00:50:03.448043+00:00",
+  "source_run_directory": "盘前运行/20261208T005003448043Z",
+  "bundle": "冻结版本/20261207T124952834958Z_parser_v1_3",
+  "bundle_manifest_sha256": "93ac38f4392b556f32f5b045f3adb9cd4b1d77c34e8ae11c4a4c2d01f6311b72",
+  "protocol_sha256": "ab849b5693cf8b6943e87c9e112f51414bc6e587e813884db173f653f42b23e6",
+  "preopen_gate_reasons": [],
+  "predictions": [],
+  "skipped_pairs": [
+    {
+      "pair": "gold_chifeng",
+      "reason": "ValueError: Missing or invalid commodity close inside eligible history",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "brent_petrochina",
+      "reason": "ValueError: Missing or invalid commodity close inside eligible history",
+      "both_models_skipped": true
+    },
+    {
+      "pair": "wti_petrochina",
+      "reason": "ValueError: Missing or invalid commodity close inside eligible history",
+      "both_models_skipped": true
+    }
+  ],
+  "input_diagnostics": {
+    "gold_chifeng": {
+      "commodity_daily_parse": {
+        "policy": "strict_daily_bar_no_quote_fill_v1_3",
+        "excluded_appended_quotes": [
+          {
+            "date": "2026-12-07",
+            "kept_daily_index": 63,
+            "excluded_quote_index": 64,
+            "daily_timestamp": 1796619600,
+            "quote_timestamp": 1796690390,
+            "daily_close": null,
+            "excluded_quote_close": 3796.10009765625,
+            "reason": "Appended non-midnight quote cannot fill a missing daily close"
+          }
+        ],
+        "unresolved_duplicates": [],
+        "final_settlement_certified": false
+      }
+    },
+    "brent_petrochina": {
+      "commodity_daily_parse": {
+        "policy": "strict_daily_bar_no_quote_fill_v1_3",
+        "excluded_appended_quotes": [
+          {
+            "date": "2026-12-07",
+            "kept_daily_index": 63,
+            "excluded_quote_index": 64,
+            "daily_timestamp": 1796619600,
+            "quote_timestamp": 1796690237,
+            "daily_close": null,
+            "excluded_quote_close": 89.44999694824219,
+            "reason": "Appended non-midnight quote cannot fill a missing daily close"
+          }
+        ],
+        "unresolved_duplicates": [],
+        "final_settlement_certified": false
+      }
+    },
+    "wti_petrochina": {
+      "commodity_daily_parse": {
+        "policy": "strict_daily_bar_no_quote_fill_v1_3",
+        "excluded_appended_quotes": [
+          {
+            "date": "2026-12-07",
+            "kept_daily_index": 63,
+            "excluded_quote_index": 64,
+            "daily_timestamp": 1796619600,
+            "quote_timestamp": 1796690402,
+            "daily_close": null,
+            "excluded_quote_close": 81.16000366210938,
+            "reason": "Appended non-midnight quote cannot fill a missing daily close"
+          }
+        ],
+        "unresolved_duplicates": [],
+        "final_settlement_certified": false
+      }
+    }
+  },
+  "actual_orders": 0,
+  "execution_status": "signal_only_no_execution_or_realized_profit_claim",
+  "sources_sha256": "854ddd6b50ff75b41e3a0a50c9ba0cb5f0a2331cffe127df5342c5414511ec99",
+  "completed_at_utc": "2026-12-08T00:50:05.339487+00:00",
+  "acceptance_error": "ValueError: Incomplete predictions: require all pair/horizons and zero skipped pairs",
+  "complete_inputs_and_predictions": false,
+  "status": "incomplete_inputs_or_predictions_not_published"
+}

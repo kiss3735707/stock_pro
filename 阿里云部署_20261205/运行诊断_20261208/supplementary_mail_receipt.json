@@ -1,0 +1,19 @@
+{
+  "receipt": {
+    "date": "2026-12-08",
+    "status": "smtp_server_accepted_inbox_delivery_unverified",
+    "test": false,
+    "message_id": "<179672959582.29676.14258626000238593155@163.com>",
+    "started_at_utc": "2026-12-08T11:33:15.826852+00:00",
+    "formal_verified": false,
+    "prediction_rows": 9,
+    "completed_at_utc": "2026-12-08T11:33:16.389113+00:00"
+  },
+  "subject": "[修复演练，非盘前信号] 2026-12-08｜V1.4部署及9条晚间演练结果",
+  "recipient": "635690160@qq.com",
+  "sender": "zhaohd13@163.com",
+  "formal_verified": false,
+  "prediction_rows": 9,
+  "morning_receipt_unchanged": true,
+  "state_directory": "/var/lib/gold-oil-mail/repair_rehearsal_v1_4_20261208"
+}

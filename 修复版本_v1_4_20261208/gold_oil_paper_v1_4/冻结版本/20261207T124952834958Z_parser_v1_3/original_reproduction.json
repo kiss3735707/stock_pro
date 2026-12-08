@@ -1,0 +1,149 @@
+{
+  "checks": [
+    {
+      "pair": "gold_chifeng",
+      "horizon": 1,
+      "model": "controls",
+      "historical_fold": "2026-11-10",
+      "train_n": 1111,
+      "max_coefficient_error": 1.214306433183765e-17
+    },
+    {
+      "pair": "gold_chifeng",
+      "horizon": 1,
+      "model": "augmented",
+      "historical_fold": "2026-11-10",
+      "train_n": 1111,
+      "max_coefficient_error": 8.673617379884035e-18
+    },
+    {
+      "pair": "gold_chifeng",
+      "horizon": 2,
+      "model": "controls",
+      "historical_fold": "2026-11-10",
+      "train_n": 1109,
+      "max_coefficient_error": 1.734723475976807e-17
+    },
+    {
+      "pair": "gold_chifeng",
+      "horizon": 2,
+      "model": "augmented",
+      "historical_fold": "2026-11-10",
+      "train_n": 1109,
+      "max_coefficient_error": 6.071532165918825e-18
+    },
+    {
+      "pair": "gold_chifeng",
+      "horizon": 3,
+      "model": "controls",
+      "historical_fold": "2026-11-10",
+      "train_n": 1108,
+      "max_coefficient_error": 7.806255641895632e-18
+    },
+    {
+      "pair": "gold_chifeng",
+      "horizon": 3,
+      "model": "augmented",
+      "historical_fold": "2026-11-10",
+      "train_n": 1108,
+      "max_coefficient_error": 1.691355389077387e-17
+    },
+    {
+      "pair": "brent_petrochina",
+      "horizon": 1,
+      "model": "controls",
+      "historical_fold": "2026-11-10",
+      "train_n": 1135,
+      "max_coefficient_error": 6.071532165918825e-18
+    },
+    {
+      "pair": "brent_petrochina",
+      "horizon": 1,
+      "model": "augmented",
+      "historical_fold": "2026-11-10",
+      "train_n": 1135,
+      "max_coefficient_error": 6.288372600415926e-18
+    },
+    {
+      "pair": "brent_petrochina",
+      "horizon": 2,
+      "model": "controls",
+      "historical_fold": "2026-11-10",
+      "train_n": 1134,
+      "max_coefficient_error": 5.7462715141731735e-18
+    },
+    {
+      "pair": "brent_petrochina",
+      "horizon": 2,
+      "model": "augmented",
+      "historical_fold": "2026-11-10",
+      "train_n": 1134,
+      "max_coefficient_error": 6.071532165918825e-18
+    },
+    {
+      "pair": "brent_petrochina",
+      "horizon": 3,
+      "model": "controls",
+      "historical_fold": "2026-11-10",
+      "train_n": 1133,
+      "max_coefficient_error": 4.336808689942018e-18
+    },
+    {
+      "pair": "brent_petrochina",
+      "horizon": 3,
+      "model": "augmented",
+      "historical_fold": "2026-11-10",
+      "train_n": 1133,
+      "max_coefficient_error": 6.396792817664476e-18
+    },
+    {
+      "pair": "wti_petrochina",
+      "horizon": 1,
+      "model": "controls",
+      "historical_fold": "2026-11-10",
+      "train_n": 1134,
+      "max_coefficient_error": 4.607859233063394e-18
+    },
+    {
+      "pair": "wti_petrochina",
+      "horizon": 1,
+      "model": "augmented",
+      "historical_fold": "2026-11-10",
+      "train_n": 1134,
+      "max_coefficient_error": 6.071532165918825e-18
+    },
+    {
+      "pair": "wti_petrochina",
+      "horizon": 2,
+      "model": "controls",
+      "historical_fold": "2026-11-10",
+      "train_n": 1133,
+      "max_coefficient_error": 5.204170427930421e-18
+    },
+    {
+      "pair": "wti_petrochina",
+      "horizon": 2,
+      "model": "augmented",
+      "historical_fold": "2026-11-10",
+      "train_n": 1133,
+      "max_coefficient_error": 6.071532165918825e-18
+    },
+    {
+      "pair": "wti_petrochina",
+      "horizon": 3,
+      "model": "controls",
+      "historical_fold": "2026-11-10",
+      "train_n": 1132,
+      "max_coefficient_error": 1.5178830414797062e-18
+    },
+    {
+      "pair": "wti_petrochina",
+      "horizon": 3,
+      "model": "augmented",
+      "historical_fold": "2026-11-10",
+      "train_n": 1132,
+      "max_coefficient_error": 4.119968255444917e-18
+    }
+  ],
+  "max_coefficient_error": 1.734723475976807e-17
+}

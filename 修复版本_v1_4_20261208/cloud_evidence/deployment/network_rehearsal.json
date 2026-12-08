@@ -1,0 +1,1171 @@
+{
+  "mode": "rehearsal",
+  "started_at_utc": "2026-12-08T11:26:09.741389+00:00",
+  "actual_beijing_date": "2026-12-08",
+  "deployment_id": "gold_oil_paper_bounded_history_v1_4_20261208",
+  "config_sha256": "f0d3cd41e65d0cc3648aabe7a6fb89267c6e3bd5a5c830170fbc03faa11be64b",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "status": "network_rehearsal_passed_excluded_from_formal_sample",
+  "actual_orders": 0,
+  "offline_acceptance": {
+    "status": "passed",
+    "checked_at_utc": "2026-12-08T11:26:11.825402+00:00",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "bundle": "冻结版本/20261208T112247485661Z_bounded_history_v1_4",
+    "manifest_sha256": "c87d622142eef07dfccd85fbe0ad66409a527e7575fdf1f385dd67d02efab534",
+    "immutable_distribution_files_checked": 205,
+    "frozen_models_checked": 18,
+    "independent_ridge_max_error": 1.3010426069826053e-17,
+    "replay_pair_horizon_rows": 9,
+    "replay_max_feature_error": 0.0,
+    "replay_max_return_error": 1.734723475976807e-18,
+    "replay_max_probability_error": 5.551115123125783e-17,
+    "boundary_tests_passed": 97,
+    "dec4_failure_replay": {
+      "gold_chifeng": {
+        "outcome": "blocked_missing_canonical_daily_close",
+        "error": "Missing or invalid commodity close inside eligible history:2026-12-03",
+        "diagnostics": {
+          "commodity_daily_parse": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [
+              {
+                "date": "2026-12-03",
+                "kept_daily_index": 63,
+                "excluded_quote_index": 64,
+                "daily_timestamp": 1796274000,
+                "quote_timestamp": 1796344872,
+                "daily_close": null,
+                "excluded_quote_close": 3760.10009765625,
+                "reason": "Appended non-midnight quote cannot fill a missing daily close"
+              }
+            ],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        }
+      },
+      "brent_petrochina": {
+        "outcome": "blocked_missing_canonical_daily_close",
+        "error": "Missing or invalid commodity close inside eligible history:2026-12-03",
+        "diagnostics": {
+          "commodity_daily_parse": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [
+              {
+                "date": "2026-12-03",
+                "kept_daily_index": 63,
+                "excluded_quote_index": 64,
+                "daily_timestamp": 1796274000,
+                "quote_timestamp": 1796344505,
+                "daily_close": null,
+                "excluded_quote_close": 90.18000030517578,
+                "reason": "Appended non-midnight quote cannot fill a missing daily close"
+              }
+            ],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        }
+      },
+      "wti_petrochina": {
+        "outcome": "blocked_missing_canonical_daily_close",
+        "error": "Missing or invalid commodity close inside eligible history:2026-12-03",
+        "diagnostics": {
+          "commodity_daily_parse": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [
+              {
+                "date": "2026-12-03",
+                "kept_daily_index": 63,
+                "excluded_quote_index": 64,
+                "daily_timestamp": 1796274000,
+                "quote_timestamp": 1796344875,
+                "daily_close": null,
+                "excluded_quote_close": 84.36000061035156,
+                "reason": "Appended non-midnight quote cannot fill a missing daily close"
+              }
+            ],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        }
+      }
+    },
+    "network_requests": 0,
+    "new_formal_records": 0,
+    "scope": "offline only; target-cloud network, scheduling and receipt times are not certified"
+  },
+  "inner_exit_code": 0,
+  "record": "演练记录/20261208T112611830668Z/record.json",
+  "skipped_pairs": [],
+  "predictions": [
+    {
+      "pair": "gold_chifeng",
+      "role": "primary",
+      "horizon": 1,
+      "target_date": "2026-12-08",
+      "planned_exit_date": "2026-12-09",
+      "features": {
+        "stock_lag1": 0.037190146479123776,
+        "stock_lag5": -0.007381987267178203,
+        "stock_vol20": 0.03760687376560313,
+        "market_lag1": -0.002915779409304986,
+        "market_lag5": -0.02921746485445942,
+        "commodity_new": 0.00039647925901742376,
+        "commodity_lag5": 0.03246221791012349
+      },
+      "input_evidence": {
+        "previous_stock_session": "2026-12-07",
+        "stock_history_dates": [
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-07"
+        ],
+        "commodity": {
+          "new_bar_count": 1,
+          "last_bar_label": "2026-12-07",
+          "new_return_denominator_date": "2026-12-04",
+          "lag5_denominator_date": "2026-11-30",
+          "all_required_price_dates": [
+            "2026-11-30",
+            "2026-12-04",
+            "2026-12-07"
+          ],
+          "excluded_dates": [],
+          "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+          "final_settlement_certified": false,
+          "daily_bar_selection": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        },
+        "source_ids": [
+          "yahoo_600988.SS",
+          "tencent_sh600988",
+          "tencent_sh000300",
+          "yahoo_GC_F"
+        ],
+        "stock_reference_close_raw": 37.650001525878906
+      },
+      "models": {
+        "controls": {
+          "gross_return_prediction": 0.011842986780383688,
+          "positive_return_probability": 0.5653822485656139,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": false
+        },
+        "augmented": {
+          "gross_return_prediction": 0.014287772748472012,
+          "positive_return_probability": 0.5935135793124745,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": false
+        }
+      },
+      "constant": {
+        "gross_return_prediction": 0.0033592351767830876,
+        "positive_return_probability": 0.5075555555555555
+      }
+    },
+    {
+      "pair": "gold_chifeng",
+      "role": "primary",
+      "horizon": 2,
+      "target_date": "2026-12-08",
+      "planned_exit_date": "2026-12-10",
+      "features": {
+        "stock_lag1": 0.037190146479123776,
+        "stock_lag5": -0.007381987267178203,
+        "stock_vol20": 0.03760687376560313,
+        "market_lag1": -0.002915779409304986,
+        "market_lag5": -0.02921746485445942,
+        "commodity_new": 0.00039647925901742376,
+        "commodity_lag5": 0.03246221791012349
+      },
+      "input_evidence": {
+        "previous_stock_session": "2026-12-07",
+        "stock_history_dates": [
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-07"
+        ],
+        "commodity": {
+          "new_bar_count": 1,
+          "last_bar_label": "2026-12-07",
+          "new_return_denominator_date": "2026-12-04",
+          "lag5_denominator_date": "2026-11-30",
+          "all_required_price_dates": [
+            "2026-11-30",
+            "2026-12-04",
+            "2026-12-07"
+          ],
+          "excluded_dates": [],
+          "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+          "final_settlement_certified": false,
+          "daily_bar_selection": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        },
+        "source_ids": [
+          "yahoo_600988.SS",
+          "tencent_sh600988",
+          "tencent_sh000300",
+          "yahoo_GC_F"
+        ],
+        "stock_reference_close_raw": 37.650001525878906
+      },
+      "models": {
+        "controls": {
+          "gross_return_prediction": 0.017251679350492606,
+          "positive_return_probability": 0.6303062753640347,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": true
+        },
+        "augmented": {
+          "gross_return_prediction": 0.01944564935376872,
+          "positive_return_probability": 0.6696854477711387,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": true
+        }
+      },
+      "constant": {
+        "gross_return_prediction": 0.004785616205496329,
+        "positive_return_probability": 0.5080071174377224
+      }
+    },
+    {
+      "pair": "gold_chifeng",
+      "role": "primary",
+      "horizon": 3,
+      "target_date": "2026-12-08",
+      "planned_exit_date": "2026-12-11",
+      "features": {
+        "stock_lag1": 0.037190146479123776,
+        "stock_lag5": -0.007381987267178203,
+        "stock_vol20": 0.03760687376560313,
+        "market_lag1": -0.002915779409304986,
+        "market_lag5": -0.02921746485445942,
+        "commodity_new": 0.00039647925901742376,
+        "commodity_lag5": 0.03246221791012349
+      },
+      "input_evidence": {
+        "previous_stock_session": "2026-12-07",
+        "stock_history_dates": [
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-07"
+        ],
+        "commodity": {
+          "new_bar_count": 1,
+          "last_bar_label": "2026-12-07",
+          "new_return_denominator_date": "2026-12-04",
+          "lag5_denominator_date": "2026-11-30",
+          "all_required_price_dates": [
+            "2026-11-30",
+            "2026-12-04",
+            "2026-12-07"
+          ],
+          "excluded_dates": [],
+          "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+          "final_settlement_certified": false,
+          "daily_bar_selection": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        },
+        "source_ids": [
+          "yahoo_600988.SS",
+          "tencent_sh600988",
+          "tencent_sh000300",
+          "yahoo_GC_F"
+        ],
+        "stock_reference_close_raw": 37.650001525878906
+      },
+      "models": {
+        "controls": {
+          "gross_return_prediction": 0.02102691469258707,
+          "positive_return_probability": 0.6071133623796495,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": false
+        },
+        "augmented": {
+          "gross_return_prediction": 0.02259924546818248,
+          "positive_return_probability": 0.6689197018523154,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": false
+        }
+      },
+      "constant": {
+        "gross_return_prediction": 0.005893702159544315,
+        "positive_return_probability": 0.4986642920747996
+      }
+    },
+    {
+      "pair": "brent_petrochina",
+      "role": "primary",
+      "horizon": 1,
+      "target_date": "2026-12-08",
+      "planned_exit_date": "2026-12-09",
+      "features": {
+        "stock_lag1": 0.016051349009055027,
+        "stock_lag5": 0.018503582991913348,
+        "stock_vol20": 0.02533624082164978,
+        "market_lag1": -0.002915779409304986,
+        "market_lag5": -0.02921746485445942,
+        "commodity_new": -0.01898939120294063,
+        "commodity_lag5": -0.06031783453450168
+      },
+      "input_evidence": {
+        "previous_stock_session": "2026-12-07",
+        "stock_history_dates": [
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-07"
+        ],
+        "commodity": {
+          "new_bar_count": 1,
+          "last_bar_label": "2026-12-07",
+          "new_return_denominator_date": "2026-12-04",
+          "lag5_denominator_date": "2026-11-30",
+          "all_required_price_dates": [
+            "2026-11-30",
+            "2026-12-04",
+            "2026-12-07"
+          ],
+          "excluded_dates": [],
+          "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+          "final_settlement_certified": false,
+          "daily_bar_selection": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        },
+        "source_ids": [
+          "yahoo_601857.SS",
+          "tencent_sh601857",
+          "tencent_sh000300",
+          "yahoo_BZ_F"
+        ],
+        "stock_reference_close_raw": 12.65999984741211
+      },
+      "models": {
+        "controls": {
+          "gross_return_prediction": 0.0063544370355086924,
+          "positive_return_probability": 0.5693488350270672,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": false
+        },
+        "augmented": {
+          "gross_return_prediction": 0.006417777366658473,
+          "positive_return_probability": 0.5869956362263298,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": false
+        }
+      },
+      "constant": {
+        "gross_return_prediction": 0.004012927719296464,
+        "positive_return_probability": 0.5604873803307223
+      }
+    },
+    {
+      "pair": "brent_petrochina",
+      "role": "primary",
+      "horizon": 2,
+      "target_date": "2026-12-08",
+      "planned_exit_date": "2026-12-10",
+      "features": {
+        "stock_lag1": 0.016051349009055027,
+        "stock_lag5": 0.018503582991913348,
+        "stock_vol20": 0.02533624082164978,
+        "market_lag1": -0.002915779409304986,
+        "market_lag5": -0.02921746485445942,
+        "commodity_new": -0.01898939120294063,
+        "commodity_lag5": -0.06031783453450168
+      },
+      "input_evidence": {
+        "previous_stock_session": "2026-12-07",
+        "stock_history_dates": [
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-07"
+        ],
+        "commodity": {
+          "new_bar_count": 1,
+          "last_bar_label": "2026-12-07",
+          "new_return_denominator_date": "2026-12-04",
+          "lag5_denominator_date": "2026-11-30",
+          "all_required_price_dates": [
+            "2026-11-30",
+            "2026-12-04",
+            "2026-12-07"
+          ],
+          "excluded_dates": [],
+          "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+          "final_settlement_certified": false,
+          "daily_bar_selection": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        },
+        "source_ids": [
+          "yahoo_601857.SS",
+          "tencent_sh601857",
+          "tencent_sh000300",
+          "yahoo_BZ_F"
+        ],
+        "stock_reference_close_raw": 12.65999984741211
+      },
+      "models": {
+        "controls": {
+          "gross_return_prediction": 0.00826767808229145,
+          "positive_return_probability": 0.5875683137600742,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": true
+        },
+        "augmented": {
+          "gross_return_prediction": 0.008057760825042415,
+          "positive_return_probability": 0.5833630372721977,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": true
+        }
+      },
+      "constant": {
+        "gross_return_prediction": 0.005345137548881024,
+        "positive_return_probability": 0.5509138381201044
+      }
+    },
+    {
+      "pair": "brent_petrochina",
+      "role": "primary",
+      "horizon": 3,
+      "target_date": "2026-12-08",
+      "planned_exit_date": "2026-12-11",
+      "features": {
+        "stock_lag1": 0.016051349009055027,
+        "stock_lag5": 0.018503582991913348,
+        "stock_vol20": 0.02533624082164978,
+        "market_lag1": -0.002915779409304986,
+        "market_lag5": -0.02921746485445942,
+        "commodity_new": -0.01898939120294063,
+        "commodity_lag5": -0.06031783453450168
+      },
+      "input_evidence": {
+        "previous_stock_session": "2026-12-07",
+        "stock_history_dates": [
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-07"
+        ],
+        "commodity": {
+          "new_bar_count": 1,
+          "last_bar_label": "2026-12-07",
+          "new_return_denominator_date": "2026-12-04",
+          "lag5_denominator_date": "2026-11-30",
+          "all_required_price_dates": [
+            "2026-11-30",
+            "2026-12-04",
+            "2026-12-07"
+          ],
+          "excluded_dates": [],
+          "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+          "final_settlement_certified": false,
+          "daily_bar_selection": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        },
+        "source_ids": [
+          "yahoo_601857.SS",
+          "tencent_sh601857",
+          "tencent_sh000300",
+          "yahoo_BZ_F"
+        ],
+        "stock_reference_close_raw": 12.65999984741211
+      },
+      "models": {
+        "controls": {
+          "gross_return_prediction": 0.011290453672826698,
+          "positive_return_probability": 0.6136415875252849,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": false
+        },
+        "augmented": {
+          "gross_return_prediction": 0.010588838906522992,
+          "positive_return_probability": 0.6353257032875789,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": false
+        }
+      },
+      "constant": {
+        "gross_return_prediction": 0.006846159777159695,
+        "positive_return_probability": 0.5609756097560976
+      }
+    },
+    {
+      "pair": "wti_petrochina",
+      "role": "sensitivity_not_independent",
+      "horizon": 1,
+      "target_date": "2026-12-08",
+      "planned_exit_date": "2026-12-09",
+      "features": {
+        "stock_lag1": 0.016051349009055027,
+        "stock_lag5": 0.018503582991913348,
+        "stock_vol20": 0.02533624082164978,
+        "market_lag1": -0.002915779409304986,
+        "market_lag5": -0.02921746485445942,
+        "commodity_new": -0.01876133685340653,
+        "commodity_lag5": -0.009830159866367039
+      },
+      "input_evidence": {
+        "previous_stock_session": "2026-12-07",
+        "stock_history_dates": [
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-07"
+        ],
+        "commodity": {
+          "new_bar_count": 1,
+          "last_bar_label": "2026-12-07",
+          "new_return_denominator_date": "2026-12-04",
+          "lag5_denominator_date": "2026-11-30",
+          "all_required_price_dates": [
+            "2026-11-30",
+            "2026-12-04",
+            "2026-12-07"
+          ],
+          "excluded_dates": [],
+          "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+          "final_settlement_certified": false,
+          "daily_bar_selection": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        },
+        "source_ids": [
+          "yahoo_601857.SS",
+          "tencent_sh601857",
+          "tencent_sh000300",
+          "yahoo_CL_F"
+        ],
+        "stock_reference_close_raw": 12.65999984741211
+      },
+      "models": {
+        "controls": {
+          "gross_return_prediction": 0.006354823493548352,
+          "positive_return_probability": 0.5691954397707336,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": false
+        },
+        "augmented": {
+          "gross_return_prediction": 0.0066415154901908035,
+          "positive_return_probability": 0.5689380917286815,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": false
+        }
+      },
+      "constant": {
+        "gross_return_prediction": 0.004013973034283274,
+        "positive_return_probability": 0.5601045296167247
+      }
+    },
+    {
+      "pair": "wti_petrochina",
+      "role": "sensitivity_not_independent",
+      "horizon": 2,
+      "target_date": "2026-12-08",
+      "planned_exit_date": "2026-12-10",
+      "features": {
+        "stock_lag1": 0.016051349009055027,
+        "stock_lag5": 0.018503582991913348,
+        "stock_vol20": 0.02533624082164978,
+        "market_lag1": -0.002915779409304986,
+        "market_lag5": -0.02921746485445942,
+        "commodity_new": -0.01876133685340653,
+        "commodity_lag5": -0.009830159866367039
+      },
+      "input_evidence": {
+        "previous_stock_session": "2026-12-07",
+        "stock_history_dates": [
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-07"
+        ],
+        "commodity": {
+          "new_bar_count": 1,
+          "last_bar_label": "2026-12-07",
+          "new_return_denominator_date": "2026-12-04",
+          "lag5_denominator_date": "2026-11-30",
+          "all_required_price_dates": [
+            "2026-11-30",
+            "2026-12-04",
+            "2026-12-07"
+          ],
+          "excluded_dates": [],
+          "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+          "final_settlement_certified": false,
+          "daily_bar_selection": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        },
+        "source_ids": [
+          "yahoo_601857.SS",
+          "tencent_sh601857",
+          "tencent_sh000300",
+          "yahoo_CL_F"
+        ],
+        "stock_reference_close_raw": 12.65999984741211
+      },
+      "models": {
+        "controls": {
+          "gross_return_prediction": 0.008271550139885233,
+          "positive_return_probability": 0.5877637086221535,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": true
+        },
+        "augmented": {
+          "gross_return_prediction": 0.009065043627422834,
+          "positive_return_probability": 0.5899639045427405,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": true
+        }
+      },
+      "constant": {
+        "gross_return_prediction": 0.005354694152126268,
+        "positive_return_probability": 0.5513937282229965
+      }
+    },
+    {
+      "pair": "wti_petrochina",
+      "role": "sensitivity_not_independent",
+      "horizon": 3,
+      "target_date": "2026-12-08",
+      "planned_exit_date": "2026-12-11",
+      "features": {
+        "stock_lag1": 0.016051349009055027,
+        "stock_lag5": 0.018503582991913348,
+        "stock_vol20": 0.02533624082164978,
+        "market_lag1": -0.002915779409304986,
+        "market_lag5": -0.02921746485445942,
+        "commodity_new": -0.01876133685340653,
+        "commodity_lag5": -0.009830159866367039
+      },
+      "input_evidence": {
+        "previous_stock_session": "2026-12-07",
+        "stock_history_dates": [
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-07"
+        ],
+        "commodity": {
+          "new_bar_count": 1,
+          "last_bar_label": "2026-12-07",
+          "new_return_denominator_date": "2026-12-04",
+          "lag5_denominator_date": "2026-11-30",
+          "all_required_price_dates": [
+            "2026-11-30",
+            "2026-12-04",
+            "2026-12-07"
+          ],
+          "excluded_dates": [],
+          "price_semantics": "as_observed_yahoo_daily_Close_snapshot_not_official_final_settlement",
+          "final_settlement_certified": false,
+          "daily_bar_selection": {
+            "policy": "strict_daily_bar_no_quote_fill_v1_3",
+            "excluded_appended_quotes": [],
+            "unresolved_duplicates": [],
+            "final_settlement_certified": false
+          }
+        },
+        "source_ids": [
+          "yahoo_601857.SS",
+          "tencent_sh601857",
+          "tencent_sh000300",
+          "yahoo_CL_F"
+        ],
+        "stock_reference_close_raw": 12.65999984741211
+      },
+      "models": {
+        "controls": {
+          "gross_return_prediction": 0.011295330696786015,
+          "positive_return_probability": 0.6138593236607452,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": false
+        },
+        "augmented": {
+          "gross_return_prediction": 0.011774742244667392,
+          "positive_return_probability": 0.6359591911678185,
+          "above_fixed_hurdle": true,
+          "paper_entry_candidate": false
+        }
+      },
+      "constant": {
+        "gross_return_prediction": 0.00685825958013087,
+        "positive_return_probability": 0.5614646904969486
+      }
+    }
+  ],
+  "input_diagnostics": {
+    "gold_chifeng": {
+      "commodity_daily_parse": {
+        "policy": "strict_daily_bar_no_quote_fill_v1_3",
+        "excluded_appended_quotes": [],
+        "unresolved_duplicates": [],
+        "final_settlement_certified": false
+      },
+      "bounded_commodity_request": {
+        "request_revision": "bounded_commodity_history_v1_4",
+        "history_cutoff_utc": "2026-12-07T23:00:00+00:00",
+        "history_cutoff_new_york": "2026-12-07T18:00:00-05:00",
+        "live_quotes_filled": 0,
+        "historical_rows_filled": 0
+      }
+    },
+    "brent_petrochina": {
+      "commodity_daily_parse": {
+        "policy": "strict_daily_bar_no_quote_fill_v1_3",
+        "excluded_appended_quotes": [],
+        "unresolved_duplicates": [],
+        "final_settlement_certified": false
+      },
+      "bounded_commodity_request": {
+        "request_revision": "bounded_commodity_history_v1_4",
+        "history_cutoff_utc": "2026-12-07T23:00:00+00:00",
+        "history_cutoff_new_york": "2026-12-07T18:00:00-05:00",
+        "live_quotes_filled": 0,
+        "historical_rows_filled": 0
+      }
+    },
+    "wti_petrochina": {
+      "commodity_daily_parse": {
+        "policy": "strict_daily_bar_no_quote_fill_v1_3",
+        "excluded_appended_quotes": [],
+        "unresolved_duplicates": [],
+        "final_settlement_certified": false
+      },
+      "bounded_commodity_request": {
+        "request_revision": "bounded_commodity_history_v1_4",
+        "history_cutoff_utc": "2026-12-07T23:00:00+00:00",
+        "history_cutoff_new_york": "2026-12-07T18:00:00-05:00",
+        "live_quotes_filled": 0,
+        "historical_rows_filled": 0
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "yahoo_GC_F",
+      "provider": "yahoo",
+      "symbol": "GC=F",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1788040800&period2=1796684400&interval=1d&events=div%2Csplits",
+      "request_revision": "bounded_commodity_history_v1_4",
+      "history_cutoff_utc": "2026-12-07T23:00:00+00:00",
+      "history_lookback_days": 100,
+      "started_at_utc": "2026-12-08T11:26:11.871631+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Tue, 08 Dec 2026 11:26:14 GMT",
+      "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1788040800&period2=1796684400&interval=1d&events=div%2Csplits",
+      "response_headers": {
+        "content-type": "application/json;charset=utf-8",
+        "content-length": "7519",
+        "date": "Tue, 08 Dec 2026 11:26:14 GMT",
+        "server": "ATS",
+        "Age": "0"
+      },
+      "raw_file": "yahoo_GC_F.raw",
+      "bytes": 7519,
+      "sha256": "65e03576a307a0380f625e62155aa4c1787c33c4a95724a2b9e2464bb5cc98c3",
+      "received_at_utc": "2026-12-08T11:26:15.041908+00:00",
+      "elapsed_seconds": 3.170277
+    },
+    {
+      "id": "yahoo_BZ_F",
+      "provider": "yahoo",
+      "symbol": "BZ=F",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?period1=1788040800&period2=1796684400&interval=1d&events=div%2Csplits",
+      "request_revision": "bounded_commodity_history_v1_4",
+      "history_cutoff_utc": "2026-12-07T23:00:00+00:00",
+      "history_lookback_days": 100,
+      "started_at_utc": "2026-12-08T11:26:11.874455+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Tue, 08 Dec 2026 11:26:12 GMT",
+      "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?period1=1788040800&period2=1796684400&interval=1d&events=div%2Csplits",
+      "response_headers": {
+        "content-type": "application/json;charset=utf-8",
+        "date": "Tue, 08 Dec 2026 11:26:12 GMT",
+        "server": "ATS",
+        "Age": "0"
+      },
+      "raw_file": "yahoo_BZ_F.raw",
+      "bytes": 8419,
+      "sha256": "fe50466689be47a800c28a40b97be016e8eb0c2b84b44bc0125bad8fe08909bd",
+      "received_at_utc": "2026-12-08T11:26:12.988968+00:00",
+      "elapsed_seconds": 1.114513
+    },
+    {
+      "id": "yahoo_CL_F",
+      "provider": "yahoo",
+      "symbol": "CL=F",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1788040800&period2=1796684400&interval=1d&events=div%2Csplits",
+      "request_revision": "bounded_commodity_history_v1_4",
+      "history_cutoff_utc": "2026-12-07T23:00:00+00:00",
+      "history_lookback_days": 100,
+      "started_at_utc": "2026-12-08T11:26:11.878739+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Tue, 08 Dec 2026 11:26:12 GMT",
+      "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1788040800&period2=1796684400&interval=1d&events=div%2Csplits",
+      "response_headers": {
+        "content-type": "application/json;charset=utf-8",
+        "date": "Tue, 08 Dec 2026 11:26:12 GMT",
+        "server": "ATS",
+        "Age": "0"
+      },
+      "raw_file": "yahoo_CL_F.raw",
+      "bytes": 8414,
+      "sha256": "0b7f75f6def9b5f39b93349358086a1d099ce4642c038063a425ad20e1ba001a",
+      "received_at_utc": "2026-12-08T11:26:12.906617+00:00",
+      "elapsed_seconds": 1.027878
+    },
+    {
+      "id": "yahoo_600988.SS",
+      "provider": "yahoo",
+      "symbol": "600988.SS",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/600988.SS?range=3mo&interval=1d&events=div%2Csplits",
+      "started_at_utc": "2026-12-08T11:26:12.907837+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Tue, 08 Dec 2026 11:26:13 GMT",
+      "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/600988.SS?range=3mo&interval=1d&events=div%2Csplits",
+      "response_headers": {
+        "content-type": "application/json;charset=utf-8",
+        "content-length": "7498",
+        "date": "Tue, 08 Dec 2026 11:26:13 GMT",
+        "server": "ATS",
+        "Age": "0"
+      },
+      "raw_file": "yahoo_600988.SS.raw",
+      "bytes": 7498,
+      "sha256": "782ce790ceb562a4cb99b59e66fd3ff1f86cc26cc0e1b4896e0c6dcbb96b4a56",
+      "received_at_utc": "2026-12-08T11:26:14.102124+00:00",
+      "elapsed_seconds": 1.194287
+    },
+    {
+      "id": "yahoo_601857.SS",
+      "provider": "yahoo",
+      "symbol": "601857.SS",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/601857.SS?range=3mo&interval=1d&events=div%2Csplits",
+      "started_at_utc": "2026-12-08T11:26:12.990406+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Tue, 08 Dec 2026 11:26:13 GMT",
+      "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/601857.SS?range=3mo&interval=1d&events=div%2Csplits",
+      "response_headers": {
+        "content-type": "application/json;charset=utf-8",
+        "content-length": "7959",
+        "date": "Tue, 08 Dec 2026 11:26:13 GMT",
+        "server": "ATS",
+        "Age": "0"
+      },
+      "raw_file": "yahoo_601857.SS.raw",
+      "bytes": 7959,
+      "sha256": "e110a1019443bc27328035613dd562e3cc328de8d4d571bd7aa2e382b3c2b129",
+      "received_at_utc": "2026-12-08T11:26:13.894531+00:00",
+      "elapsed_seconds": 0.904125
+    },
+    {
+      "id": "tencent_sh600988",
+      "provider": "tencent",
+      "symbol": "sh600988",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600988%2Cday%2C%2C%2C70%2C",
+      "started_at_utc": "2026-12-08T11:26:13.895724+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Tue, 08 Dec 2026 11:26:13 GMT",
+      "final_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600988%2Cday%2C%2C%2C70%2C",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 11:26:13 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Server": "TAPISIX"
+      },
+      "raw_file": "tencent_sh600988.raw",
+      "bytes": 6092,
+      "sha256": "11f1db19f811d29e95e8c4e18d8e5d48dacfbc500a7c3ab5d3f55c7b70728b14",
+      "received_at_utc": "2026-12-08T11:26:13.999004+00:00",
+      "elapsed_seconds": 0.10328
+    },
+    {
+      "id": "tencent_sh601857",
+      "provider": "tencent",
+      "symbol": "sh601857",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601857%2Cday%2C%2C%2C70%2C",
+      "started_at_utc": "2026-12-08T11:26:13.999828+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Tue, 08 Dec 2026 11:26:14 GMT",
+      "final_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601857%2Cday%2C%2C%2C70%2C",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 11:26:14 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Server": "TAPISIX"
+      },
+      "raw_file": "tencent_sh601857.raw",
+      "bytes": 6271,
+      "sha256": "cb30020aa8fb62d5d0f182ec99346bfc2ab6c9d95a107406f0bb13cc272f9192",
+      "received_at_utc": "2026-12-08T11:26:14.106617+00:00",
+      "elapsed_seconds": 0.106789
+    },
+    {
+      "id": "tencent_sh000300",
+      "provider": "tencent",
+      "symbol": "sh000300",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300%2Cday%2C%2C%2C70%2C",
+      "started_at_utc": "2026-12-08T11:26:14.103420+00:00",
+      "ok": true,
+      "http_status": 200,
+      "http_date": "Tue, 08 Dec 2026 11:26:14 GMT",
+      "final_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300%2Cday%2C%2C%2C70%2C",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 11:26:14 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Server": "TAPISIX"
+      },
+      "raw_file": "tencent_sh000300.raw",
+      "bytes": 6866,
+      "sha256": "d930c4fc385f73882dc3fde5506959bc55fb12d2fa90c4a2d4ff7da0fc72ab4f",
+      "received_at_utc": "2026-12-08T11:26:14.210332+00:00",
+      "elapsed_seconds": 0.106912
+    }
+  ],
+  "stdout": "{\"mode\": \"rehearsal\", \"sources_passed\": 8, \"prediction_pair_horizon_rows\": 9, \"skipped_pairs\": [], \"formal_publication\": false, \"record\": \"/opt/gold_oil_paper/releases/v1_4_20261208/gold_oil_paper_v1_4/演练记录/20261208T112611830668Z/record.json\", \"report\": \"/opt/gold_oil_paper/releases/v1_4_20261208/gold_oil_paper_v1_4/演练记录/20261208T112611830668Z/运行说明.md\"}\n",
+  "completed_at_utc": "2026-12-08T11:26:15.207405+00:00",
+  "cloud_log": "/opt/gold_oil_paper/releases/v1_4_20261208/gold_oil_paper_v1_4/cloud_logs/20261208T112609741389Z.json"
+}

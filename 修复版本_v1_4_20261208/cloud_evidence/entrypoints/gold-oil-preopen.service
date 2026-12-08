@@ -1,0 +1,24 @@
+[Unit]
+Description=Gold oil paper preopen signals once per Beijing trading day
+Wants=network-online.target gold-oil-proxy.service
+After=network-online.target gold-oil-proxy.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/gold_oil_paper/releases/v1_4_20261208/gold_oil_paper_v1_4/.venv/bin/python /opt/gold_oil_schedule/run_preopen.py
+TimeoutStartSec=120
+UMask=0077
+NoNewPrivileges=true
+CapabilityBoundingSet=
+PrivateTmp=true
+PrivateDevices=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/gold_oil_paper/releases/v1_4_20261208/gold_oil_paper_v1_4 /var/lib/gold-oil-schedule
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+MemoryMax=768M
+CPUQuota=150%

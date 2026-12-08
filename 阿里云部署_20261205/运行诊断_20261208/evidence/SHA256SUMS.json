@@ -1,0 +1,19 @@
+{
+  "run/publication_result.json": "1c9d1a0b98f27b83248375b7c50bb8e8dc2f081615270e54669a549563e0aeed",
+  "run/record.json": "c91d1c953b9ddfd0ef49884158520f16f36a2d203adc5b7ec0b77335d2c641bb",
+  "run/sources.json": "854ddd6b50ff75b41e3a0a50c9ba0cb5f0a2331cffe127df5342c5414511ec99",
+  "run/tencent_sh000300.raw": "8f9846ed4d194b1dd421efc831c3a450ec3298cc97bccf5e3671ac40d50cc1b8",
+  "run/tencent_sh600988.raw": "36dcaf9faf6204a01a5d0d791f9aefcd07784e03d9d1a483a99771a2974a8d5b",
+  "run/tencent_sh601857.raw": "cf94e34af451a78c7b131d0eae9cb82450d88a8bde13d71d804f86e5e708b240",
+  "run/yahoo_600988.SS.raw": "60ede62883efe9552ea701d8acb3d2b95b53a9eae9a910f601d447a5e86b58e9",
+  "run/yahoo_601857.SS.raw": "a5f75d26c3e6ed65b935e34386f7d5109e8f5e792e96090db0a1dcb333069fca",
+  "run/yahoo_BZ_F.raw": "06eeed4c7a1c91852bc5f0afb5f1d408bb7b1596ed71fd565c997802515f29f1",
+  "run/yahoo_CL_F.raw": "2c2b24382e3da189296e98e52df4a80d2dac537eb078c57f6785fb79ab77b564",
+  "run/yahoo_GC_F.raw": "f3e27418b469ec02a82cd66a3e14b341a0bac39fe00e95865b2ff54a2c30e898",
+  "run/运行说明.md": "5331ccb48e90a2b2ab5400ecd97ab033408ce60c5e5c031ee0f9078ba7fc35f7",
+  "cloud_log.json": "55796ff52214ebb6ad9c0dd172c4d30ebeb021c9b4c0a22211bff5fceaba12a1",
+  "schedule.json": "9f9a4e63f454f3153841ba67d0ebf472d8650fc38aa6ac72a5019b081281f60f",
+  "active_version.json": "94d2e7fb2c0e0d754f8fe6cd360d9851975cf19703c77f42cd274ac6dd0c3700",
+  "deployment_config.json": "302da2767a59664b233a620fb8b3afcc2a5f12ef0f5f9ebe3bdc97ab59c35732",
+  "package_manifest.json": "8cc788c588f1dd09dc120b96d6d0b987d8a3fe0606c324056751f909725ee8b6"
+}
